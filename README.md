@@ -49,7 +49,6 @@ four pages also link the three-model comparison.
 | CPU | Intel Core i3-10100F, 4 cores / 8 threads |
 | RAM | 23.8 GB |
 | GPU | NVIDIA GeForce RTX 3060 Ti, 8 GB |
-| OS | Windows 11 Pro, 10.0.28000 |
 | .NET | 10.0.403 |
 | Ollama | 0.40.21 |
 
