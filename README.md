@@ -1,9 +1,9 @@
 # phi251ar2016
 
 Four lectures from a history-of-philosophy playlist, processed entirely on one
-machine. `beesum-min` downloads and cleans the subtitles, two local models write
-the notes, and a ChromaDB index turns the cleaned transcripts into something you
-can ask questions about.
+machine. `beesum-min` downloads and cleans the subtitles, local models write the
+notes, and a ChromaDB index turns the cleaned transcripts into something you can
+ask questions about.
 
 Nothing was sent to a cloud provider. yt-dlp talks to YouTube, everything else
 stays on the box.
@@ -24,10 +24,13 @@ Models were served from a separate store at `C:\featured-models` on
 
 | Model | Size | Role |
 | --- | ---: | --- |
-| `qwen3:8b` | 5.2 GB | notes, chat |
+| `qwen3:8b` | 5.2 GB | baseline notes |
+| `qwen3-8b-16k` | 5.2 GB | same weights, 16k context |
+| `llama3.1:8b` | 4.9 GB | fast notes |
 | `qwen3-embedding:0.6b` | 639 MB | RAG embeddings |
 
-`qwen3:8b` runs at 100% GPU and 54 tok/s warm. A cold load takes about 12 s.
+All three surviving note models ran at 100% GPU. `qwen3:8b` runs at 54 tok/s
+warm. A cold load takes about 12 s.
 
 ## Pipeline
 
@@ -39,6 +42,7 @@ yt-dlp ──> .vtt ──> beesum-min cleanup ──> notes (markdown)
 | Step | Script | What it does |
 | --- | --- | --- |
 | 1 | `scripts/run-pipeline.ps1` | downloads VTT, measures cleanup, runs the model, writes notes, logs, `metrics/runs.jsonl` |
+| 1b | `scripts/run-comparison.ps1` | runs the comparison models with fixed flags and appends to `metrics/runs.jsonl` |
 | 2 | `scripts/make-transcripts.ps1` | writes `data/<slug>.timestamps.txt`, the text the index reads |
 | 3 | `scripts/make-gifs.py` | renders one accelerated GIF per run from its log |
 | 4 | `scripts/summarize-metrics.py` | prints the tables below from the metrics files |
@@ -64,22 +68,26 @@ their characters before a model sees them.
 Each cleaned lecture still needs about 20k tokens, which is why chunking runs
 (four chunks at 6000 tokens by default).
 
-## Runs
+## Lectures
 
-All four runs used the same style (`historian`), format (`markdown`), and
-chunking defaults.
+| # | Lecture | Time (best model) | Page |
+| --- | --- | ---: | --- |
+| 1 | Milesians and Pythagoreans | 151.3 s | [open](lectures/01-milesians-pythagoreans.md) |
+| 2 | Xenophanes and Heraclitus | 129.9 s | [open](lectures/02-xenophanes-heraclitus.md) |
+| 3 | Parmenides and Zeno | 138.8 s | [open](lectures/03-eleatics-parmenides-zeno.md) |
+| 4 | The Pluralists and the Sophists | 119.8 s | [open](lectures/04-pluralists-sophists.md) |
 
-| # | Model | Seconds | Words | Chars | Exit |
-| --- | --- | ---: | ---: | ---: | ---: |
-| 1 | `qwen3:8b` | 151.3 | 658 | 5,241 | 0 |
-| 2 | `qwen3:8b` | 129.9 | 808 | 6,093 | 0 |
-| 3 | `qwen3:8b` | 130.3 | 519 | 4,054 | 0 |
-| 4 | `qwen3:8b` | 119.8 | 558 | 4,384 | 0 |
+Best is the surviving note that covers the lecture's check facts most fully and
+accurately. Times are wall-clock seconds from `metrics/runs.jsonl`.
 
-Average: 133 s per 72-minute lecture, 636 words of notes, roughly 4.5 s of
-compute per minute of video.
+## Models compared
 
-## Dropped model
+| Model | Runs | Avg seconds | Avg words | Verdict | Reason |
+| --- | ---: | ---: | ---: | --- | --- |
+| `qwen3:8b` | 4 | 132.8 | 636 | ok | baseline |
+| `qwen3-8b-16k` | 4 | 144.0 | 575 | ok | same weights, 16k context |
+| `llama3.1:8b` | 4 | 44.2 | 448 | ok | fastest, shorter notes |
+| `command-r7b` | 4 | 51.0 | 401 | dropped | meta-commentary on all four lectures |
 
 `command-r7b` was dropped. All four notes describe the transcript instead of
 writing notes: "The excerpt delves", "This text provides", "The transcript
@@ -87,37 +95,17 @@ highlights". Lecture 1 renamed Thales and Anaximander as "Thēs" and "Phes" and
 called the arche "ARK". Lecture 3 never mentions Zeno. Its notes, logs and GIFs
 are gone from the tree; commit `8a89370` keeps them.
 
-## Why not a 4B model
-
-The pilot originally ran `gemma3:4b` as a second opinion. It is fast, about 62 s
-per lecture, but unreliable: on the first lecture it ignored the task and
-answered with praise for a summary it thought it had received ("Okay, that's a
-fantastic and comprehensive summary... Excellent work!"). An explicit
-`--instructions "Return only the finished summary..."` fixes it, at which point
-it needed 57.6 s and produced 593 words.
-
-That experiment is in the git history (commit `27c39c5`). The files were removed
-from the tree once `qwen3:8b` became the only model in use.
+`llama3.1:8b` returned no note on its first lecture 1 attempt. The retry is the
+run in `metrics/runs.jsonl`.
 
 ## GIFs
 
-`gifs/qwen3-8b/<lecture>.gif`, four files, 200 to 270 KB each. They are redrawn
-timelines of the recorded runs at roughly 20x speed, built from the timestamps in
-`logs/qwen3-8b/<lecture>.log`, not screen recordings. The last frame holds the
-numbers.
+`gifs/<model>/<lecture>.gif`, four files per surviving model, 190 to 330 KB
+each. They are redrawn timelines of the recorded runs at roughly 20x speed,
+built from the timestamps in `logs/<model>/<lecture>.log`, not screen recordings.
+The last frame holds the numbers.
 
-Lecture 1, Milesians and Pythagoreans:
-
-<p align="center">
-  <img src="gifs/qwen3-8b/01-milesians-pythagoreans.gif" alt="Lecture 1 summarization, accelerated" width="760">
-</p>
-
-| | |
-| --- | --- |
-| ![lecture 2](gifs/qwen3-8b/02-xenophanes-heraclitus.gif) | ![lecture 3](gifs/qwen3-8b/03-eleatics-parmenides-zeno.gif) |
-| Xenophanes and Heraclitus | Parmenides and Zeno |
-| ![lecture 4](gifs/qwen3-8b/04-pluralists-sophists.gif) | |
-| The Pluralists and the Sophists | |
+Each lecture page shows the best model's GIF. The other runs stay next to it.
 
 ## RAG
 
@@ -143,19 +131,21 @@ cd phi251ar2016
 python -m venv .venv
 .venv\Scripts\pip install -r rag/requirements.txt pillow
 
-# notes and metrics
-powershell -ExecutionPolicy Bypass -File scripts/run-pipeline.ps1 `
-  -BeesumMin "$env:USERPROFILE\.dotnet\tools\beesum-min.exe" `
-  -YtDlp "$env:USERPROFILE\.dotnet\tools\yt-dlp.exe" -Limit 4
+# rerun the three comparison models; the VTTs are committed
+powershell -ExecutionPolicy Bypass -File scripts/run-comparison.ps1 -Force `
+  -BeesumMin "C:\src\beesum-min\src\Beesum.Min.Cli\bin\Release\net10.0\beesum-min.exe"
 
+# timestamped transcripts and index
 powershell -ExecutionPolicy Bypass -File scripts/make-transcripts.ps1 `
-  -BeesumMin "$env:USERPROFILE\.dotnet\tools\beesum-min.exe"
+  -BeesumMin "C:\src\beesum-min\src\Beesum.Min.Cli\bin\Release\net10.0\beesum-min.exe"
 
 python rag/build_index.py --reset
 ```
 
-YouTube rate limits subtitle downloads after a few runs. The script passes
-`--cookies-from-browser firefox`; drop that flag to run without cookies.
+The baseline `qwen3:8b` runs were made once with `scripts/run-pipeline.ps1` and
+are committed. The VTTs are committed too. If a VTT is missing, the pipeline
+script can fetch it with `--cookies-from-browser firefox`. YouTube rate limits
+subtitle downloads after a few runs.
 
 ## Not done
 
@@ -165,4 +155,4 @@ YouTube rate limits subtitle downloads after a few runs. The script passes
   `--k` would help with questions that span lectures.
 - No speaker labels and no chapter metadata.
 - GIFs are generated timelines, not screen recordings.
-
+- One run per model per lecture. Reruns can move the numbers by a few seconds.
