@@ -79,6 +79,14 @@ chunking defaults.
 Average: 133 s per 72-minute lecture, 636 words of notes, roughly 4.5 s of
 compute per minute of video.
 
+## Dropped model
+
+`command-r7b` was dropped. All four notes describe the transcript instead of
+writing notes: "The excerpt delves", "This text provides", "The transcript
+highlights". Lecture 1 renamed Thales and Anaximander as "Thēs" and "Phes" and
+called the arche "ARK". Lecture 3 never mentions Zeno. Its notes, logs and GIFs
+are gone from the tree; commit `8a89370` keeps them.
+
 ## Why not a 4B model
 
 The pilot originally ran `gemma3:4b` as a second opinion. It is fast, about 62 s
