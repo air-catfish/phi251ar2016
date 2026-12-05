@@ -98,6 +98,9 @@ are gone from the tree; commit `8a89370` keeps them.
 `llama3.1:8b` returned no note on its first lecture 1 attempt. The retry is the
 run in `metrics/runs.jsonl`.
 
+Full note texts, best first, are in
+[comparison on pre-socratics/](<comparison on pre-socratics/README.md>).
+
 ## GIFs
 
 `gifs/<model>/<lecture>.gif`, four files per surviving model, 190 to 330 KB
