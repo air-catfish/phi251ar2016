@@ -1,0 +1,1833 @@
+[00:00:05] been talking about Aristotle's
+[00:00:05] Nicomachean ethics where he lays out an
+[00:00:07] approach to ethics called virtue ethics
+[00:00:09] one of the first serious coherent moral
+[00:00:12] theories out there it
+[00:00:15] kind of faded away sometime in the 1970s
+[00:00:19] it made it it started making a really
+[00:00:20] big comeback in contemporary philosophy
+[00:00:22] so this is like one of those cases where
+[00:00:24] I think we would say to anybody who's
+[00:00:26] sitting around wondering like why don't
+[00:00:28] we study ancient philosophy haven't we
+[00:00:29] moved forward from here I might say
+[00:00:31] something like actually we're still
+[00:00:33] working through a whole lot of virtue
+[00:00:35] ethics stuff it was something that was
+[00:00:37] always in the background and recently
+[00:00:39] some folks have started to kind of say
+[00:00:41] like God there's something really there
+[00:00:42] something that we've forgotten something
+[00:00:43] that we've missed bring it back and
+[00:00:45] start rehearsing it folks like alasdair
+[00:00:47] macintyre looks like Martha Nussbaum
+[00:00:55] any questions so far about then that's
+[00:00:55] what we're going to be talking about
+[00:00:56] today is choice and responsibility
+[00:01:00] because all of chapter through Chapter
+[00:01:02] three all of book 3 of the Nicomachean
+[00:01:04] ethics it's about choice and
+[00:01:05] responsibility so I want to make sure
+[00:01:07] that we're all over that it's we're like
+[00:01:08] a really big riddle kind of pops up for
+[00:01:11] Aristotle and I'm not sure if he
+[00:01:12] actually solves it so we'll talk about
+[00:01:14] that today but before that any questions
+[00:01:17] about moral virtue in general what's its
+[00:01:20] nature the virtues and vices doctrine of
+[00:01:23] the me and that's where stuff Francesca
+[00:01:31] yeah that's one of the first thing that
+[00:01:31] we're gonna talk about today so yeah we
+[00:01:33] could we could start there yeah what's
+[00:01:35] the question
+[00:01:43] yeah so yeah well yeah we'll get to
+[00:01:43] exactly that in just one moment let me
+[00:01:45] make sure there's nobody else that has
+[00:01:46] any questions about doctrine mean any of
+[00:01:48] this stuff before we start talking about
+[00:01:50] because voluntary and involuntary thats
+[00:01:52] related to choice it's not the same
+[00:01:54] thing as choice but they're certainly
+[00:01:56] related
+[00:01:58] anything else
+[00:02:03] no all right let's go straight to
+[00:02:03] Francesca's question so we were
+[00:02:05] mentioning this question of like how do
+[00:02:07] we distinguish between
+[00:02:08] voluntary versus involuntary
+[00:02:18] and in extreme cases
+[00:02:18] it's not that difficult right the I
+[00:02:21] believe the example we were using was
+[00:02:23] like I waved my hand that seemed totally
+[00:02:25] voluntary whereas
+[00:02:28] maybe if you're at the doctor's office
+[00:02:29] and the doctor kind of like does a
+[00:02:31] little reflex test hits your knee with a
+[00:02:33] mallet and your foot goes out
+[00:02:36] maybe that's not voluntary right maybe
+[00:02:39] that's involuntary or if somebody
+[00:02:41] somebody grabs your hand older brother
+[00:02:43] perhaps how many of you had to go
+[00:02:45] through this like you had an older
+[00:02:46] sibling that like did stop hitting
+[00:02:48] yourself or some version of this how
+[00:02:50] many of you how many of you were the
+[00:02:52] older sibling doing this to somebody all
+[00:02:54] right you did you were on the receiving
+[00:02:56] end the giving end you think you'd know
+[00:02:59] better
+[00:03:04] all right good to know everybody look
+[00:03:04] around like notice who raised their hand
+[00:03:06] these are the people who are your
+[00:03:07] neighbors
+[00:03:14] so those are obvious those are not
+[00:03:14] really difficult me wave my hand is
+[00:03:16] clearly voluntary to stop hitting
+[00:03:17] yourself scenario is clearly involuntary
+[00:03:20] right I don't actually want to hit
+[00:03:21] myself I'm being made to hit myself and
+[00:03:23] one of the ways that we can like do it
+[00:03:24] really really easily to determine what's
+[00:03:26] voluntary and what's involuntary is
+[00:03:28] valen for things that are voluntary the
+[00:03:30] source of
+[00:03:32] movement
+[00:03:35] is
+[00:03:37] within me
+[00:03:39] and for involuntary the source of
+[00:03:42] movement
+[00:03:57] Aristotle uses a peculiar example I'm
+[00:03:57] like I was always curious I was like
+[00:03:58] what does that mean exactly he says when
+[00:04:00] somebody is carried away by a wind then
+[00:04:02] I'm wondering it's like is this a
+[00:04:03] sailing thing this must be a sailing
+[00:04:05] thing because the other ways they got
+[00:04:06] some strong winds in Greece that it
+[00:04:08] could like carry a whole person away but
+[00:04:10] yeah so it doesn't necessarily have to
+[00:04:12] be another person it could just be
+[00:04:13] something something outside of me maybe
+[00:04:16] it's the wind maybe it's another person
+[00:04:18] as long as the source of movement is
+[00:04:20] outside of me and this is like familiar
+[00:04:22] to we've talked this is one of our four
+[00:04:23] causes right source of movement is the
+[00:04:25] efficient cause so if the efficient
+[00:04:27] cause or some other notable version of
+[00:04:30] like a cause is within me seems
+[00:04:33] voluntary outside of me involuntary but
+[00:04:37] what about the mixed cases these are the
+[00:04:39] the mixed cases are are where some of
+[00:04:42] the trouble starts to come in
+[00:04:51] so for an example in a mixed case we
+[00:04:51] might talk about something so I I
+[00:04:54] believe the example that I used at our
+[00:04:55] last meeting was you tell me to slap my
+[00:04:58] face and I slap my face
+[00:05:01] that action is partially coming from
+[00:05:05] like part of the causes from me part of
+[00:05:08] it's from you though right because you
+[00:05:10] told me to slap my face if we were
+[00:05:11] wondering like why do you slap why do
+[00:05:13] you slap your face Adam I was like
+[00:05:14] because Francesca told me boom source of
+[00:05:16] movement is outside me people would be
+[00:05:18] like yeah but it's not entirely you
+[00:05:19] decided to slap your face dream I'm like
+[00:05:20] oh it's mixed that's problematic maybe
+[00:05:23] that one's not too tough what do you
+[00:05:25] guys what's your intuition on this
+[00:05:26] somebody tells you to slap your face you
+[00:05:28] slap your face would we call that
+[00:05:30] voluntary or involuntary
+[00:05:32] voluntary st. you said completely
+[00:05:35] voluntary complete like really
+[00:05:37] completely
+[00:05:46] I was thought what if he says it very
+[00:05:46] sternly
+[00:05:52] what if she's in a position of authority
+[00:05:52] over me
+[00:05:55] then it's a different situation okay and
+[00:05:58] we can also like regress it back the
+[00:05:59] other way too right we could say
+[00:06:00] something like if it has to if in order
+[00:06:03] for it to be voluntary it's got to be
+[00:06:04] completely within you know input from
+[00:06:06] the outside world at all we might wonder
+[00:06:08] like moves that ever happen like if I
+[00:06:11] see a cupcake across the room and I'm
+[00:06:13] like I'll go eat that cupcake and I go
+[00:06:15] and then I eat the cupcake and we be
+[00:06:17] like that wasn't entirely voluntary
+[00:06:19] because the cupcake drew me part of the
+[00:06:21] cause was like outside of myself it was
+[00:06:23] in the cupcake and then we might wonder
+[00:06:25] like well shoot man is anything gonna be
+[00:06:27] voluntary if we're like allowing for
+[00:06:29] these mixed cases to seriously
+[00:06:31] complicate it all right this is good
+[00:06:33] enough I suppose to like start playing
+[00:06:36] by our intuitions what about stronger
+[00:06:38] mixed cases what about mixed cases that
+[00:06:40] seem a little more problematic like
+[00:06:41] somebody puts a gun to your head and
+[00:06:44] says slap your face or somebody puts a
+[00:06:45] gun to your head and says call up your
+[00:06:47] mom right now on your phone and call her
+[00:06:49] a
+[00:06:50] would you say that that was a voluntary
+[00:06:53] act or an involuntary act would you call
+[00:06:56] back here mom afterwards to be like mom
+[00:06:57] I didn't want to do it like they've made
+[00:06:59] me they put the gun to my head
+[00:07:01] anybody here taking existentialism
+[00:07:03] already
+[00:07:06] what would the existentialist say about
+[00:07:08] this like art like oh are you free or
+[00:07:10] you constrained what would they say
+[00:07:16] yeah you're entirely for yeah you're
+[00:07:16] kind of like radically free in which
+[00:07:17] case we would say like somebody puts the
+[00:07:19] gun to your head and says which is you
+[00:07:21] know a lot of the existentialist are
+[00:07:22] working on the other end of the
+[00:07:23] Holocaust - and starting to wonder about
+[00:07:25] like well how does freedom play out here
+[00:07:27] and a lot of them were saying like yes
+[00:07:28] you are radically free somebody puts the
+[00:07:31] gun to your head and says you still have
+[00:07:34] the choice right there was an option
+[00:07:36] that take a bullet to the head
+[00:07:47] but are you responsible for
+[00:07:47] like if you called up your mother
+[00:07:49] afterwards you're like mom I didn't I
+[00:07:51] didn't want to do it wasn't voluntary I
+[00:07:52] was coerced I was forced would you like
+[00:07:55] would you go so far safe forced instead
+[00:07:58] of coerced if somebody puts the gun to
+[00:07:59] your head
+[00:08:00] coerced forced would be stop hitting
+[00:08:03] yourself like somebody physically moves
+[00:08:06] you coerced would be through a threat
+[00:08:09] perhaps but heavily coerced enough that
+[00:08:12] we would start to wonder like can
+[00:08:14] somebody really be held responsible for
+[00:08:16] this would we say that they were acting
+[00:08:18] voluntarily and there's one sense in
+[00:08:19] which we would say yes totally there's
+[00:08:21] another sense particularly when we're
+[00:08:23] thinking about praise and blame where we
+[00:08:25] would say like anybody who calls their
+[00:08:27] mom a they'd like that is a blame
+[00:08:29] worthy action but then we would say like
+[00:08:32] but maybe we'll make allowances maybe
+[00:08:34] we'll say it's excusable if it's one of
+[00:08:37] these mixed cases where it's not
+[00:08:38] entirely voluntary and where aristotle
+[00:08:40] goes to try to like tease apart these
+[00:08:43] troublesome mixed cases as he says let's
+[00:08:45] look at the feelings
+[00:08:56] and if there's pleasure
+[00:08:56] associated with the action or if after
+[00:09:01] it's all said and done the term that i
+[00:09:03] was using before was relief
+[00:09:05] then it seems like what happened was
+[00:09:08] voluntary that sure i was being coerced
+[00:09:12] but not really against my will
+[00:09:20] because after I did it I was just like
+[00:09:20] yeah that was that was what I wanted to
+[00:09:21] do I feel okay about that on the other
+[00:09:23] hand if I feel pain in
+[00:09:27] doing this action or if after it's all
+[00:09:30] done I feel regret
+[00:09:33] this seems to be an indication that I
+[00:09:35] was kind of dragged kicking and
+[00:09:36] screaming that like I didn't really want
+[00:09:39] to do it and that in this case we would
+[00:09:42] have an involuntary action right an
+[00:09:43] involuntary action would be one where
+[00:09:45] like after it was all said and done I'm
+[00:09:46] like I did not want to do that
+[00:09:54] but I was coerced right either by a
+[00:09:54] threat of greater pain maybe the promise
+[00:09:57] of some like greater beautiful thing but
+[00:09:59] I I didn't I didn't feel okay about it
+[00:10:02] if I feel regret and we're like okay
+[00:10:04] that's a sign that it seems like it was
+[00:10:05] involuntary this is interesting because
+[00:10:08] it has to do with the feelings of the
+[00:10:11] agent right and that these are somehow a
+[00:10:13] clue into whether what was done was
+[00:10:14] voluntary or involuntary and what's
+[00:10:16] riding on this is that it seems like
+[00:10:19] only voluntary actions are the sorts of
+[00:10:21] things that can be praiseworthy or
+[00:10:23] blameworthy
+[00:10:24] you can't be held accountable they're
+[00:10:26] responsible for something that you
+[00:10:27] didn't do on purpose for something that
+[00:10:30] you didn't want to do for something that
+[00:10:31] was involuntary
+[00:10:33] only the voluntary things should count
+[00:10:43] does this make sense in
+[00:10:43] a legal or a social in some sort of
+[00:10:46] political scenario because don't forget
+[00:10:47] in book one Aristotle says this is a
+[00:10:50] political work right here it's gonna
+[00:10:51] seem like it's all about ethics and the
+[00:10:53] soul and all this stuff but like our eye
+[00:10:55] is on this political prize the question
+[00:10:57] is how do we make good citizens and if
+[00:11:01] we're thinking about praise and blame
+[00:11:02] does this make sense that if somebody
+[00:11:04] acts involuntarily if somebody robs a
+[00:11:06] bank because their child was kidnapped
+[00:11:09] and like they were threatened that their
+[00:11:11] child was going to be murdered unless
+[00:11:13] they robbed the bank when that person
+[00:11:15] goes to trial and you're on the jury do
+[00:11:16] you say like oh come on that guy's not a
+[00:11:20] bank robber he's just a poor guy that
+[00:11:22] was in the wrong place at the wrong time
+[00:11:25] what do you think
+[00:11:28] does that make sense
+[00:11:30] there's another wrinkle we'll get to it
+[00:11:32] in just a second kind of stop and pause
+[00:11:34] and say like are we good so far before I
+[00:11:37] wrinkle things up
+[00:11:43] silence mean I've never really heard it
+[00:11:43] silence me no
+[00:11:50] okay well then I'll stop talking
+[00:11:50] yes
+[00:12:06] I'm not a lawyer so I'm not sure if that
+[00:12:06] was the law if I was coerced like my
+[00:12:09] threat of death right or the death of
+[00:12:12] somebody who is close to me or even the
+[00:12:14] death of a stranger if somebody was like
+[00:12:15] see that guy like I'm gonna kill him
+[00:12:17] unless you rob the bank unless you call
+[00:12:19] up your mom and call her a unless
+[00:12:21] you do whatever right
+[00:12:28] would I be held accountable for some
+[00:12:28] part of the crime there is that is that
+[00:12:31] the lot that would surprise me
+[00:12:33] but then again sometimes the law of
+[00:12:36] surprising
+[00:12:42] that's true right yeah if the like how
+[00:12:42] do we know and ariston says you look to
+[00:12:44] like their feelings and like a jury is
+[00:12:46] like I don't know like feelings can be
+[00:12:49] faked right although this is one of the
+[00:12:52] things that we take into account right
+[00:12:53] when somebody does something somebody
+[00:12:55] does something and they get caught and
+[00:12:56] it turns out that it was wrong and
+[00:12:58] they're experiencing regret do we punish
+[00:13:01] them anyway
+[00:13:02] somebody's like I'm sorry that was wrong
+[00:13:05] at me I feel terrible they were like
+[00:13:06] well you still have to have the
+[00:13:07] punishment and does that make sense or
+[00:13:10] would we say like if they really feel
+[00:13:12] terrible about it if they've realized
+[00:13:16] the error of their ways if they know
+[00:13:19] that what they did was not good
+[00:13:21] do we even really need to punish them
+[00:13:23] let me say like all right like you
+[00:13:26] figured it out your bad feelings are
+[00:13:28] punishment enough carry on yes
+[00:13:48] mi responsible for yeah the person being
+[00:13:48] shot yeah what do you guys think about
+[00:13:50] that because I made a choice not to rob
+[00:13:53] the bank so I'm responsible for the
+[00:13:54] person being shot
+[00:13:56] murder is responsible but it's mixed
+[00:13:58] right he's only partially responsible
+[00:14:00] he's responsible for giving me the
+[00:14:02] ultimatum but I chose not to rob the
+[00:14:04] bank and he's like well promises a
+[00:14:05] promise
+[00:14:14] and in order to know about it like me
+[00:14:14] we'd say like well how does it how does
+[00:14:16] the murderer the proposed murder the
+[00:14:19] putative murderer how do they feel about
+[00:14:21] it were they okay with it were they
+[00:14:23] pained by it perhaps there's like a
+[00:14:25] middle ground where we would say
+[00:14:26] something like no feeling at all
+[00:14:36] yeah and what's going on with no feeling
+[00:14:36] at all
+[00:14:42] yeah yeah yeah so they what's what's his
+[00:14:42] name the hero in the stranger
+[00:14:44] yeah well the absurd hero right yeah
+[00:14:48] yeah so yeah it gets to this point where
+[00:14:50] he just feels nothing at all right
+[00:15:06] one of the places that this no feeling
+[00:15:06] at all option starts to like bring us to
+[00:15:09] is this question about yeah
+[00:15:12] is this question about what about
+[00:15:15] actions that are done in ignorance
+[00:15:24] are you responsible for actions done in
+[00:15:24] ignorance so for example if I'm like
+[00:15:27] backing my car up and I don't I just I
+[00:15:30] just don't see that the cat is there in
+[00:15:32] the driveway and I run over the cat
+[00:15:36] would we say I voluntarily ran over the
+[00:15:39] cat
+[00:15:40] what we say I involuntarily ran over the
+[00:15:43] cat
+[00:15:50] I'd voluntarily backed the car up did I
+[00:15:50] voluntarily drive over the cat
+[00:15:53] did I involuntarily drive over the cat
+[00:16:01] was I dragged kicking it I was like I
+[00:16:01] don't want to do this and then no I
+[00:16:09] didn't know it oh this brings up this
+[00:16:09] possibility of a third category a non
+[00:16:12] voluntary action
+[00:16:14] did I say what Caddy a category exactly
+[00:16:17] yeah
+[00:16:19] so yeah if it's uh what was it cat in
+[00:16:23] the driveway or cat in the dryer that's
+[00:16:25] another I didn't know that the cat was
+[00:16:26] in the dryer I voluntarily closed the
+[00:16:27] door and started the dryer up I did not
+[00:16:29] voluntarily tumble dry low the cat
+[00:16:38] Arizona gives us a whole bunch of like
+[00:16:38] interesting examples about this he talks
+[00:16:41] about somebody who somebody who's like
+[00:16:44] sparring they're just kind of sparring
+[00:16:45] with somebody they're just kind of
+[00:16:46] messing around and they like go to do
+[00:16:48] kind of like a fake or a light punch or
+[00:16:50] like a little slap and it turns out that
+[00:16:52] like it was harder than they thought and
+[00:16:53] have you ever done this where you like
+[00:16:55] you go to hit somebody and you're like I
+[00:16:56] was just supposed to be soft and playful
+[00:16:58] and maybe I was gonna miss him all
+[00:16:59] together and then like you hit him and
+[00:17:00] you're like oh what did not mean to do
+[00:17:02] that
+[00:17:04] regret
+[00:17:07] so involuntary I suppose something like
+[00:17:10] this
+[00:17:11] no non-voluntary
+[00:17:14] it was done intentionally
+[00:17:28] so yeah so in which case would you say
+[00:17:28] that you voluntarily brought about the
+[00:17:29] action was voluntary did you voluntarily
+[00:17:31] bring about the consequences
+[00:17:33] if you if it had nothing to do with your
+[00:17:37] volition right if the consequences had
+[00:17:39] nothing to do with your volition at all
+[00:17:41] maybe I like I buy a chocolate bar and I
+[00:17:45] just I don't know I don't know that like
+[00:17:47] this company has like slaves picking the
+[00:17:49] beans in West Africa
+[00:18:01] if I didn't know it seems like slavery
+[00:18:01] in West Africa had nothing to do with my
+[00:18:03] volition right it had nothing to do with
+[00:18:04] my decision to buy the chocolate bar I
+[00:18:06] wanted to get a chocolate bar and I
+[00:18:08] wanted to eat it these are the things
+[00:18:09] that were on my map I was just like
+[00:18:10] chocolate eat it maybe like feel good
+[00:18:12] get some nutrition I suppose but like
+[00:18:15] West African slavery was never on the
+[00:18:17] map it seems like this is a different
+[00:18:19] category it's not really quite
+[00:18:20] involuntarily done I wasn't dragged
+[00:18:23] against my will nor was it in concert
+[00:18:27] with my will it wasn't consistent with
+[00:18:28] my will the example that I was using
+[00:18:30] last time did I get to this the like a
+[00:18:32] like a river with a fork or is it like
+[00:18:35] right at the very end right at the very
+[00:18:37] end okay let's talk about this because
+[00:18:41] this is a version of this that that John
+[00:18:43] Locke eventually ends up developing when
+[00:18:45] he talks about free will
+[00:18:47] and he doesn't use this river metaphor
+[00:18:50] he uses an example of somebody who's in
+[00:18:51] a locked room they don't know that the
+[00:18:54] room is locked so let's say like you
+[00:18:55] just you wake up one day and like you're
+[00:18:57] in a room and you're like how did I get
+[00:18:59] here and there's another person in the
+[00:19:00] room and they're like let me tell you
+[00:19:02] all about how you got here and like they
+[00:19:04] start like telling the story and you're
+[00:19:06] like this is a cool story and you stop
+[00:19:07] and you want to listen to it what do we
+[00:19:09] say that you stayed of your own free
+[00:19:11] will what do you say that you would we
+[00:19:13] say that you stayed in the room
+[00:19:14] voluntarily and it seems like we would
+[00:19:16] say yes but then if we add this extra
+[00:19:17] wrinkle and say like what if it turned
+[00:19:19] out that all the doors were locked and
+[00:19:21] he didn't really like if you wanted to
+[00:19:23] leave you couldn't have there wasn't any
+[00:19:25] other option but to stay is it still
+[00:19:28] voluntary and lock says did you want to
+[00:19:31] stay you're like yeah I guess and it's
+[00:19:35] like then it was voluntary right you did
+[00:19:38] what you did what you wanted that's all
+[00:19:39] that it takes this is a way of kind of
+[00:19:41] getting away some problems with
+[00:19:43] determinism where we're just kind of
+[00:19:45] like maybe no actions are like freely
+[00:19:47] willed maybe everything is like
+[00:19:48] predetermined by nature and nurture and
+[00:19:50] things outside of our control we can say
+[00:19:52] we can still talk about voluntary and
+[00:19:54] involuntary even if that's the case so
+[00:19:57] this other example that I was using that
+[00:20:01] I just barely introduced was let's say
+[00:20:04] that there's a river and you're rafting
+[00:20:05] and the current is really really strong
+[00:20:07] during going down this branch and
+[00:20:09] there's this other branch off of here
+[00:20:12] where the current is really really slow
+[00:20:13] and you're coming down and your boat
+[00:20:16] there's you and your boat
+[00:20:23] and
+[00:20:23] let's say you want to go this way and
+[00:20:27] you do it's very very easy your paddle
+[00:20:30] in your boat and the current just kind
+[00:20:32] of takes you down the one path now let's
+[00:20:35] say no no you change your mind you
+[00:20:36] wanted to go this way and you're
+[00:20:37] paddling furiously but the current is
+[00:20:39] too fast and you can't go that way
+[00:20:40] there's just no way that any human with
+[00:20:43] normal human boat rowing strength can
+[00:20:45] get to this branch of the river the
+[00:20:47] current is too fast it's always going to
+[00:20:49] take everybody down this way can we
+[00:20:50] still talk about whether or not you are
+[00:20:52] voluntarily or involuntarily taken down
+[00:20:55] this path and folks like John Locke and
+[00:20:57] it seems like folks like Aristotle as
+[00:20:59] well are saying yeah of course it has to
+[00:21:02] do with whether or not you want to go
+[00:21:04] where you're going or whether or not
+[00:21:06] you're being dragged against your will
+[00:21:09] involuntarily but now we have this pesky
+[00:21:12] third category where we have ignorant
+[00:21:14] that kind of enters into the mix but you
+[00:21:16] don't know what the consequences of your
+[00:21:18] actions are gonna be or you don't know
+[00:21:20] some crucial aspect of
+[00:21:22] the action right you didn't you didn't
+[00:21:25] really know what you were doing and as a
+[00:21:27] result
+[00:21:29] we're not really sure if we can say that
+[00:21:31] you've been held responsible it seems
+[00:21:33] like these aren't voluntary actions
+[00:21:35] seems like they're not exactly the same
+[00:21:37] as involuntary actions either although
+[00:21:40] we can start to kind of parse non
+[00:21:42] voluntary actions into the same sorts of
+[00:21:44] categories as voluntary and involuntary
+[00:21:46] ones for example if after some action
+[00:21:49] done in ignorance you find out the
+[00:21:51] consequences of your actions and you're
+[00:21:53] like oh cool yeah then I'm I'm alright
+[00:21:56] with that
+[00:21:57] backed over the cat I always hated that
+[00:22:00] cat anyway
+[00:22:01] good then we might say something like I
+[00:22:04] don't know if I would call it the say
+[00:22:06] that the action was voluntary but I
+[00:22:08] think I might be inclined to treat it as
+[00:22:10] voluntary
+[00:22:20] if it was non voluntary I'm probably not
+[00:22:20] gonna feel any pleasure or pain about
+[00:22:23] the action at all while I'm doing it but
+[00:22:24] when my ignorance is revealed when I
+[00:22:27] find out after the fact like oh oh that
+[00:22:30] was what was going on
+[00:22:32] or even if it's something like I go to
+[00:22:34] playfully hit you and I hit you harder
+[00:22:37] than I wanted to that also seems like
+[00:22:39] it's a non voluntary action
+[00:22:41] the swinging was voluntary the hitting
+[00:22:44] you
+[00:22:46] not so much I wasn't dragged against my
+[00:22:49] will
+[00:22:49] it also wasn't what I was trying to
+[00:22:52] pursue it just kind of happened and
+[00:22:53] immediately when it does happen if I'm
+[00:22:55] like oh I'm sorry it seems like God some
+[00:22:58] some amount of pain or regret was
+[00:23:00] experienced afterwards when you realized
+[00:23:02] what you had done you're kind of like oh
+[00:23:05] no
+[00:23:10] that seems like it should be treated the
+[00:23:10] same way as an involuntary action that
+[00:23:13] we would say like you didn't actually
+[00:23:14] mean to do it you meant if you had like
+[00:23:17] been in complete control you would have
+[00:23:19] done something very different whereas if
+[00:23:21] you're experiencing some pleasure with
+[00:23:22] it we would have said like if you had
+[00:23:23] been in complete control you probably
+[00:23:25] would have done exactly the same thing
+[00:23:26] and we have this third category where no
+[00:23:29] feelings at all
+[00:23:37] maybe you never find out what the
+[00:23:37] consequences were maybe you do find out
+[00:23:39] you're just like hmm
+[00:23:45] what Aristotle is still trying to get
+[00:23:45] out here is this question of like when
+[00:23:46] are we held responsible when are we
+[00:23:48] praise or blame worthy and it seems like
+[00:23:52] only in these sorts of cases only in the
+[00:23:54] cases that are relevant ly similar to
+[00:23:56] voluntary actions where the source of
+[00:23:59] the movement is within me or in mixed
+[00:24:00] cases where I seem to be okay with it
+[00:24:03] because of the feelings that I
+[00:24:04] experience either during the action or
+[00:24:06] afterwards when I find out what the
+[00:24:08] consequences of my actions were if I
+[00:24:11] feel all right about it then it seems to
+[00:24:12] indicate that I was acting voluntarily
+[00:24:14] or at least some form of non
+[00:24:18] voluntariness that is relevantly similar
+[00:24:20] to voluntariness right I've indicated
+[00:24:23] how I would act
+[00:24:26] or how I would tend to act
+[00:24:30] but this alone is not enough to say that
+[00:24:33] somebody is responsible is praise or
+[00:24:36] blame worthy
+[00:24:37] why not
+[00:24:43] voluntariness seems to be a necessary
+[00:24:43] condition for Aristotle we can't hold
+[00:24:45] somebody morally responsible for
+[00:24:48] something unless their action was
+[00:24:50] voluntary or similar enough to a
+[00:24:52] voluntary action
+[00:24:55] it's a necessary condition but it's not
+[00:24:57] a sufficient condition it's not enough
+[00:25:00] for it to be voluntary what else would
+[00:25:02] we need what's wrong with just saying
+[00:25:04] voluntary actions well one way of
+[00:25:07] looking at this
+[00:25:18] animals act voluntarily
+[00:25:18] can animals act voluntarily
+[00:25:22] do they act in ways where the source of
+[00:25:24] the action is within them they're alive
+[00:25:26] so yeah do they have feelings do they
+[00:25:29] experience pleasure and pain I don't
+[00:25:30] know about relief and regret that might
+[00:25:32] be pretty sophisticated for a nonhuman
+[00:25:34] animal depends on the nonhuman animal
+[00:25:36] but a dog or a cat they can experience
+[00:25:41] pleasure or pain
+[00:25:46] and we can imagine yeah like a cat that
+[00:25:46] or a dog
+[00:25:49] yeah sure
+[00:25:56] the actions mixed because I'm
+[00:25:56] contributing something to it but the dog
+[00:25:58] is doing what it wants to do anyway so
+[00:26:00] we would say like yeah that action was
+[00:26:01] voluntary whereas there are definitely
+[00:26:04] things like if you've ever taken an
+[00:26:05] animal to the vet or like tried to put a
+[00:26:08] cat in a carrier you know that there are
+[00:26:11] some things that you can make an animal
+[00:26:12] do that they're completely against their
+[00:26:14] will right it was like an involuntary
+[00:26:15] sort of a thing
+[00:26:23] our animals praise and blame worthy
+[00:26:23] though
+[00:26:24] are they morally responsible for their
+[00:26:27] actions small children same thing like
+[00:26:29] very small children if a small child
+[00:26:30] does something we can talk about whether
+[00:26:32] it was voluntary involuntary would we
+[00:26:34] say that it's morally praise or blame
+[00:26:35] worthy bunch of people are saying like
+[00:26:37] yes I can hold a I can hold a dog
+[00:26:39] morally praise or blame worthy I do
+[00:26:41] sometimes say like bad dog shake my
+[00:26:43] finger and say bad dog like a morally
+[00:26:46] bad dog
+[00:26:48] Francesco's saying no staunton you were
+[00:26:50] saying yes Rachel you're saying yes who
+[00:26:53] else is saying yes
+[00:26:54] this is interesting all right I was not
+[00:26:57] expecting that intuition cool let's hear
+[00:26:59] about it like why
+[00:27:01] is it because I say bad dog very like
+[00:27:04] yeah I'm morally responsible then
+[00:27:06] [Music]
+[00:27:23] it's just that much more difficult to
+[00:27:23] punish them for taking morally wrong
+[00:27:25] actions because you can't appropriately
+[00:27:28] communicate with so maybe something
+[00:27:31] wrong
+[00:27:42] could punish it
+[00:27:42] back sometimes you do that right dog
+[00:27:45] pees on the carpet you punish it
+[00:27:48] sometimes people punish a dog for peeing
+[00:27:50] on the carpet
+[00:27:52] plenty of dog trainers would say like no
+[00:27:54] no you don't punish a dog for peeing on
+[00:27:56] the carpet the dog doesn't really want
+[00:27:58] to pee on the carpet in the first place
+[00:28:00] yeah give the dog an opportunity to pee
+[00:28:03] outside and you won't have to worry
+[00:28:04] about the dog peeing on the carpet
+[00:28:09] anybody here have like a dog that
+[00:28:09] they've like tried to train
+[00:28:14] when the dog does something wrong are
+[00:28:14] you like a bad dog or do you sometimes
+[00:28:16] think to yourself like ah that son
+[00:28:18] that's on me I didn't I didn't I didn't
+[00:28:21] prepare them well I didn't I didn't
+[00:28:23] teach them right
+[00:28:25] you'd say the same thing about small
+[00:28:26] children we only have one parent in the
+[00:28:28] room but like
+[00:28:30] when one's three-year-old daughter acts
+[00:28:33] up do you think like ah what a rotten
+[00:28:35] kid or do you think like I'm not doing
+[00:28:37] as good a job as I probably should as a
+[00:28:38] parent
+[00:28:40] who's responsible the animal trainer the
+[00:28:44] child's parent there's a certain sense
+[00:28:47] in which like we don't try children as
+[00:28:49] adults and there's a reason for this we
+[00:28:52] don't think that they're completely in
+[00:28:53] control of their actions
+[00:28:59] what's going on there what are they
+[00:28:59] missing
+[00:29:04] or maybe we're maybe will resist this
+[00:29:04] maybe we're like that's that's just
+[00:29:06] that's how that San unfortunate aspect
+[00:29:08] of our society that we don't hold
+[00:29:10] children and animals responsible for
+[00:29:11] their actions and really where does it
+[00:29:14] stop right if we say like the problem
+[00:29:17] with holding a child responsible for
+[00:29:18] their action is that a child is pretty
+[00:29:20] much like almost wholly a product of
+[00:29:21] their own environment so if they're
+[00:29:23] acting badly it's not their fault it's
+[00:29:25] their parents fault and all the people
+[00:29:27] that like made them into a rotten little
+[00:29:28] kid
+[00:29:29] the kid doesn't voluntarily become a
+[00:29:32] rotten kid
+[00:29:52] they can still choose the way that they
+[00:29:52] act
+[00:30:07] small child that's that's a precocious
+[00:30:07] small child or dog
+[00:30:21] see that's what I'm wondering about dogs
+[00:30:21] and perhaps small children as well does
+[00:30:23] this ever really occur to like an animal
+[00:30:26] say like you know what I have options
+[00:30:28] here like
+[00:30:30] if I'm out walking my dog and a squirrel
+[00:30:32] runs across the road do I like
+[00:30:36] do you would anybody like what's the
+[00:30:39] like how should we approach this are we
+[00:30:40] thinking that the dog and I realized we
+[00:30:43] have no idea what's going in the dog's
+[00:30:44] head we really have very little idea
+[00:30:46] what's going on in small children's
+[00:30:48] heads as well and we have a slightly
+[00:30:49] better access because they speak our
+[00:30:51] language kinda
+[00:30:58] but my sense is when the squirrel runs
+[00:30:58] across the road my dog isn't sitting
+[00:30:59] there thinking itself like alright I've
+[00:31:01] got options here I can try to pull up
+[00:31:04] the leash and go get the squirrel or I
+[00:31:06] can say like oh he doesn't like it when
+[00:31:09] I pull on the leash so maybe I don't
+[00:31:11] like hell let's be a good dog and not
+[00:31:12] pull on the leash do I think my dog or
+[00:31:15] do I think that my dog is just being
+[00:31:17] like squirrel pee and like that's it
+[00:31:18] it's just like one-track mind
+[00:31:28] just because they didn't feel like
+[00:31:28] chasing the squirrel
+[00:31:35] although when I trained like like I do
+[00:31:35] something like self-restraint training
+[00:31:37] with my dog and I like see her struggle
+[00:31:39] sometimes like with leave it I'll put
+[00:31:42] the treat down I'll be like leave it and
+[00:31:43] she's just like
+[00:31:50] and I'm wondering like is there are
+[00:31:50] there options there is the dogs and they
+[00:31:51] were saying like all right I've got I've
+[00:31:52] got choices and I'm not really sure if
+[00:31:55] that is what's gone on in my dog's head
+[00:31:56] I think possibly what's going on is that
+[00:31:59] like I've trained my dog to do when I
+[00:32:01] say leave it that's a cue that they say
+[00:32:03] like all right so I don't like whatever
+[00:32:05] I do it like I don't move with leave it
+[00:32:07] or they I don't go after the treat with
+[00:32:08] leave it and I don't even think it's as
+[00:32:11] sophisticated as like because if I don't
+[00:32:14] I'll get more treats afterwards
+[00:32:17] it's just kind of like a conditioned
+[00:32:19] response and if it is
+[00:32:21] the dogs just going to do whatever the
+[00:32:23] dogs been trained to do never ever stops
+[00:32:26] and makes any real decisions for
+[00:32:28] themselves never really makes any
+[00:32:30] choices this is this extra thing that
+[00:32:31] Aristotle is tossing into the mix he's
+[00:32:33] saying
+[00:32:34] choice
+[00:32:36] know where he's using this Pro I racist
+[00:32:38] choice is a different thing than
+[00:32:41] voluntariness and that's what we need
+[00:32:44] like you can't make choices about things
+[00:32:47] that are not voluntary or involuntary
+[00:32:49] choices are all about the voluntary but
+[00:32:51] it's a special class of the voluntary
+[00:32:53] saying you had your hand up
+[00:33:04] conditioned response
+[00:33:04] [Music]
+[00:33:12] you praise the dog because it's part of
+[00:33:12] the training right
+[00:33:25] yeah
+[00:33:25] yeah can I can I put can I put some air
+[00:33:28] quotes over chooses there I can put it
+[00:33:31] around whatever I want I'm the teacher
+[00:33:32] but
+[00:33:33] but yeah I like I
+[00:33:37] totally see where you're coming from by
+[00:33:39] the way
+[00:33:41] and I agree that it's oh it's much fear
+[00:33:45] with small children than it is with
+[00:33:46] animals I'm even more inclined to think
+[00:33:48] that like small children make something
+[00:33:50] like choices than animals do I also
+[00:33:52] think that like I can this kind of like
+[00:33:54] approach to it where I'm saying like I
+[00:33:57] don't know if the animal is actually
+[00:33:58] making any choices I think the animal is
+[00:34:00] just doing what it's been trained and
+[00:34:01] conditioned to do and when I praised the
+[00:34:03] dog after like not chasing the squirrel
+[00:34:06] what I'm doing is I'm trying to I'm
+[00:34:07] trying to keep that habit nice and
+[00:34:10] sedimented right I want to keep praising
+[00:34:12] it because if I don't keep praising it
+[00:34:13] then the then the dog might lose it and
+[00:34:17] when the dog fails to do what I want
+[00:34:19] them to do fails to act well
+[00:34:22] maybe I'll think to myself like it's
+[00:34:25] because I didn't train them very well
+[00:34:27] there are no bad dogs just bad owners
+[00:34:49] then I'd wonder like what's going on
+[00:34:49] with this dog man
+[00:34:52] I'm not sure if I would believe that the
+[00:34:54] dog said like I could go pee outside or
+[00:34:56] I could pee on the carpet you know what
+[00:34:58] it's pee on the carpet cuz F him that's
+[00:35:00] why although like I don't at the same
+[00:35:03] time like I don't know if anybody makes
+[00:35:05] decisions like that - right
+[00:35:18] it's raining outside right yeah then we
+[00:35:18] could say like the dog fears wit paws
+[00:35:21] more than it does whatever is associated
+[00:35:23] with peeing on the carpet
+[00:35:25] in which case I don't know like
+[00:35:36] you would still blame the dog I could
+[00:35:36] see that uh maybe my question is I'm not
+[00:35:39] sure how productive it would be to blame
+[00:35:41] the dog I'm not sure if blaming the dog
+[00:35:43] could be like bad dog I don't know if
+[00:35:45] that really fixes the problem maybe I
+[00:35:49] have to get the dog to overcome its fear
+[00:35:50] of wet paws and I'm gonna it's like aa
+[00:35:52] the dog is so scared of the rain that it
+[00:35:55] like won't pee outside it'll be in the
+[00:35:56] house instead I need to get the dog less
+[00:35:59] afraid of the rain maybe we could say
+[00:36:01] the same thing about a small child too
+[00:36:14] right so it's not the dog's fault that
+[00:36:14] it's afraid of the rain right it just is
+[00:36:16] afraid of the rain yeah
+[00:36:24] yeah okay yeah then we're maybe closer
+[00:36:24] were on more of the same page or closer
+[00:36:27] in the book then then I thought before
+[00:36:29] but yeah yeah yeah totally same with a
+[00:36:31] small child if a small child acts badly
+[00:36:33] what I'm thinking to myself is like I
+[00:36:34] got to figure out like how to get this
+[00:36:35] like something was going on with this
+[00:36:37] kid the kids peeing on the carpet
+[00:36:38] instead of outside must be afraid of the
+[00:36:40] rain or something like that right the
+[00:36:43] kids the kids coloring on the walls
+[00:36:45] instead of like on the paper I need to
+[00:36:48] get them to understand that like there's
+[00:36:50] a difference between the walls I know
+[00:36:51] they're both flat and white but like you
+[00:36:54] can't draw on the wall it's the same way
+[00:36:56] that you can on the paper I got to get
+[00:36:57] the kid to understand that because if
+[00:36:58] they don't understand that and they're
+[00:37:00] gonna make this mistake right
+[00:37:02] but it's my responsibility
+[00:37:04] not the kids not the dogs
+[00:37:08] what we say the same thing about an
+[00:37:10] adult human like where does it where
+[00:37:12] does it stop we're kind of like giving
+[00:37:14] this benefit of the doubt and saying
+[00:37:15] like the dog is just a product of its
+[00:37:17] environment and natural proclivities
+[00:37:19] child too but like you me yeah
+[00:37:36] the whole notion of like consequences
+[00:37:36] beyond the immediate is just a foreign
+[00:37:38] thing
+[00:37:40] hmm
+[00:37:48] so if it's like coloring on the walls
+[00:37:48] it's not just oh the walls are prettier
+[00:37:50] now it's like and somebody's got to
+[00:37:52] clean it
+[00:37:54] yeah and that yeah
+[00:37:56] and then the house smells like pain for
+[00:37:58] days nobody likes that yeah
+[00:38:10] of what the consequences of our actions
+[00:38:10] are going to be we're getting closer to
+[00:38:12] the sort of thought process that's going
+[00:38:14] on with a choice here yeah there's
+[00:38:16] something Aristotle identifies that an
+[00:38:18] order for something to be chosen and
+[00:38:20] that this is more than just voluntary
+[00:38:22] it's a special case of the voluntary he
+[00:38:24] says there needs to be some form of
+[00:38:25] deliberation and
+[00:38:28] deliberation is about is has to do with
+[00:38:31] thinking about
+[00:38:34] [Applause]
+[00:38:36] ends and the means to them
+[00:38:44] there's some means-ends thinking
+[00:38:44] associated with deliberation to stop and
+[00:38:46] think about like what are the
+[00:38:47] consequences of this action going to be
+[00:38:48] what are the consequences that I want to
+[00:38:51] bring about right what are my goals and
+[00:38:53] how do I get to those goals and there's
+[00:38:56] a way in which like this dog could be
+[00:38:58] sitting inside like what are my goals
+[00:38:59] squirrel how do I get to it squirrel let
+[00:39:01] go I go right after the squirrel but
+[00:39:03] this seems like it's all too collapsed
+[00:39:05] there's no thinking through this is this
+[00:39:09] is what that word Pro I racists
+[00:39:19] sometimes it's translated as thinking
+[00:39:19] through
+[00:39:26] there's no deliberative process going on
+[00:39:26] there that's just kind of like an
+[00:39:27] immediate like object of desire pursuit
+[00:39:29] of object of desire that's not the
+[00:39:31] liberation just yet there needs to be a
+[00:39:32] separation between the ends and the
+[00:39:35] means to the end there's got to be like
+[00:39:37] a little bit of like a process of like
+[00:39:39] choosing what you're going after
+[00:39:42] maybe begging the question there when I
+[00:39:44] say choosing where you're going after
+[00:39:45] identifying what you're after
+[00:39:47] identifying the means to that end and
+[00:39:49] saying I'm going to take this route to
+[00:39:51] the thing that I want and the thing that
+[00:39:53] the end the thing that's the end needs
+[00:39:57] to be something relatively special as
+[00:39:59] well Aristotle makes a distinction here
+[00:40:01] when he's talking about ends and the
+[00:40:03] object of any kind of morally
+[00:40:06] deliberative choice is what he calls a
+[00:40:09] wish or a rational wish
+[00:40:14] and it's not necessary really to get
+[00:40:16] into the technicalities I suppose up
+[00:40:18] exactly what a rational wish is or maybe
+[00:40:20] it is necessary and I'm just recognizing
+[00:40:22] that it's going to take it would take us
+[00:40:23] days days to untangle what exactly a
+[00:40:26] rational wish is supposed to be the word
+[00:40:29] that he uses there is bool ASIS but I
+[00:40:30] will note that it's not the same thing
+[00:40:33] as
+[00:40:35] desire
+[00:40:36] or spirit
+[00:40:39] Aristotle identifies these two things as
+[00:40:42] well Dumas and epithelia and he says
+[00:40:45] like these are two ways of kind of like
+[00:40:47] orienting something towards towards an
+[00:40:50] end
+[00:40:51] desire in spirit or that that's the sort
+[00:40:54] of stuff that moves animals and small
+[00:40:55] children to pursue things but these are
+[00:40:57] immediate desire is like I have an
+[00:41:00] object of desire and I pursue the object
+[00:41:02] I'm inclined to pursue the object of
+[00:41:03] desire but a rational wish is not the
+[00:41:07] same thing as a desire mostly because a
+[00:41:10] desire is chosen by the body I suppose
+[00:41:14] or by the irrational soul desires are
+[00:41:17] part of that irrational soul
+[00:41:20] the animal soul
+[00:41:23] whereas a rational wish is something
+[00:41:25] that a human can kind of land on maybe
+[00:41:29] one way that we can think about this if
+[00:41:30] we want to go to like step back a little
+[00:41:32] bit put this in somewhat platonic terms
+[00:41:34] is irrational which could be like I
+[00:41:37] choose the good right and it's something
+[00:41:40] that's apprehended by the mind by the
+[00:41:42] intellect rather than somatically
+[00:41:45] my desire for a cupcake I don't know how
+[00:41:49] much rational thinking there's do I have
+[00:41:51] a rational wish for a cupcake or do I
+[00:41:52] just have a somatic desire for a cupcake
+[00:42:04] perhaps in a manner of speaking but I
+[00:42:04] don't desire world peace and a cupcake
+[00:42:06] the same way those seem like maybe
+[00:42:08] different things right and Aristotle is
+[00:42:10] trying to identify a difference between
+[00:42:12] a rational wish and these things desire
+[00:42:15] and spirit these things that are part of
+[00:42:18] my irrational soul whereas boule Cesare
+[00:42:20] this rational wish this is part of like
+[00:42:22] my rational soul this is what's chosen
+[00:42:24] there's something that's identified as
+[00:42:27] choice worthy and that we need to kind
+[00:42:29] of like find some means to that end and
+[00:42:32] when I do this I'm making a choice and
+[00:42:35] this is praise or blame worthy
+[00:42:46] it's a special case of voluntary actions
+[00:42:46] that involve deliberation
+[00:42:49] where the ends that I'm deliberating
+[00:42:51] about are
+[00:42:53] identified as choice worthy through some
+[00:42:55] kind of rational faculty I have a
+[00:42:58] rational wish
+[00:43:00] identify the means to that end
+[00:43:03] and I pursue them that's a choice and
+[00:43:06] that's the sort of thing that you can be
+[00:43:08] held morally praise or blame worthy
+[00:43:10] forth morally praiseworthy if the thing
+[00:43:12] that you identify as your rational which
+[00:43:15] is
+[00:43:16] actually praiseworthy right if it's
+[00:43:19] actually a choice worthy thing if it's
+[00:43:21] actually a good thing if I mistake the
+[00:43:23] beautiful and beneficial things for like
+[00:43:26] ugly and harmful things if I'm if I
+[00:43:28] think to myself like that's choice
+[00:43:30] worthy but it turns out to not be if I'm
+[00:43:32] confused about what's good and bad oh
+[00:43:35] it's rationally choice worthy
+[00:43:37] then my action is blameworthy yes
+[00:43:57] yeah I want that or something yeah I
+[00:43:57] want
+[00:43:58] I want to take those steroids because
+[00:44:01] then I'll get like big and strong is
+[00:44:02] this the sort of thing that you have in
+[00:44:04] mind or
+[00:44:09] I want to eat that brownie because it's
+[00:44:09] going to induce an altered state
+[00:44:12] like is this like this
+[00:44:16] because it's gonna make me healthy is
+[00:44:19] this what you had in mind okay I was
+[00:44:21] going all dark rats your leg thing in
+[00:44:22] Lego but it was good I'm gonna eat this
+[00:44:24] salad not because I have an immediate
+[00:44:26] desire for it but because I have a
+[00:44:28] rational wish for bodily health and I
+[00:44:30] know that the silence means yeah exactly
+[00:44:31] that's it the salad is chosen and you're
+[00:44:35] morally praise or blame worthy for it
+[00:44:43] that part makes sense at least right
+[00:44:43] when I feel like go when you decide that
+[00:44:45] like a salad is healthy and that's
+[00:44:47] something that I comprehend rationally I
+[00:44:49] don't just like have this kind of like
+[00:44:51] irrational animal desire for it
+[00:44:55] or if we're talking about spirit a kind
+[00:44:58] of like a spirited response anger tends
+[00:44:59] to get associated with spirit an awful
+[00:45:01] lot for Aristotle the example that I
+[00:45:04] always come back to is one that like
+[00:45:11] when I when I was younger I was playing
+[00:45:11] basketball with my sister and she wasn't
+[00:45:13] really paying attention I threw up a
+[00:45:14] shot and it bounced off of the rim and
+[00:45:17] it came kind of flying over and it hit
+[00:45:18] her in the head I don't know if you've
+[00:45:20] ever been hit unexpectedly by a
+[00:45:21] basketball in the head but it really
+[00:45:23] hurts and
+[00:45:25] the ball hit her in the head and she
+[00:45:27] like was like oh and I like came over I
+[00:45:30] was like are you okay and she stood up
+[00:45:32] and just whacked me and I was like woah
+[00:45:35] I am I kind of like scolded her a little
+[00:45:38] bit I was like this is what you do when
+[00:45:39] you're hurt you just like hit the
+[00:45:40] nearest person this was I was completely
+[00:45:43] involuntary non-voluntary it was a non
+[00:45:46] voluntary act I did not mean to hit you
+[00:45:48] in the head with the basketball why are
+[00:45:50] you hitting me back but this is the sort
+[00:45:52] of like this is what spirit does spirit
+[00:45:54] is kind of like this
+[00:45:56] this anger that lashes out it can be
+[00:45:59] harnessed for good there is such a thing
+[00:46:00] as righteous anger but it can also be
+[00:46:03] the sort of thing that like you lose
+[00:46:04] control of them and you hit your brother
+[00:46:05] for something that he didn't even do
+[00:46:07] purpose what's wrong with these people
+[00:46:25] can we get you a microphone because I
+[00:46:25] think I think this is gonna be
+[00:46:27] interesting I like I like statements
+[00:46:30] that start with I'm not sure if I agree
+[00:46:31] with Aristotle
+[00:46:33] could be dangerous yeah and just keep in
+[00:46:36] mind you're probably wrong yeah
+[00:46:39] so so yeah so what's the what's the
+[00:46:42] difficulty I'm thinking of like a
+[00:46:44] hypothetical scenario where someone puts
+[00:46:48] a gun to someone's head and say I'm
+[00:46:50] gonna kill their Chuck you know I'm
+[00:46:51] gonna kill your child unless you rob
+[00:46:53] this bank well they're gonna go rob the
+[00:46:55] bank and then I don't think they're
+[00:46:57] gonna feel regret that they robbed the
+[00:47:00] bank rather than getting their child
+[00:47:02] killed in which case we might think that
+[00:47:04] like they did the right thing and the
+[00:47:07] right thing in that scenario was to rob
+[00:47:09] the bank yes yeah you prevented a
+[00:47:11] greater evil by committing a lesser evil
+[00:47:13] mm-hmm made the right choice
+[00:47:22] so they didn't feel regret did they feel
+[00:47:22] some relief or pleasure
+[00:47:24] or maybe they felt a combination of the
+[00:47:26] two they're like I wish that the bank
+[00:47:29] didn't mean robbed and they'd be blamed
+[00:47:30] for robbing yeah when Aristotle talks
+[00:47:33] about these things I'm not so sure if
+[00:47:35] you do disagree with Aristotle about
+[00:47:36] this because he identifies this and he's
+[00:47:37] like this is a whole class of things
+[00:47:39] that we call excusable the and sometimes
+[00:47:42] and we do all kinds of weird things with
+[00:47:44] it sometimes we identify like that was
+[00:47:45] wrong and you shouldn't have done it but
+[00:47:46] come on like we could really expect
+[00:47:49] anybody to do differently and sometimes
+[00:47:51] this has to do with questions if we're
+[00:47:52] kind of gonna bring it back to character
+[00:47:54] because we kind of do we're really
+[00:47:55] really close to bringing it back to like
+[00:47:57] the development of one's own character
+[00:47:58] we have plenty of time to but if we want
+[00:48:00] to bring it back to a question of
+[00:48:02] character we might say something like
+[00:48:06] you acted in a way that was consistent
+[00:48:09] with like the character required for
+[00:48:11] good actions in normal circumstances you
+[00:48:14] were in really weird abnormal
+[00:48:17] circumstances circumstances that are so
+[00:48:19] weird that it just doesn't make sense to
+[00:48:21] try to prepare for them so if we're
+[00:48:23] wondering like how can we develop our
+[00:48:25] character such that like we're going to
+[00:48:27] act the right way and we're thinking to
+[00:48:28] ourselves like well you got to account
+[00:48:29] for the case where like the person comes
+[00:48:31] in and hold a gun to your head or like
+[00:48:33] kidnaps your child we might be like that
+[00:48:34] happens so rarely it just makes no sense
+[00:48:36] to try to prepare for it or maybe it was
+[00:48:39] just not the sort of thing that could
+[00:48:40] have been anticipated in which case
+[00:48:42] we'll say something like alright maybe
+[00:48:43] it was bad but it's excusable because
+[00:48:45] it's not reasonable to expect that
+[00:48:47] somebody would have prepared themselves
+[00:48:48] from it or maybe we say that was a
+[00:48:50] really really tough choice
+[00:48:53] reasonable people will disagree about
+[00:48:55] what the right thing to do was and it's
+[00:48:57] excusable for that reason maybe it was
+[00:48:59] bad maybe it was good we're not sure but
+[00:49:01] we're not even gonna get into whether it
+[00:49:03] was good or bad because it was a tough
+[00:49:04] enough choice that like my guess and if
+[00:49:07] the person is experiencing pain or
+[00:49:08] regret we might even identify that like
+[00:49:12] that pain or regret is not necessarily
+[00:49:14] warranted maybe they really shouldn't
+[00:49:16] feel ashamed of what they do
+[00:49:19] but maybe they just regret that the have
+[00:49:22] you ever been in this situation where
+[00:49:24] something bad happens to somebody and
+[00:49:25] you're like I'm sorry and they're like
+[00:49:26] why are you sorry you didn't do it and
+[00:49:28] you're like I'm not like apologizing for
+[00:49:31] what I did but I'm just kind of like I'm
+[00:49:33] bummed you were in that situation
+[00:49:34] Aristotle says maybe that's the
+[00:49:35] appropriate response to these sorts of
+[00:49:37] scenarios
+[00:49:39] maybe in other sorts we sympathize
+[00:49:43] sometimes we praise people for enduring
+[00:49:45] these tough like Sophie's Choice type
+[00:49:47] scenarios we're just kind of like wow
+[00:49:48] like you whatever you like you chose
+[00:49:51] this one or you chose this other one but
+[00:49:52] like you went through a really really
+[00:49:54] tough ordeal I'm not sure if praise is
+[00:49:56] the right thing to do there but
+[00:49:57] certainly not necessarily blame for
+[00:50:00] doing those things right and yeah that
+[00:50:04] the pleasure and relief in the pain and
+[00:50:05] regret that are felt seem to not always
+[00:50:08] line up with what's appropriate so we
+[00:50:10] might kind of bring back to bear this
+[00:50:11] question of like is the pleasure
+[00:50:13] appropriately felt is the pain or regret
+[00:50:15] appropriately felt this might have to do
+[00:50:17] with like the way that we respond to it
+[00:50:19] whether we respond with praise or blame
+[00:50:20] but yeah there is a weird nasty middle
+[00:50:23] ground of cases where like everyone's
+[00:50:25] just like what what can you do yeah
+[00:50:28] where we would say like those actions
+[00:50:31] are excusable or we extend sympathy
+[00:50:34] towards the person who had to go through
+[00:50:35] that yeah does that kind of lie you
+[00:50:39] wouldn't necessary class but I mean
+[00:50:40] would he classify it as volunteer
+[00:50:43] if well it has been something that has
+[00:50:46] to be something that you feel pleasure
+[00:50:47] doing oh right yeah yeah I see what
+[00:50:50] you're saying so if they felt regret
+[00:50:52] after choosing to rob the bank rather
+[00:50:54] than letting their child get murdered
+[00:50:55] would we say that they voluntarily chose
+[00:50:58] it if they felt pain or regret
+[00:51:00] afterwards Aristotle wouldn't say like
+[00:51:02] no they had to be dragged into this they
+[00:51:05] didn't really want to rob the bank they
+[00:51:07] were robbing the bank against their will
+[00:51:09] involuntarily
+[00:51:11] and it's a weird mixed case because
+[00:51:14] every if you break the action into its
+[00:51:16] smaller component actions every single
+[00:51:18] one of those things was willed right
+[00:51:20] they voluntarily walked into the bank
+[00:51:22] they voluntarily took out the gun they
+[00:51:25] voluntarily passed the note to the
+[00:51:26] teller they voluntarily took the money
+[00:51:28] and walked away like all of those little
+[00:51:30] steps were voluntary and for each of
+[00:51:33] those steps they were maybe even
+[00:51:34] engaging in deliberation right they were
+[00:51:36] like alright I got to get the money what
+[00:51:38] do I need to do I need to walk into the
+[00:51:39] bank I need to pull out the gun I need
+[00:51:40] to give the and all this stuff but if we
+[00:51:44] ask them like did you mean to rob the
+[00:51:46] bank they would have said like no I
+[00:51:48] didn't mean the rob thing I meant to
+[00:51:49] save my child
+[00:51:50] that the child was the real end right
+[00:51:53] saving the life of a child was the real
+[00:51:55] end and it seemed like the robbing of
+[00:51:57] the bank was the only means to that end
+[00:51:59] yes Georgio
+[00:52:12] that's where it gets a little a little
+[00:52:12] trickier right well what's the what's
+[00:52:14] the end that I'm aiming at
+[00:52:17] trying to get the money from the bank
+[00:52:20] so that's
+[00:52:22] but that's what's chosen right I
+[00:52:26] choose
+[00:52:28] this end of getting the money from the
+[00:52:30] bank and I find a means to that end
+[00:52:34] namely I kidnapped this guy's kid and I
+[00:52:37] get him or her to do it for me right so
+[00:52:40] it seems like that's totally cuz and
+[00:52:41] when the and when that person gets the
+[00:52:44] money are they like aha good success got
+[00:52:48] what I wanted if they feel good about it
+[00:52:50] at the end then like yeah that was
+[00:52:52] totally voluntary on their part they
+[00:52:54] said about a set of actions that ends
+[00:52:58] with the bank being robbed in them
+[00:52:59] having the money and they feel good
+[00:53:01] about it when it's all said and done
+[00:53:03] they voluntarily
+[00:53:06] did they voluntarily robbed the bank
+[00:53:08] they voluntarily pulled this caper that
+[00:53:11] that involved the bank being robbed
+[00:53:13] right or they robbed the bank through
+[00:53:16] this other person Stanton then O'Neill
+[00:53:19] then Francesca
+[00:53:27] maybe that's where we want to go by the
+[00:53:27] way
+[00:54:01] this one which case like relief and
+[00:54:01] regret are mixed
+[00:54:11] yes
+[00:54:11] they're linked together because one is a
+[00:54:13] means to the other which is the egg
+[00:54:22] yeah and in which case we might say to
+[00:54:22] that person who feels regret about the
+[00:54:24] bank being robbed but relief that their
+[00:54:26] child was saved we might kind of pin
+[00:54:29] them down some people do like have some
+[00:54:32] sort of like survivor's guilt or like
+[00:54:34] guilt after having gone through
+[00:54:35] something like that and it seems like
+[00:54:37] one of the things that we need to do in
+[00:54:39] order to maintain their like
+[00:54:40] psychological health is to get them to
+[00:54:42] understand that like you should not feel
+[00:54:43] guilty or ashamed for this that the
+[00:54:46] regret that you're feeling or the pain
+[00:54:48] that you're feeling is in fact not
+[00:54:49] appropriate
+[00:54:51] does that make sense that if it was in
+[00:54:54] fact a worthy goal to save the life of
+[00:54:55] your child and if robbing the bank was
+[00:54:58] the only means to that end we would say
+[00:55:01] like yeah sure robbing a bank is a
+[00:55:03] shameful thing to do but it's not as bad
+[00:55:05] as allowing your child to die so that
+[00:55:07] was the right choice and somebody was
+[00:55:09] just like oh I still feel bad about it
+[00:55:10] we might want to try to get them to
+[00:55:12] understand that like 9 you really
+[00:55:13] shouldn't feel bad about that
+[00:55:15] especially if that bad feelings the sort
+[00:55:18] of thing that's gonna get in the way of
+[00:55:19] their flourishing right so yeah it's
+[00:55:22] certainly there's a mixture of voluntary
+[00:55:24] and involuntary this is exactly like
+[00:55:26] that's because it's one of these like
+[00:55:28] pesky mixed cases right and I'll agree
+[00:55:31] with you that like I'm not sure if
+[00:55:33] Aristotle Scott liked all of his bases
+[00:55:35] covered here but
+[00:55:41] it's a decent first stab at trying to
+[00:55:41] like parse out like the interesting and
+[00:55:44] relevant features of these cases
+[00:55:50] do you have something that you would
+[00:55:50] propose that would be better than the
+[00:55:52] way that we're doing
+[00:55:54] still working on all right cool I mean
+[00:55:57] we've got a you've got a what's it
+[00:55:59] called a reflection prompt right that's
+[00:56:01] about exactly this topic so yeah do keep
+[00:56:04] working on it if you disagree with
+[00:56:05] Aristotle that's fabu
+[00:56:08] just means you're gonna be wrong
+[00:56:12] not this in this case I'm really not
+[00:56:15] sure if he's if he's right I'm not sure
+[00:56:17] if I can see like an obvious other way
+[00:56:19] through this but I'm not sure if he's
+[00:56:20] right either one of the other problems
+[00:56:22] that we're running into is this question
+[00:56:23] of like how much control do I have over
+[00:56:26] these rational wishes as well Francesca
+[00:56:46] it's just about the prime minister and
+[00:56:46] the pig okay
+[00:56:53] which one it seemed it's in the new
+[00:56:53] season is it okay I haven't seen the new
+[00:56:56] season so is this a spoiler or can you
+[00:57:00] tell us what the scenarios without
+[00:57:00] ruining it
+[00:57:11] so that he doesn't get caught for this
+[00:57:11] one thing and it times it's like this
+[00:57:13] whole
+[00:57:20] yeah what's the what's the end for the
+[00:57:20] boy what's what a what is this kind of
+[00:57:22] like if we say why'd you do that I did
+[00:57:24] this for this why'd you do that I did
+[00:57:26] this for this what's what's the goal is
+[00:57:28] it to to not get exposed is that a is
+[00:57:33] that a praiseworthy goal
+[00:57:40] yeah and this is how lots of like lots
+[00:57:40] of like live snowballs start right you
+[00:57:43] do something that you're ashamed of you
+[00:57:45] don't want anybody to find out so you
+[00:57:47] start lying and now you have to tell
+[00:57:48] another line I have to tell another line
+[00:57:50] now you have to tell another line now
+[00:57:51] you have to do this other thing and I
+[00:57:52] have to kill this person cuz they found
+[00:57:54] out like it just keeps going and going
+[00:57:56] and going right and then we wonder like
+[00:57:58] ah these were all like necessary means
+[00:58:00] to the end yes but the end was a
+[00:58:02] cowardly end right
+[00:58:13] yeah
+[00:58:13] so I think with the way that Aristotle
+[00:58:15] would approach Issus he would say
+[00:58:16] something like all of these things were
+[00:58:19] voluntary the kid was engaged in like
+[00:58:21] genuine legit deliberation they had an
+[00:58:24] end in mind that was rationally chosen
+[00:58:26] and they were like pursuing means to
+[00:58:28] that end
+[00:58:29] they're engaged in
+[00:58:32] phronesis this is the intellectual
+[00:58:34] capacity that's involved in making these
+[00:58:37] sorts of moral choices Aristotle calls
+[00:58:39] it from Asus sometimes this is called
+[00:58:41] practical wisdom
+[00:58:49] it's about the identification of like
+[00:58:49] choice worthy ends and pursuing the
+[00:58:52] means to those ends
+[00:58:59] the kids definitely making a choice our
+[00:58:59] question now is like was it a reasonable
+[00:59:01] choice or was it not a reason which was
+[00:59:03] was it a good choice was a bad choice
+[00:59:04] was it a virtuous choice was it a
+[00:59:06] vicious choice and it seems like it's a
+[00:59:08] vicious one right if though if at the
+[00:59:10] end of the day the whole goal is to like
+[00:59:11] not get caught for something else bad
+[00:59:14] that you did
+[00:59:26] this is also something to think about
+[00:59:26] you know sometimes I gotta confess like
+[00:59:29] when sometimes when people talk about
+[00:59:32] privacy and the right to privacy I'm
+[00:59:33] just kind of like
+[00:59:35] I'm not sure what this right really
+[00:59:37] means and then they'll say somebody else
+[00:59:39] say something like if you have nothing
+[00:59:40] to hide you have nothing to worry about
+[00:59:41] and the pro privacy folks are like what
+[00:59:44] a ridiculous thing to say and there's
+[00:59:45] another part of me it's just kind of
+[00:59:46] like is it really all that ridiculous
+[00:59:50] like maybe maybe you never have to worry
+[00:59:54] about keeping any secrets if you never
+[00:59:56] do anything that's shameful
+[00:59:58] maybe the like this is how I get myself
+[01:00:01] into these situations where it's like I
+[01:00:02] have no choice but to do a bad thing
+[01:00:04] because like I exposed myself in the
+[01:00:06] first place
+[01:00:39] totally yeah so what about if somebody
+[01:00:39] is a serial killer and they
+[01:00:40] one of two things could be going on here
+[01:00:43] right they could be an Craddock or they
+[01:00:46] could be sorry they could be a Craddock
+[01:00:49] it could be an a Craddock serial killer
+[01:00:51] or you could be a vicious serial killer
+[01:00:53] are we aware of that it like do we
+[01:00:55] remember what the difference between
+[01:00:57] crosses and Vice are what's crosses mean
+[01:01:01] hints democratise
+[01:01:11] not choosing rule processes rule daymo
+[01:01:11] Crassus is ruled by the de mas which is
+[01:01:13] the common people
+[01:01:14] the a Craddock soul is not in rule of
+[01:01:18] itself
+[01:01:19] the irrational soul all of our dislike
+[01:01:22] spirit and desire just kind of leads the
+[01:01:25] way and I have a rational soul that's
+[01:01:27] watching it all unfold and it's just
+[01:01:28] like oh I wish we didn't do that and I
+[01:01:32] rationally wish that we didn't do that
+[01:01:33] and but like desire and spirit just went
+[01:01:36] out every time and it's just kind of
+[01:01:37] like oh we're doing this anyway right
+[01:01:39] this is that like
+[01:01:42] there's the cupcake and you're like I
+[01:01:44] really shouldn't eat that because it's
+[01:01:46] very
+[01:01:52] uncontrolled you're dissolute you're an
+[01:01:52] intemperate person right
+[01:01:55] but then there's this other version
+[01:01:59] where the person says
+[01:02:02] murdering lots of people is my rational
+[01:02:06] wish I've decided that this is choice
+[01:02:08] worthy
+[01:02:10] this would be a vicious person right
+[01:02:12] somebody who like it's not just that
+[01:02:14] they're that they're rational soul and
+[01:02:17] they're irrational soul are out of whack
+[01:02:18] with one another and the irrational soul
+[01:02:20] is stronger it's that they're irrational
+[01:02:22] soul has been perverted and thinks that
+[01:02:24] bad things are good things and good
+[01:02:26] things or bad things they think that the
+[01:02:28] choice worthy things are not choice
+[01:02:30] worthy and vice versa so what do we do
+[01:02:32] about that is this in their control do
+[01:02:35] you have any control over the things
+[01:02:37] that you desire
+[01:02:38] do you have any control over things what
+[01:02:41] like what do you think mood would
+[01:02:42] Aristotle save us an Aristotle look do
+[01:02:43] we have any control over the things that
+[01:02:44] we desire
+[01:02:46] he would say yes
+[01:02:49] but it's a little bit complicated how do
+[01:02:52] you control your desires
+[01:02:54] you gotta train them right it's a bit
+[01:02:56] you Asian so maybe the option to like
+[01:03:00] have control over yourself maybe that
+[01:03:02] was in the past right we're holding you
+[01:03:05] blameworthy now because you've exposed
+[01:03:07] something about like in the past you did
+[01:03:09] not choose to train yourself properly
+[01:03:10] how do I train myself well I identify I
+[01:03:14] identify like the sort of person that I
+[01:03:16] want to be and I wonder about like are
+[01:03:18] my desires in line with what I want them
+[01:03:19] to be oh if they're not I need to start
+[01:03:21] training the desires through habituation
+[01:03:22] and practice and all of these things but
+[01:03:24] what if we're still in this in this
+[01:03:27] second case what if we're talking about
+[01:03:28] the vicious person who when they're
+[01:03:30] there thinking themselves like you're
+[01:03:31] right maybe they even are reading the
+[01:03:34] Nicomachean ethics and they're just kind
+[01:03:35] of like Aristotle's totally right I need
+[01:03:37] to train my desires to be more in
+[01:03:40] keeping with my rational soul in my and
+[01:03:42] these rational wishes about like the
+[01:03:43] sort of person that I want to be but
+[01:03:45] they were so screwed up from a young age
+[01:03:48] that they've got all of the good and
+[01:03:51] beautiful things and all of the ugly and
+[01:03:53] horrible things and bad things just
+[01:03:55] completely switched
+[01:03:57] are they responsible
+[01:04:00] can they be held responsible for
+[01:04:02] themselves
+[01:04:05] if you're raised to think that good
+[01:04:08] things are bad things and bad things are
+[01:04:10] good things did you ever even really
+[01:04:13] have a chance
+[01:04:20] if it's just that your desire is
+[01:04:20] stronger than your than your rational
+[01:04:22] will we might be able to say like you've
+[01:04:25] had a chance to train yourself with
+[01:04:27] small children we might say something
+[01:04:28] like you haven't had a chance you have
+[01:04:30] to train yourself we don't expect small
+[01:04:31] children to train themselves we explain
+[01:04:33] their expect their parents to train them
+[01:04:35] right you get old enough though
+[01:04:38] their responsibility slowly shifts to
+[01:04:41] you and you don't get to say like and
+[01:04:43] I'm just a product in my environment
+[01:04:44] we're like you get to create your own
+[01:04:46] environment now right so like yes you're
+[01:04:49] a product for your environment but your
+[01:04:50] environments a product of you so it all
+[01:04:52] comes back to you you're still
+[01:04:54] responsible but if you've never really
+[01:04:56] had
+[01:04:58] the capacity to determine what was
+[01:05:01] rationally choice worthy if you're so
+[01:05:04] confused about the ends that you're just
+[01:05:07] you're a vicious person
+[01:05:09] you're like riddled with Vice the same
+[01:05:12] way that the virtuous person is like has
+[01:05:14] complete virtue this is the thing about
+[01:05:16] like virtue holism and aristotle seems
+[01:05:18] to be on board with this is that it's an
+[01:05:20] all-or-nothing affair if you don't have
+[01:05:21] all the virtues you don't really have
+[01:05:23] any of the virtues like you can approach
+[01:05:25] it but you just you can't be courageous
+[01:05:27] without being friendly and honest and
+[01:05:30] all of those other things they all kind
+[01:05:32] of come together can't be courageous
+[01:05:33] about being temperate every single
+[01:05:36] virtue needs all the other virtues and
+[01:05:37] if we can imagine somebody who's got it
+[01:05:39] all wrong
+[01:05:41] how could they possibly improve
+[01:05:43] themselves how are they ever gonna
+[01:05:46] realize that they've got it wrong they
+[01:05:48] might come into contact with other
+[01:05:49] people who disagree with them but
+[01:05:57] I don't know can we is it possible is it
+[01:05:57] possible that like we would find some
+[01:05:59] kind of meeting the meeting of the minds
+[01:06:00] between the wholly vicious person and
+[01:06:02] the wholly virtuous person
+[01:06:05] you can even look at the conversation
+[01:06:07] between Socrates and Thor Simitis were
+[01:06:09] these two people they seem to like have
+[01:06:11] diametrically opposed ideas of justice
+[01:06:13] right varied like radically different
+[01:06:16] ideas of justice and through semuc us is
+[01:06:18] willing to dig his heels in and say like
+[01:06:20] now I'm gonna keep defending this one
+[01:06:21] and I think you're being ridiculous and
+[01:06:23] foolish
+[01:06:25] do we think that it's possible that they
+[01:06:29] can settle this
+[01:06:30] rationally now early on in book 1
+[01:06:34] Aristotle says a lot of this project is
+[01:06:37] riding on the idea that we already have
+[01:06:40] some kind of intuitive sense of what's
+[01:06:41] right this is perhaps one of the one of
+[01:06:44] the
+[01:06:46] hallmarks if not one of the benefits of
+[01:06:48] a virtue approach to ethics is that we
+[01:06:51] reckon and we talked about this a little
+[01:06:52] bit last time that like one of the
+[01:06:54] criticisms is that this doesn't give us
+[01:06:56] prescriptions for action it doesn't give
+[01:06:57] us rules to determine what the right
+[01:06:59] thing and what the wrong thing is it
+[01:07:01] just assumes that we already know what
+[01:07:04] the right thing in the wrong thing is
+[01:07:05] and tells us like how do we become the
+[01:07:06] sort of people who just kind of
+[01:07:08] naturally do it where these actions just
+[01:07:10] kind of flow effortlessly through from
+[01:07:12] us they have to be chosen but we can't
+[01:07:14] be fighting ourselves in order to say
+[01:07:16] that like we're doing it virtuously
+[01:07:19] this assumes a lot that we already kind
+[01:07:22] of have an intuitive sense of what a
+[01:07:24] virtuous person looks like and if we
+[01:07:26] have it completely wrong what do we do
+[01:07:29] in book one Aristotle says if you have
+[01:07:32] no idea what a virtuous person looks
+[01:07:34] like if this is like a genuine mystery
+[01:07:36] to you if you're looking at like the
+[01:07:38] junkie on the sidewalk and like the
+[01:07:41] person who's
+[01:07:43] graduating from university that day
+[01:07:45] they're like side by side like next to
+[01:07:47] one another and you're kind of like
+[01:07:48] genuinely sitting there wondering like
+[01:07:50] know who's better off
+[01:07:52] Aristotle says this book just ain't for
+[01:07:55] you
+[01:07:56] this conversation alright it's we're
+[01:07:59] just assuming already that everybody's
+[01:08:00] got a pretty intuitive sense that like
+[01:08:03] the person who's graduating from
+[01:08:04] university is probably better off than
+[01:08:05] the junkie passed out on the sidewalk
+[01:08:07] and if you can't tell that
+[01:08:11] then there might just be no hope for you
+[01:08:14] you've been permanently damaged by your
+[01:08:17] parents or your environment he ends up
+[01:08:20] saying like the best we can hope for you
+[01:08:21] is that is that we can try to get you to
+[01:08:23] understand you should not be making any
+[01:08:25] decisions yourself you need to get other
+[01:08:28] people to make decisions for you and if
+[01:08:31] you're not willing to do that if you're
+[01:08:32] not willing to recognize like I've got
+[01:08:34] like my soul is broken I've got a
+[01:08:35] serious moral disability and I'm not
+[01:08:38] able to make choices for myself I need
+[01:08:39] other people make them for me if you're
+[01:08:41] not able to do that then maybe we're
+[01:08:43] entitled as a society to stop you from
+[01:08:45] making choices for yourself maybe by
+[01:08:47] imprisoning you maybe just we boot you
+[01:08:49] out of the community and say like go do
+[01:08:51] your dirty deed someplace else not here
+[01:08:52] with us
+[01:08:58] but is that person really responsible
+[01:08:58] did they have any choice in the matter
+[01:09:00] yes
+[01:09:23] they would have to have complete vice
+[01:09:23] right
+[01:10:00] yeah I think you're right to draw
+[01:10:00] attention to just like how weird a
+[01:10:02] completely vicious person would be right
+[01:10:03] this person who's beyond repair and
+[01:10:06] they're like we can like have we can
+[01:10:08] definitely have questions about like
+[01:10:10] what that would be like I think it this
+[01:10:13] is not necessarily the picture of like a
+[01:10:14] perfectly vicious person necessarily for
+[01:10:17] Plato but we get somebody like guy geez
+[01:10:19] right this is that myth of guy Jason
+[01:10:20] book 2 of Republic we get a picture of
+[01:10:22] like the most unjust person and the most
+[01:10:26] unjust person there is a very dangerous
+[01:10:29] person right they do injustice really
+[01:10:32] really well but when we start looking at
+[01:10:34] like all of the possible like virtues
+[01:10:36] that Aristotle's starts to kind of like
+[01:10:38] unfold for us we might wonder like is
+[01:10:40] that person completely vicious or are
+[01:10:43] they
+[01:10:44] virtuous in most respects and completely
+[01:10:47] vicious in just one way right they've
+[01:10:49] just got like they're very skilled at
+[01:10:51] navigating the world they have a lot of
+[01:10:53] virtues
+[01:10:55] there's just one in particular that like
+[01:10:57] we've like flipped around we might
+[01:11:00] wonder like somebody who was vicious in
+[01:11:01] every respect they were cowardly they
+[01:11:04] were intemperate they were not very
+[01:11:08] friendly they were not very honest they
+[01:11:12] had let all of the vices and in fact
+[01:11:14] there's more than one way to be
+[01:11:15] completely vicious right as many virtues
+[01:11:18] and vices as there for every virtue
+[01:11:19] there are two vices so you could be
+[01:11:21] completely vicious in one way or the
+[01:11:22] other and then we can imagine all sorts
+[01:11:24] of combinations and permutations of all
+[01:11:26] the different vices right but maybe the
+[01:11:29] question that we might ask ourselves is
+[01:11:30] like is a vicious a completely vicious
+[01:11:32] person are they dangerous or are they
+[01:11:35] pathetic are they like barely alive the
+[01:11:39] vicious person especially if we consider
+[01:11:40] flourishing as like this is virtue is
+[01:11:42] what's conducive to flourishing
+[01:11:46] complete vice
+[01:11:48] must be so opposed to flourishing that
+[01:11:51] the person's almost dead
+[01:11:56] but even still we have this lingering
+[01:11:56] question are you responsible for virtue
+[01:11:58] and vice if you have a link lling right
+[01:12:01] if you have a little bit of a sense like
+[01:12:04] you can try to pretend like you're not
+[01:12:05] responsible for desire
+[01:12:07] this question am I responsible for
+[01:12:20] desire and the answer is yes
+[01:12:20] but yes but not right now right not
+[01:12:24] immediately your responsibility for your
+[01:12:25] desires started a little while back it
+[01:12:28] was this question of whether or not you
+[01:12:29] ever chose to train yourself to train
+[01:12:31] your soul
+[01:12:32] are you responsible for virtue and vice
+[01:12:36] and maybe we can say this about the
+[01:12:39] vicious person the completely vicious
+[01:12:40] person is that like they're not
+[01:12:42] responsible a very small child not
+[01:12:44] responsible an
+[01:12:46] animal not responsible
+[01:12:49] and if they're not responsible we can't
+[01:12:53] really hold them praise or blame worthy
+[01:12:54] for what they do
+[01:12:57] then again
+[01:13:09] we have this idea if somebody who's not
+[01:13:09] responsible when you think of all these
+[01:13:11] like involuntary actions that we say
+[01:13:13] like yeah I'm not responsible for myself
+[01:13:14] when the action is involuntary not
+[01:13:16] responsible versus what about something
+[01:13:18] that seems like it's a
+[01:13:22] word that means something very close
+[01:13:24] maybe the same thing irresponsible is
+[01:13:27] they're responsible the same as not
+[01:13:28] responsible
+[01:13:30] what's the difference I
+[01:13:44] instance with one of my young cousins
+[01:13:44] once where they had a broomstick in the
+[01:13:47] house and
+[01:13:48] you know little boys they like to they
+[01:13:51] got a stick it's a weapon so
+[01:13:54] he's kind of doing all these like ninja
+[01:13:56] moves with the broomstick in my
+[01:13:58] grandmother's dining room with the big
+[01:14:00] china cabinet with the glass front and
+[01:14:03] I'm sitting there watching the kid and
+[01:14:04] I'm just like don't don't do that dude
+[01:14:07] you're gonna you're gonna break the
+[01:14:08] china cabinet and he's like no no I mean
+[01:14:11] I'm not I'm not gonna do it I'm not I'm
+[01:14:13] not I'm not gonna break anything I'm
+[01:14:15] just fine and I'm like hmm and I like
+[01:14:18] walk away and is like as soon as I get
+[01:14:19] two steps I threw my key I hear the
+[01:14:21] glass break I'm thinking about something
+[01:14:23] and I come in and I'm just like what you
+[01:14:25] do and he was like I didn't mean to
+[01:14:27] he didn't mean to it wasn't voluntary
+[01:14:30] he's not responsible
+[01:14:37] he's irresponsible
+[01:14:37] that's not quite the same as not
+[01:14:38] responsible though right
+[01:14:41] what's the difference step
+[01:14:51] you can use them like in the same
+[01:14:51] sentence like if I'm not responsible for
+[01:14:54] something that my actions have no
+[01:14:56] relation to responsibility for this if
+[01:15:00] you are
+[01:15:26] yeah
+[01:15:26] in which case we would say like they are
+[01:15:29] not strictly speaking responsible for
+[01:15:31] breaking the china cabinet they did not
+[01:15:33] voluntarily do it
+[01:15:35] they voluntarily swung the stick
+[01:15:39] that they should have known better right
+[01:15:54] they were not being responsible
+[01:15:54] they are not aligned with what's
+[01:15:55] responsible yes but they're not not
+[01:15:58] responsible
+[01:16:18] I
+[01:16:18] mean I I'm kind of inclined to and I'm
+[01:16:21] not sure if like we're an agreement or
+[01:16:23] disagreement on this I'm kind of
+[01:16:24] inclined to say something like
+[01:16:25] irresponsible is not responsible but
+[01:16:28] it's not responsible when we think like
+[01:16:31] you should have been responsible like
+[01:16:33] you're like the sort of person in the
+[01:16:34] sort of scenario where responsibility
+[01:16:37] was like a reasonable thing to expect
+[01:16:38] from you but you didn't live up to it
+[01:16:45] yeah it's maybe a second-order
+[01:16:45] responsibility like it's this question
+[01:16:47] of like are you responsible for being a
+[01:16:49] responsible person
+[01:16:52] this is maybe what's on also like this
+[01:16:54] question of like all of these things
+[01:16:56] about like somebody who's got complete
+[01:16:58] vais or somebody who's just not in
+[01:16:59] control of themselves we might say like
+[01:17:01] are they responsible for their actions
+[01:17:03] then we might end up saying through this
+[01:17:04] analysis no they're not responsible for
+[01:17:06] their actions and then we're like oh so
+[01:17:08] they're not blameworthy and we might
+[01:17:09] come back and say like they are actually
+[01:17:11] blameworthy their blameworthy for not
+[01:17:13] being responsible how does that work
+[01:17:15] because they should be responsible for
+[01:17:18] whether or not they're responsible this
+[01:17:20] is what it means to be a human right is
+[01:17:23] to be capable of taking responsibility
+[01:17:24] for your actions making actual choices
+[01:17:26] if you're in a situation where like
+[01:17:28] you're not making choices
+[01:17:34] if you have this capacity and you didn't
+[01:17:34] develop it whose responsibility is that
+[01:17:35] if you're an adult yours right you're
+[01:17:39] responsible for whether or not you're
+[01:17:41] responsible we're way over time thanks
+[01:17:42] so much for being patient

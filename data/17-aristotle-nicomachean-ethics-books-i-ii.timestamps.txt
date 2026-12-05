@@ -1,0 +1,1853 @@
+[00:00:06] Good.  Um, Aristotle's Nicomachean Ethics
+[00:00:06] .  As I was saying
+[00:00:08] here, someone asked: how do you
+[00:00:10] pronounce that word?  It is pronounced
+[00:00:13] Nicomachus.  This treatise is named after
+[00:00:16] Aristotle's son, Nicomachus.  And
+[00:00:20] like all of Aristotle's esoteric works
+[00:00:26] , they are probably
+[00:00:29] lecture notes, either from
+[00:00:32] Aristotle himself or from his students.  In this
+[00:00:36] case, perhaps notes from his son
+[00:00:38] Nicomachus that have been compiled,
+[00:00:40] gathered, and organized by other
+[00:00:42] people.  That is why the Nicomachean Ethics
+[00:00:46] is called that.  It is the version of
+[00:00:49] Aristotle's ethics by his son,
+[00:00:51] Nicomachus.  And it's an almost
+[00:01:03] eerily fitting title, because there's
+[00:01:07] a very strong paternal vibe
+[00:01:10] throughout this entire treatise.  This is an
+[00:01:14] account of what it means.  We read in
+[00:01:17] "About the Soul" what it means to
+[00:01:18] have a soul.  Now we're going to talk about
+[00:01:20] what it means to have a good soul, to
+[00:01:21] have a good human soul, right?
+[00:01:23] What is the difference between better
+[00:01:24] and worse human souls, and how does one arrive
+[00:01:26] at that distinction?  It is, as Aristotle points out,
+[00:01:29] primarily a political project.
+[00:01:46] It is related to the question of
+[00:01:46] how we create good people, and
+[00:01:50] where does most of the
+[00:01:52] work to make good people come from?  Yes
+[00:01:59] , I suppose so.  Yes. How do people become
+[00:02:01] virtuous? Can
+[00:02:05] virtue be taught?  Tell me.  Is virtue teachable,
+[00:02:08] or is it acquired as a gift from the
+[00:02:11] gods, or what happens then? Can
+[00:02:13] virtue be taught? Who teaches us
+[00:02:15] virtue? Who makes us the
+[00:02:16] people we are?  They could be the
+[00:02:19] parents, right?  Yes, that's a very
+[00:02:21] good candidate: parents do it,
+[00:02:23] right?  There's some truth to that.  It's about
+[00:02:24] raising people, right?  This is about
+[00:02:27] a political project that
+[00:02:29] aims to turn people into
+[00:02:30] good people.  It's not difficult to read
+[00:02:34] this as a parenting manual.  Of
+[00:02:38] course, you can also read it as
+[00:02:40] a manual for someone who might
+[00:02:42] be at the point of starting to take
+[00:02:45] control of their own life, right?  And you
+[00:02:47] 're no longer being raised by someone
+[00:02:49] else.  So now you're starting to
+[00:02:51] raise yourself, in which case it
+[00:02:54] works just as well as a manual.    It
+[00:02:55] all revolves around the question of
+[00:02:58] how you get from point A—if you are
+[00:03:00] here and want to be there—.  I'm
+[00:03:03] fine, but maybe I could be better.
+[00:03:07] How do I get from A to B?  That is what the
+[00:03:09] Nicomachean Ethics is about.  Before we begin
+[00:03:12] with that, let's do a quick recap of
+[00:03:14] what we've been talking about so far
+[00:03:16] .  So, we have this issue
+[00:03:19] of the soul that we had been looking at in
+[00:03:21] our last meeting, and we discussed
+[00:03:23] four different ways of talking about
+[00:03:24] how we could understand the soul.
+[00:03:27] Help me with this.  What is this, or
+[00:03:30] what is the Aristotelian soul?  Bearing
+[00:03:32] in mind that we are going to try to get
+[00:03:33] four answers here.  Give me one.  I know it was
+[00:03:38] like two days ago.  how to
+[00:03:41] achieve happiness.
+[00:03:49] Yes, there is something about eudaimonia.
+[00:03:49] Yes.
+[00:03:50] Yes. We'll get to that in a second
+[00:03:51] .  That's it, that's one of the things,
+[00:03:54] it's close to one of the things, but let's
+[00:03:56] go back to book two of
+[00:03:58] About the Soul.  Yes. Is it like the soul of a
+[00:04:00] plant, or an animal?
+[00:04:02] Well, that's another thing too.  So
+[00:04:04] , let's keep these things in mind.
+[00:04:05] We'll talk about eudaimonia in a
+[00:04:10] second, but we're not there yet.  Uh,
+[00:04:12] we also have this issue of
+[00:04:14] plant souls, animal souls, and
+[00:04:17] human souls.  Oh, what terrible handwriting.
+[00:04:28] But what is a soul in general?  Yes.
+[00:04:28] Um, it's the way to say "
+[00:04:30] Very good".  Form of the living body.
+[00:04:38] What else is the soul?  Yes,
+[00:04:43] it is an organizing principle.  I'm going to
+[00:04:43] jump ahead a little.  It is an
+[00:04:45] organizing principle of the
+[00:04:50] living body.  He, what we will call the
+[00:04:57] arche kineton.  Not just us.
+[00:04:59] Aristotle calls it the arche kineton.
+[00:05:05] the source of movement or the
+[00:05:05] organizing principle of movement or change.
+[00:05:07] Yes.
+[00:05:07] Current events.
+[00:05:08] Current events or activity, right?
+[00:05:25] This is energeia in opposition to
+[00:05:25] dunamis, in opposition to the
+[00:05:26] potentiality of the living organism.
+[00:05:32] Forgiveness, not from the soul.  The soul is not the
+[00:05:32] present state of the soul.  It is the actuality
+[00:05:34] of the organism's activity, the
+[00:05:40] energeia, the being in action and the being
+[00:05:43] in action of the living organism.  There's
+[00:05:47] one more line up there.  The essence.
+[00:05:52] Yes. And again, we want to be careful
+[00:05:58] here not to confuse essence with ousia
+[00:06:00] because it is not the whole.  The soul is not
+[00:06:02] the entire organism.  We talked about this,
+[00:06:04] that the soul itself is not something
+[00:06:06] that exists independently.  The soul
+[00:06:08] is the form while the body is
+[00:06:10] the matter, right?  But going back to
+[00:06:17] metaphysics, yes, in metaphysics when
+[00:06:17] we read about this and about form and
+[00:06:19] matter.  In fact, going back to
+[00:06:21] physics too, in fact, now that I
+[00:06:23] think about it, yes, it's much more evident
+[00:06:24] in physics as well.  We get this
+[00:06:26] explanation from, yes.  Yes. Yes.
+[00:06:28] Hylomorphic unity, both are necessary.    They are
+[00:06:30] never separated except in
+[00:06:31] thought.  But when it comes to
+[00:06:33] trying to understand something,
+[00:06:36] this is the record of thought.
+[00:06:38] So perhaps separating matter and
+[00:06:39] form is useful.  And form is a
+[00:06:42] way of accessing essence.  So it
+[00:06:47] is the essence of a living organism.
+[00:06:54] And we talked about different ways of
+[00:06:54] talking about this.  The what is the being of the
+[00:06:56] living organism, the being of the
+[00:06:59] living organism.  We might be tempted
+[00:07:03] to say substance, but that's going
+[00:07:04] too far, isn't it?  Because the
+[00:07:06] substance exists
+[00:07:06] independently.  It's not exactly Usía.
+[00:07:08] It is the way we understand Usía
+[00:07:11] in thought, which is thinking about the
+[00:07:13] essence, thinking about the form, thinking about
+[00:07:15] the activity or the organizing principle
+[00:07:17] .  We will notice that he is sort of dancing
+[00:07:21] around a couple of the four
+[00:07:22] causes here.  Dancing around
+[00:07:26] this question of, okay, when I see
+[00:07:28] a living organism, I think, why?
+[00:07:30] One of those answers is matter,
+[00:07:32] right?  A material cause, and that is
+[00:07:34] the body.  And then we have these other
+[00:07:36] three causes about which we
+[00:07:37] ask ourselves: "Yes, what's going on
+[00:07:38] there? What is the efficient cause?"
+[00:07:41] When I see a living being, it is the
+[00:07:45] activity, the present, the work
+[00:07:48] of the living body.  That is the
+[00:07:51] efficient cause of whatever a living being does
+[00:07:53] .  What about the formal cause?  Oh
+[00:07:56] , we already have that, right?
+[00:07:58] We have the form and the essence.  We also have
+[00:08:00] this matter of the organizing principle.
+[00:08:01] So, we have a couple of
+[00:08:02] different approaches to the morphe, right?
+[00:08:04] for that formal cause.  We also have
+[00:08:07] a final cause, the end for which or
+[00:08:11] the good of something, right?  This is the
+[00:08:13] latter way of understanding a question
+[00:08:15] of why.  So when I think about
+[00:08:17] when I see a living being and I ask
+[00:08:18] myself, why is it doing
+[00:08:20] that? What is its purpose?  That's what
+[00:08:22] starts to lead us to this
+[00:08:24] question of, is it that ultimate
+[00:08:25] final cause that propels a conversation
+[00:08:27] about souls in general towards a
+[00:08:29] conversation about what a good soul is
+[00:08:30] or what all souls aim for,
+[00:08:32] right?  For human souls,
+[00:08:34] we are aiming for Eudaimonia.
+[00:08:37] Human souls aim for Eudaimonia,
+[00:08:39] but Eudaimonia, properly
+[00:08:40] speaking, really belongs to no one
+[00:08:42] other than a human.  We have
+[00:08:45] plant souls, animal souls, and
+[00:08:46] human souls.  And they can all flourish
+[00:08:48] in their own way.  But the way in which
+[00:08:51] a human soul flourishes is particular to the
+[00:08:53] human organism, to the human way of life
+[00:08:55] , isn't it?  The souls of
+[00:08:58] plants, we talk about them, what are they like
+[00:09:00] ?  First of all, plants have a
+[00:09:03] soul, which may be news to
+[00:09:05] some.  Does it make sense why
+[00:09:09] Aristotle would say that, given what he
+[00:09:10] says a soul is? Do plants
+[00:09:15] move and change? Are
+[00:09:16] plants alive?  Very good.  Well, they have
+[00:09:18] bodies.  What is the other part?  The
+[00:09:20] other part will be the soul of the plant.
+[00:09:22] And what is the soul of the plant like?  Yes
+[00:09:25] , it has a nourishing soul.  Sometimes
+[00:09:30] this is called a vegetative soul.  Other
+[00:09:41] interesting things about
+[00:09:43] plant souls: they are divisible.  That's
+[00:09:46] crazy.  You can take a plant, cut off
+[00:09:50] a piece, and both parts will still be alive.
+[00:09:52] You can make both of them continue to grow.
+[00:09:54] And you think, "What just happened?
+[00:09:55] Now I have two plants. Before I only
+[00:09:57] had one."  Yes, that's because the soul
+[00:09:58] of the plant is divisible.  It's crazy.
+[00:10:05] Some animal souls are also
+[00:10:05] divisible, aren't they?
+[00:10:06] Earthworms, planarians.  You simply cut
+[00:10:08] that thing in half and it's still alive.
+[00:10:10] Both sides are still alive.
+[00:10:14] So, does that mean they
+[00:10:14] can also be consumed?  Like souls,
+[00:10:16] if you eat vegetables, does that mean
+[00:10:19] you are literally...
+[00:10:20] eating the soul of the plant?
+[00:10:22] Yes. Is the plant alive when I eat it
+[00:10:24] ?  Technically, what's the deal with
+[00:10:29] cows? Like what?
+[00:10:31] And the question is perhaps, if you say that when you
+[00:10:34] eat you eat the soul, does it
+[00:10:35] remain inside, as if you were eating the
+[00:10:37] form, the activity, the
+[00:10:39] organizing principle of a plant?  I destroy it
+[00:10:43] when I chew it with my teeth.
+[00:10:45] Exact.
+[00:10:46] Yes. There's
+[00:10:47] no soul left when I swallow it.
+[00:10:52] That organizing principle is
+[00:10:52] completely obliterated.  I've
+[00:10:54] disorganized it as much as I possibly could
+[00:10:56] .  36 times before each
+[00:10:58] swallow.  So yes, I would say I don't
+[00:11:03] know.  Perhaps the soul of the plant
+[00:11:05] is present when it enters my mouth,
+[00:11:06] but by the time I swallow it, there is
+[00:11:08] no longer a soul of the plant.  He's gone.
+[00:11:11] It sounds strange, but I mean...
+[00:11:13] it is.
+[00:11:14] Yes, it sounds strange.  Well, to be
+[00:11:17] fair, it was a rather
+[00:11:18] peculiar question, but yes, I like it...not
+[00:11:19] necessarily, I mean, in a
+[00:11:21] sense, perhaps you get the
+[00:11:22] life force of a plant when you eat it.    That's why you
+[00:11:27] eat things, right?  To
+[00:11:27] obtain energy.    It's
+[00:11:33] not necessarily something
+[00:11:33] mysterious and spiritual.    I
+[00:11:47] wonder what a soul tastes like.  I don't
+[00:11:47] know if it really tastes like anything... I don't
+[00:11:48] even know if "tastes like" is the
+[00:11:50] right question to ask a soul,
+[00:11:51] right?  Just as "resembling"
+[00:11:53] might not be the right question
+[00:11:55] for a soul.  It's something abstract.
+[00:12:00] Very well, animal souls, how do they
+[00:12:00] differ from
+[00:12:01] plant souls?  They have the nutritious part.
+[00:12:03] What else do they have?
+[00:12:08] Yes, they have desire and fear, which are
+[00:12:08] both types of modes of perception or
+[00:12:12] evaluative perception.  So they have
+[00:12:17] a perceptive soul, or a desiring soul, or
+[00:12:19] a fearful soul.  Animals have
+[00:12:21] that in addition to the nurturing soul.  And this
+[00:12:23] is what allows them to move, to have
+[00:12:25] local movement, to go from one place to another
+[00:12:28] on the surface of the earth and not
+[00:12:31] just do it randomly, but do it with
+[00:12:33] a purpose towards the things they
+[00:12:35] desire and away from the things they fear.
+[00:12:38] The human soul, what do we have?
+[00:12:40] Reason.
+[00:12:41] Reason.  Here we go.  Every philosopher
+[00:12:43] is always waiting to tell us
+[00:12:46] that.  or the thinking soul.  And humans
+[00:12:54] have that along with all the other
+[00:12:57] things too.  OK.  So,
+[00:13:01] when we start asking ourselves this
+[00:13:03] question about, well, what is a
+[00:13:06] well-functioning human soul?  So,
+[00:13:09] what's the difference between one that
+[00:13:10] works well and one that doesn't?
+[00:13:15] We started to think, we started to ask
+[00:13:15] these questions about, well, what
+[00:13:17] is the goal, what is the telos, what is
+[00:13:19] the ultimate cause for each soul?  And
+[00:13:23] Aristotle offers a variety of
+[00:13:26] possibilities.  First, identify that
+[00:13:28] eudaimonia is, clearly,
+[00:13:30] clearly the answer to this question
+[00:13:32] : that it's all about being happy.  And at
+[00:13:38] our last meeting, I questioned
+[00:13:40] this as a good translation for
+[00:13:42] eudaimonia.  Does anyone remember why
+[00:13:44] ?  It was right towards the end, and people
+[00:13:45] were starting to pack up their things.
+[00:13:50] Flowering might be a better
+[00:13:50] option.  What is the difference between
+[00:13:52] flourishing and happiness as a
+[00:13:53] translation?
+[00:13:55] for eudaimonia.
+[00:14:02] Yes, happiness...sometimes we think of
+[00:14:02] happiness as a feeling, and
+[00:14:04] eudaimonia is definitely not a
+[00:14:06] feeling.  It's...what would we say instead
+[00:14:09] ?  Yes, it's an activity.
+[00:14:21] So we could think of this as
+[00:14:21] the doing, right?  We are
+[00:14:24] returning to this question of the
+[00:14:25] current state or activity of the organization
+[00:14:27] .  That is the soul.  And when it acts well,
+[00:14:31] when a soul acts well, when it does
+[00:14:34] all the things that that organism
+[00:14:36] needs to thrive, it is
+[00:14:37] exercising eudaimonia.
+[00:14:41] Eudaimonia is an activity.  Today we're going
+[00:14:44] to find another term that we've
+[00:14:45] seen before.  Earring.  Often translated
+[00:14:51] as virtue.  We saw it in the Meno
+[00:14:53] when the question arose of what
+[00:14:55] virtue is and whether it can be taught; it was the
+[00:14:57] same term.  This is going to be something
+[00:14:59] different.  We're going to talk about
+[00:15:02] exactly how it relates to the activity
+[00:15:04] of eudaimonia, and it's a bit of a
+[00:15:05] puzzle.  Let me finish with one
+[00:15:08] more thing and then we'll move on to the
+[00:15:10] question of what exactly the
+[00:15:12] relationship is between eudaimonia and arete.
+[00:15:14] First, once we have identified
+[00:15:16] that happiness or prosperity is the
+[00:15:19] goal of all human activity.  And did
+[00:15:21] we buy this, by the way?  That's the
+[00:15:22] first thing Aristotle does.  It's like,
+[00:15:25] right from the beginning in book one of the
+[00:15:27] Nicomachean Ethics, he says that this is the
+[00:15:29] goal of all human activity.    Oh
+[00:15:34] really.  Yes. I mean
+[00:15:34] , do you mean being happy
+[00:15:36] all the time, or some
+[00:15:38] kind of general happiness?
+[00:15:39] He addresses this later in
+[00:15:41] book one.  I'm not sure if Baird
+[00:15:43] maintains this in the book, but there is
+[00:15:45] the question of whether you have to be happy
+[00:15:46] in every moment of your life to say
+[00:15:48] that you have led a happy or
+[00:15:50] prosperous life.  I think it's beneficial for
+[00:15:52] a human to feel melancholic sometimes
+[00:15:54] , reflective, or...
+[00:15:58] Well, then we would shed some
+[00:15:58] light here by saying, keep in mind that it
+[00:15:59] 's not a feeling, right?
+[00:16:01] I suppose I'll act then.
+[00:16:03] Yes, act well, but it's not even
+[00:16:05] acting as if you had the feeling.
+[00:16:07] Being melancholic might be an
+[00:16:09] appropriate way to thrive;  It depends
+[00:16:11] on what the times and circumstances
+[00:16:14] require.  This is the kind of thing
+[00:16:16] Meno would say, right?  A
+[00:16:18] different virtue for each season and each
+[00:16:20] different type of...Perhaps the
+[00:16:21] prosperous activity, perhaps the
+[00:16:23] activity of a human being who functions
+[00:16:25] fully and well in certain
+[00:16:26] circumstances, is to be melancholic.    I do
+[00:16:39] n't know, like when your city is attacked and
+[00:16:39] completely destroyed by the
+[00:16:41] Spartans.  That's a good time to
+[00:16:43] be depressed.  A happy person does
+[00:16:47] that.  We'll get to this point.  Oh, well, no, of
+[00:16:49] course not.  Why not?  It's as good a
+[00:16:51] time as any to talk
+[00:16:52] about this too.  What role does
+[00:16:55] luck play in all of this?  Because
+[00:16:58] Aristotle points out that, sometimes, the
+[00:17:00] universe just kicks you
+[00:17:02] in the ass.  And there's really not much you
+[00:17:05] can do about it.  Whether
+[00:17:08] or not you are a "eudaimon" is somewhat
+[00:17:11] under your control, but part of it
+[00:17:13] is completely out of your control
+[00:17:15] .  This again relates to the
+[00:17:18] question of virtue and how it
+[00:17:20] relates to it.  We'll fill in the gaps in
+[00:17:21] this puzzle in a moment.
+[00:17:27] Let's continue with this question of whether this is
+[00:17:27] plausible.  And we say that this is the
+[00:17:30] goal of all human activity.  And the
+[00:17:32] way I framed this at the end of
+[00:17:33] our last meeting was to say:
+[00:17:35] pick any human activity and
+[00:17:36] just ask why.
+[00:17:38] Why did that happen?  And you will get an
+[00:17:39] answer.  And if you ask why
+[00:17:41] that answer, you'll get another
+[00:17:43] answer.  And if you ask why
+[00:17:44] that answer, you'll get another one.  And
+[00:17:46] finally, Aristotle seems to think
+[00:17:48] that eventually one will always arrive at
+[00:17:50] "so that I can be happy".  Is that
+[00:17:54] believable? Do you believe it? Why did
+[00:17:56] you come to class?  In order to get a
+[00:17:58] good grade.  Why do you want
+[00:17:59] a good grade?  In order to
+[00:18:01] graduate.  Why do you want to graduate
+[00:18:02] ?  In order to get a good job.
+[00:18:04] Why do you want to get a good
+[00:18:05] job?  For the money.  Why do
+[00:18:07] you want money?  So I can buy
+[00:18:09] things.  Why do you want to buy those
+[00:18:11] things?
+[00:18:12] To be comfortable.  Why do you want
+[00:18:14] to be comfortable? To be happy?
+[00:18:17] Why do you want to be happy?  Well, that's
+[00:18:18] a stupid question.  Everyone
+[00:18:20] wants to be happy.  Perhaps it's a
+[00:18:24] stupid question when I ask why
+[00:18:26] you want to be happy, given that being happy
+[00:18:27] is what you want to be?  It's like, I don't know,
+[00:18:30] that's where it ends.  There are no more whys
+[00:18:32] after being happy.  That's the
+[00:18:33] final reason why.  That is the ultimate cause
+[00:18:36] of human activity.
+[00:18:38] Yes, Rachel.  What if the
+[00:18:40] ultimate goal isn't necessarily your happiness
+[00:18:42] , but someone else's?  Ah
+[00:18:45] , well, are you talking about
+[00:18:46] happiness as a feeling or
+[00:18:48] happiness as an activity?    Do
+[00:18:50] n't know.  What I had in
+[00:18:51] mind was something like a
+[00:18:53] birthday present.  In other words, you go out and buy a
+[00:18:54] birthday present.  Why are you doing
+[00:18:56] that?
+[00:18:56] Because you want someone else to be
+[00:18:57] happy.  Some cynical people here
+[00:18:59] will say it's because you want to feel
+[00:19:01] happy when you see them open it and say, "
+[00:19:02] Oh, it's what I always wanted."  But perhaps
+[00:19:04] , in reality, you genuinely want
+[00:19:06] this other person to be happy.  Is that where it
+[00:19:09] all ends? Why do you want
+[00:19:11] other people to be happy?  Because I
+[00:19:13] like them and I want them to be happy.
+[00:19:15] Why do you want the people
+[00:19:16] you like to be happy? Don't
+[00:19:19] you want the people you don't
+[00:19:20] like to be happy too?    I mean
+[00:19:22] , yes, but
+[00:19:23] benefits for our friends, harm
+[00:19:24] to our enemies.  Is that what's
+[00:19:26] happening here?
+[00:19:26] Like, if they're happy, that's
+[00:19:27] fine, whatever.  But I'm not going to
+[00:19:29] actively seek their happiness.
+[00:19:30] Yes. You're going to measure how much effort you're going to
+[00:19:32] dedicate to that.  But you dedicate a lot of
+[00:19:34] effort to the happiness of your friends, don't
+[00:19:35] you? I wonder why?  Because that's what
+[00:19:38] good friends do.
+[00:19:43] because I want to be a good friend.  I want to
+[00:19:43] be good at this thing called being human.
+[00:19:45] And part of being good in human terms, if
+[00:19:47] we talk about happiness as
+[00:19:49] flourishing or eudaimonia as
+[00:19:51] flourishing and activity, we could
+[00:19:53] return to this question.  And this is the
+[00:19:55] subtle shift when you sell happiness
+[00:19:56] as a feeling.  You say: the reason
+[00:19:58] everyone does anything
+[00:19:59] is, ultimately, for
+[00:20:01] happiness.  And it's truly believable
+[00:20:02] when you frame it as a feeling.
+[00:20:04] Oh yes, everyone wants to feel
+[00:20:06] happy.  But then Aristotle makes
+[00:20:07] this subtle change here.  We can
+[00:20:09] notice it in the way he uses the
+[00:20:11] term, especially when
+[00:20:12] we begin to see the relationship with
+[00:20:14] areté or virtue, which does not refer to a
+[00:20:16] feeling.  It refers to an activity
+[00:20:18] .  And perhaps this will be a little
+[00:20:19] harder to sell.  The idea here is
+[00:20:22] that everyone wants to flourish.  Everyone
+[00:20:25] wants to live a good life.
+[00:20:32] Is that true for
+[00:20:32] everyone's stock?  When you chain them together, everything
+[00:20:33] comes back to this question of why I want to
+[00:20:35] live well.  Perhaps that's less obvious.
+[00:20:40] Is this equally true when reflecting?    We
+[00:20:46] all have this idea of ​​what
+[00:20:46] a good life would be like if all you want
+[00:20:49] is to feel happy.  Just find a
+[00:20:55] way to be a sustainable heroin addict
+[00:20:59] or something.  earn
+[00:21:01] enough money to buy
+[00:21:02] enough drugs for the rest of your
+[00:21:04] life and just sit there and
+[00:21:06] be high feeling great all
+[00:21:09] the time.  Is that a good life? Is
+[00:21:11] that the life you want for yourself?  It's
+[00:21:13] interesting.  So it's like a
+[00:21:16] possible real option.  We also have
+[00:21:19] options for
+[00:21:20] science fiction thought experiments.  We could say, we'll
+[00:21:22] put you in the Matrix, right?  We'll
+[00:21:24] put you in an
+[00:21:25] experience machine and you'll feel nothing but
+[00:21:28] bliss until you die.  Do you want that
+[00:21:34] option?  Yes. Nothing but bliss until I
+[00:21:38] die.  Is there anyone who thinks:
+[00:21:43] I understand the appeal, but no, that
+[00:21:46] wouldn't be a good life?  That would not be
+[00:21:48] a good human life.  Because it wouldn't be
+[00:21:56] real, right?  This is Cypher's decision
+[00:21:58] in The Matrix.  Are you
+[00:21:59] familiar with this movie, The
+[00:22:00] Matrix?  There was only one.  There were no
+[00:22:02] other films after The Matrix.
+[00:22:07] And, well, Cifra has this question.
+[00:22:08] He says, "Do I accept this idea that
+[00:22:09] ignorance is bliss?"  And notice
+[00:22:11] that he wants to remember nothing.  He doesn't
+[00:22:15] want to be put back into the Matrix
+[00:22:16] remembering what he did, nor does he want to think that it
+[00:22:18] 's not real, which is perhaps a
+[00:22:19] condition we could impose.  But
+[00:22:22] when I ask them, would they like to
+[00:22:24] be in a simulation, to have a
+[00:22:26] simulation of a life that is only
+[00:22:27] pleasurable feelings?  Some of
+[00:22:30] us might say: yes, that
+[00:22:31] sounds pretty good.  Others might
+[00:22:33] think: that's not the right way to
+[00:22:36] do it.  Maybe I'd like to feel
+[00:22:39] good all the time, but I want it to
+[00:22:41] be real.  I want it done the
+[00:22:43] right way.  I want it to be achieved
+[00:22:46] through a full human life, not
+[00:22:48] as a bag of experiences that just
+[00:22:51] feels good all the time.
+[00:23:00] Yes. But we ask you right now to
+[00:23:00] make the decision: would you prefer not to
+[00:23:02] know it was real?
+[00:23:09] Yes. Or live a real life, right?    Whatever
+[00:23:09] .  Yes. We have questions
+[00:23:11] about, well, what, you know? Would it still
+[00:23:13] be real, right? What
+[00:23:15] right do we have to say that a
+[00:23:16] simulated experience isn't real?  It's still a
+[00:23:18] real experience.  Except that perhaps it's not the kind of
+[00:23:19] experience we
+[00:23:20] think it is.
+[00:23:24] Yes, these are all
+[00:23:24] interesting questions that I won't attempt to
+[00:23:26] answer right now.  We're
+[00:23:28] getting off topic.  Yes, Andrew.
+[00:23:30] Perhaps we could consider that as
+[00:23:33] a cheaper way of simply saying, "It
+[00:23:35] took me a lot of work to get here."  Yes,
+[00:23:38] that's one way to do it
+[00:23:39] correctly.
+[00:23:41] Yes. But it's like being outside;
+[00:23:43] I feel like when you're in the cold it
+[00:23:45] feels terrible, and when you go inside the
+[00:23:47] heat it feels amazing.  Something
+[00:23:50] like achieving it instead of just
+[00:23:51] sitting in a room all the time.  Would
+[00:23:53] n't it be nice to simply...?  I'm
+[00:23:54] channeling what Gretchen might say
+[00:23:55] .  Wouldn't it be better to skip the
+[00:23:57] amazing feeling and forget about the
+[00:23:58] cold part?    Do
+[00:23:59] n't know.  But when I can look
+[00:24:00] back and compare how I felt
+[00:24:02] before, it's like: wow.
+[00:24:03] Yes. Perhaps we could ask the
+[00:24:05] same question about money.  Would you rather
+[00:24:06] receive money as a gift or
+[00:24:08] would you rather earn it?
+[00:24:13] And that's it, yes, a lot of people, yes.  Many
+[00:24:13] people say, "No, I don't know, I guess
+[00:24:16] , because everyone's watching, maybe I'll
+[00:24:19] say I'd like to get it the
+[00:24:21] right way."  But what if they give you the
+[00:24:24] option of simply stealing it?
+[00:24:28] Why are you in class? To get a
+[00:24:30] good grade? What do you want
+[00:24:31] a good grade for? To get
+[00:24:32] a degree?  Blah, blah, blah, blah, blah.
+[00:24:34] Eventually that led to money,
+[00:24:35] money to things, and things to
+[00:24:37] happiness.  Skip the whole
+[00:24:39] school thing.  Just start
+[00:24:40] learning how to be a good
+[00:24:42] bank robber or drug dealer.  Or any of
+[00:24:47] the other possible ways of making
+[00:24:49] money that I'm sure are
+[00:24:51] faster, easier, and probably more
+[00:24:53] lucrative than what not all of you
+[00:24:55] , most of you, especially those in the
+[00:24:57] humanities, have done.  They won't earn as much
+[00:25:01] money as if they went into crime and
+[00:25:02] became good at it.  Why
+[00:25:06] not do it that way?
+[00:25:07] Both.
+[00:25:08] You could do both.
+[00:25:13] I would watch that television program.    Is
+[00:25:19] it because it's not being done the
+[00:25:19] right way?  This is the reason why
+[00:25:25] those of us who, when
+[00:25:26] faced with the thought experiment of the
+[00:25:28] ring of Gyges, thought, "I don't think
+[00:25:30] I would like to be Gyges," was because it's not
+[00:25:32] doing it the right way.  But it's worth
+[00:25:38] noting that not everyone
+[00:25:39] said that, right?  Some people
+[00:25:41] say, "Are you kidding me?"
+[00:25:42] Of course I would like to be Gyges
+[00:25:44] .  If the other option is simply to be
+[00:25:46] naive, then yes, I want to be Gyges.
+[00:25:49] Then I'm surprised that everyone
+[00:25:51] else doesn't want to be Gyges.  I'm glad they're
+[00:25:54] in my community because I can
+[00:25:56] exploit them.  They're just naive.  I
+[00:26:05] 'm not sure if happiness as
+[00:26:07] blossoming is really
+[00:26:09] everyone's motivating factor.  That's a good idea.
+[00:26:11] It sounds noble.  I think it's an
+[00:26:14] interesting starting point for Aristotle to
+[00:26:16] say that all human activity aims at this
+[00:26:18] .  I don't know if that's true, actually.
+[00:26:21] I think it could be if we change
+[00:26:24] the focus a little, from why
+[00:26:27] people act as they do to why they should
+[00:26:29] act as they do.  Perhaps he is right that
+[00:26:33] this is a better goal than
+[00:26:35] simply feeling happy.
+[00:26:39] Aristotle opens this up to the question
+[00:26:39] of whether we can say that happiness or
+[00:26:41] flourishing is the good life.
+[00:26:43] Perhaps we can even establish it
+[00:26:45] as a stipulative definition, but there
+[00:26:47] is still much debate about what
+[00:26:48] the good life is.  What kind of life is
+[00:26:50] a good life?  And one of the options
+[00:26:52] he raises here is that we could
+[00:26:53] have a pleasure-seeking life,
+[00:27:05] a life dedicated to nothing but
+[00:27:05] seeking pleasure.  Would this be a
+[00:27:06] good and flourishing life?  He seems
+[00:27:08] skeptical about it, but he's
+[00:27:10] open to the possibilities.  People
+[00:27:12] say this, people do say that a
+[00:27:13] life of seeking pleasure is the good
+[00:27:15] life.  He also raises another
+[00:27:17] possibility, that there is a life of
+[00:27:18] seeking honor, which is not so much about
+[00:27:25] pleasure.  It's about, I don't know,
+[00:27:27] being well-regarded in the eyes of
+[00:27:30] others.  Aristotle is also
+[00:27:34] skeptical about this, partly
+[00:27:37] because it means that your reason, your
+[00:27:39] final cause, is now outside of you,
+[00:27:41] which is peculiar for a living being, is
+[00:27:44] n't it?  All your
+[00:27:46] causes are supposed to be within you when
+[00:27:48] you are a living being.  And a life of
+[00:27:51] seeking honor depends on what
+[00:27:52] others think of you.  So, put a
+[00:27:55] part of your soul outside of you.  Does anyone
+[00:27:59] want to guess what the third
+[00:28:01] option is?  There will only be three.  A life of
+[00:28:04] seeking pleasure, a life of seeking
+[00:28:06] honor, and any philosopher has to
+[00:28:08] include this kind of life.
+[00:28:13] Yes. Or a life of contemplation.  Yes.
+[00:28:13] A life of thought.  And curiously
+[00:28:22] , he never actually resolves this
+[00:28:24] issue.  He never says that this is the
+[00:28:25] correct one;  Well, certainly not in
+[00:28:27] book one.  He'll come back to it in book
+[00:28:30] six, I think.  And perhaps, as is not
+[00:28:34] surprising for a philosopher, he will say something
+[00:28:35] like: "Oh, I don't know."  "That seems to be the
+[00:28:37] best candidate."  But it's still a
+[00:28:39] bit uncertain.  Eudaimonia is expressed in
+[00:28:43] many ways.  Sometimes people talk
+[00:28:45] about it as a life of
+[00:28:46] pleasure-seeking.  Sometimes people talk about her
+[00:28:48] as a life of seeking honor.
+[00:28:49] Sometimes people talk about it as the
+[00:28:51] life of contemplation.  And let's be
+[00:28:52] honest, a life that doesn't involve
+[00:28:54] any pleasure at all will be
+[00:28:56] hard to call happy.  In any
+[00:28:58] sense, right?  If you're miserable your
+[00:29:00] whole life, I don't know if we can
+[00:29:04] say you're flourishing.  If
+[00:29:07] you have no sense of honor, you are not
+[00:29:09] respected by the people in your community
+[00:29:11] or your peers.  I don't know if we could
+[00:29:13] call that a happy life, either in
+[00:29:15] the sense of a feeling or the
+[00:29:17] activity of flourishing.  So maybe
+[00:29:19] these things are totally important
+[00:29:21] , but maybe they are not
+[00:29:23] sufficient conditions for leading a happy
+[00:29:25] and flourishing life.  Perhaps these are
+[00:29:28] necessary conditions.  And we'll get a little
+[00:29:30] clue about this by reading again about
+[00:29:32] all the different parts of the soul.
+[00:29:34] The human soul has a
+[00:29:36] thinking component.  Nous, that is the
+[00:29:38] thinking part of the human soul, the
+[00:29:40] rational part of the human soul.  But it also
+[00:29:42] has two other parts.  It has a
+[00:29:45] vegetative soul and it has a desiring and
+[00:29:48] perceptive soul.  For humanity to
+[00:29:53] flourish.  All three parts need to
+[00:29:55] be functioning properly.  They need to
+[00:29:58] work at full capacity.  Having the
+[00:30:11] thinking part of the soul functioning
+[00:30:13] well while the perceptive and
+[00:30:15] desiring part does not function well, or while
+[00:30:17] the nurturing part does not function well,
+[00:30:18] that is not a flourishing human being.
+[00:30:20] This is something interesting that
+[00:30:22] Aristotle is doing.  which is perhaps
+[00:30:23] the same kind of thing
+[00:30:24] Plato is doing, only maybe he
+[00:30:26] is pushing it in a
+[00:30:27] slightly different direction.  He is
+[00:30:30] identifying this interesting and very
+[00:30:32] Greek, by the way, kind of
+[00:30:35] tightrope that was walked before people
+[00:30:38] like Plato and Aristotle;  the idea of
+[00:30:41] virtue, or the idea of ​​flourishing,
+[00:30:43] eudaimonia, or perhaps as flourishing
+[00:30:46] , or speaking of a happy life, or
+[00:30:49] speaking of virtue in the sense of
+[00:30:51] excellence.  The Greek sense of this
+[00:30:58] was perhaps more focused on some
+[00:31:00] of these other things that are perhaps
+[00:31:02] a little further from thought,
+[00:31:04] perhaps things a little further from
+[00:31:07] moral virtue as well.  It was simply
+[00:31:09] pure excellence.  So,
+[00:31:11] physical health, for example, was
+[00:31:13] totally present for the Greeks
+[00:31:15] when they thought about what makes an
+[00:31:16] excellent person.  They are like a
+[00:31:18] strong person, a healthy person.  In the
+[00:31:21] same way we would say that about any
+[00:31:22] animal, right? What does a flowering animal look like
+[00:31:24] ?  It's strong.  It's healthy.
+[00:31:26] He has good physical health.  And this is
+[00:31:28] certainly part of it for
+[00:31:29] Aristotle.  And Socrates and Plato
+[00:31:31] also recognize this.  Socrates and
+[00:31:34] Plato oriented this towards
+[00:31:37] moral virtue.  And Aristotle also wants to
+[00:31:39] acknowledge this.  But it's important to
+[00:31:41] remember that he's talking about maintaining all of
+[00:31:44] this at the same time.  The three parts
+[00:31:46] of the soul.  These three parts of the soul
+[00:31:48] are slightly different.  But
+[00:31:49] perhaps we will recognize them.  Does anyone
+[00:31:51] recognize them?  Pursuit of pleasure,
+[00:31:54] pursuit of honor, and contemplation.
+[00:32:03] Yes, these are the three parts of the soul
+[00:32:03] that Plato identified.  We didn't read it,
+[00:32:04] but I talked about it a little.  It's
+[00:32:06] in the first part, in the first
+[00:32:08] books of The Republic, between book
+[00:32:10] two and, what was it?, book six and
+[00:32:13] seven, which is where we pick things up again
+[00:32:15] .  But yes, Plato said: "Yes, three
+[00:32:17] different kinds of people in the
+[00:32:18] city, three different parts of the soul
+[00:32:19] ."  He makes the analogy of the city and
+[00:32:21] the soul, and this follows from that.
+[00:32:22] Pursuit of pleasure, pursuit of honor
+[00:32:25] and reason, virtue.  What is that? And
+[00:32:38] what is its relationship to eudaimonia
+[00:32:41] , happiness, or flourishing? Are they the
+[00:32:50] same thing? What is the excellence of a
+[00:32:53] human being?  He is a human who lives an
+[00:32:55] excellent life.  Why duplicate
+[00:32:59] terms here?  what you can
+[00:33:11] aspire to.  Can you seek too much
+[00:33:13] pleasure?  Perhaps so, perhaps you seek
+[00:33:15] too much pleasure.  Can you have
+[00:33:17] too much pleasure?
+[00:33:21] You need moderate pleasure.  Wouldn't more
+[00:33:21] be better?
+[00:33:29] Moderation is going to be a big part
+[00:33:29] of it.  We'll get to that in a second
+[00:33:30] .  If eudaimonia is the activity of
+[00:33:36] a flourishing human, what is the
+[00:33:40] virtue of a human?
+[00:33:47] Yes.
+[00:33:47] Well, aren't they both considered
+[00:33:49] good?  To be virtuous, to be a
+[00:33:52] virtuous person, is a good thing.
+[00:33:55] It is something that is considered good, just like
+[00:33:56] happiness.  They're both
+[00:33:58] good, right?  They have that in common.
+[00:34:00] Perhaps a virtuous person, perhaps
+[00:34:02] happiness is only part of it.  Or perhaps
+[00:34:05] vice versa, perhaps virtue is
+[00:34:07] part of happiness.
+[00:34:08] Perhaps virtue is part of
+[00:34:10] happiness.  Which part?
+[00:34:14] It seems that these could be three
+[00:34:14] parts of happiness.  Is it one of
+[00:34:16] those three?    It
+[00:34:19] 's really hard to pinpoint.    That's why
+[00:34:20] I asked the question,
+[00:34:24] Andrew.
+[00:34:25] Oh, no.  Does nobody want to address this?
+[00:34:27] No. Wow.  No. Let me see if I can
+[00:34:32] clarify this a bit.  Perhaps it was,
+[00:34:34] perhaps it was a fishing expedition that was
+[00:34:36] too daring on my part.  Um,
+[00:34:42] before we talk about areté or virtue, perhaps
+[00:34:42] we want to talk about what the
+[00:34:44] opposite of virtue is.
+[00:34:48] Antivirtue.
+[00:34:48] Antivirtue.  Vice.  Here we go.  Vice
+[00:34:53] is the other thing.  It's as if virtue is what it is
+[00:34:55] , vice is the opposite
+[00:34:56] .  And both virtues and vices, let's make it
+[00:35:07] plural.  Both are
+[00:35:07] hexagrams.  The singular is hexus.  Hexus is
+[00:35:13] a funny little word
+[00:35:15] coined by Aristotle.  A hexus.  It comes from the
+[00:35:17] Greek word echane, which means something like
+[00:35:19] clinging to or having something.  Think like
+[00:35:22] the Spanish, have.  That's it, that's hexus
+[00:35:25] .  And it's like clinging to something.  Both
+[00:35:28] virtue and vice are hexas.  They are
+[00:35:31] a bit of a restraint, but it's not
+[00:35:35] just a, it's not just like holding back.  It's
+[00:35:38] like holding something up in order to do something.
+[00:35:45] Perhaps this is a
+[00:35:45] familiar concept.  I think we've dealt with something like this
+[00:35:48] before.  But one way to understand
+[00:35:50] all the hexas, including the virtues
+[00:35:52] and vices.  Okay, let's focus
+[00:35:53] specifically on the virtues.  These
+[00:35:55] are the characteristics or perhaps the
+[00:36:00] character traits.  Sometimes, people
+[00:36:07] like Joe Saxs call them
+[00:36:09] active conditions.  A propensity for action
+[00:36:16] is a good way to look at it.  in
+[00:36:25] accordance with the flourishing, with
+[00:36:29] human flourishing.  What are
+[00:36:32] virtues?  Virtues are all those
+[00:36:34] character traits that you possess.  It's like
+[00:36:35] , what is the state
+[00:36:37] your soul should be in? How should
+[00:36:39] your soul be organized so that you act in a
+[00:36:42] flourishing way, so that you bring about
+[00:36:44] human happiness?  Eudaimonia.
+[00:36:47] And what is eudaimonia?  Well,
+[00:36:49] Aristotle proceeds to define it as
+[00:36:51] the activity of the human soul in accordance
+[00:36:53] with virtue.  A nice pair of
+[00:36:55] circular definitions there.
+[00:36:58] Happiness is the activity of the
+[00:36:59] human soul in accordance with virtue.  What
+[00:37:01] is virtue?  Virtue encompasses all of these;
+[00:37:04] it is the active condition of the human soul
+[00:37:06] in accordance with its flourishing.  It's not
+[00:37:09] very helpful.  But we do get this
+[00:37:12] sense of what the relationship between the
+[00:37:14] two is.  It's like, what's it supposed to be like?
+[00:37:19] What kind of soul must be
+[00:37:20] able to act in this way?  And
+[00:37:22] eudaimonia is acting in this way
+[00:37:24] .  Where have we seen this type of
+[00:37:27] relationship or these?  This type of, one is
+[00:37:30] like holding on and the other is like
+[00:37:32] leaping into action.  What's that?
+[00:37:36] Body and soul.  We saw him in body and
+[00:37:38] soul.  Yes. We also saw it at, I think it
+[00:37:40] was at our last meeting.
+[00:37:42] We can think of eudaimonia as
+[00:37:45] the first energeia.  Sorry, not the
+[00:37:50] first one.  It is the second, the second
+[00:37:54] energeia of the human soul.  While
+[00:37:59] areté is the first energeia.
+[00:38:07] I am literally speaking Greek right
+[00:38:07] now.  Do you understand what I mean
+[00:38:10] when I say that arete is the
+[00:38:11] first energeia and eudaimonia is the
+[00:38:13] second energeia?
+[00:38:18] Very good.  Alright.  Perhaps they will return to
+[00:38:18] their notes.  Remember what we said
+[00:38:20] when we were talking about the difference
+[00:38:22] between potential and actuality.
+[00:38:23] When we notice that the soul is the
+[00:38:25] actuality or activity of an
+[00:38:27] organism, that is the energeia.  We said
+[00:38:30] that the body is potentiality.  It is
+[00:38:31] the dynamis, the potential of a
+[00:38:33] living organism.  The soul is the activity
+[00:38:36] of the living organism.  And we encounter
+[00:38:38] this little enigma: that the
+[00:38:40] living body is not constantly active
+[00:38:42] all the time.  He needs to rest.  And
+[00:38:45] we talked about how there is a kind of
+[00:38:47] raw potential.  Remember that we talked about
+[00:38:48] it in terms of playing the
+[00:38:49] violin.  If you've never learned to
+[00:38:52] play the violin, you're merely a
+[00:38:54] potential violinist; you're
+[00:38:55] completely in the realm of
+[00:38:57] potential.  If you've learned to play
+[00:39:00] the violin, but you're not playing right now
+[00:39:03] , you're not fully engaged in
+[00:39:05] the activity, in the ergon of playing the
+[00:39:07] violin, but you're more present
+[00:39:10] than the other person, right?  You're not just
+[00:39:13] a potential violinist.  Perhaps
+[00:39:15] you are, plausibly, a violinist who is
+[00:39:16] simply not playing at the
+[00:39:18] moment.  Your soul has been organized
+[00:39:20] through education and practice
+[00:39:22] to play the violin.  And when it's
+[00:39:23] time to play, you're ready to
+[00:39:25] spring into action.  That is the first
+[00:39:27] energeia and that is areté.  That is
+[00:39:29] virtue.  Virtue is the state of the soul
+[00:39:32] .  It is the way the soul is
+[00:39:34] organized.  Perhaps this is the
+[00:39:36] organizing principle.  It points to two sides of what
+[00:39:39] the activity of the soul is about.  There is
+[00:39:43] an activity that is
+[00:39:44] actually acting and then there is an activity that
+[00:39:46] is ready for action.  It is a
+[00:39:50] propensity to act in accordance with
+[00:39:52] the correct type of action, in accordance
+[00:39:54] with the flourishing.  So there is a
+[00:39:57] bit of circularity here in the way he
+[00:39:59] defines arete and
+[00:40:01] eudaimonia in terms of each
+[00:40:03] other, but it is not necessarily a
+[00:40:05] vicious circularity.  Perhaps I'm just
+[00:40:07] elaborating on the terms a bit
+[00:40:08] , articulating the relationship
+[00:40:10] between these two things.  And perhaps
+[00:40:12] we will gain a better sense of what
+[00:40:13] is going on here when we recognize
+[00:40:17] that whatever this is, whatever
+[00:40:21] virtue is, whatever happiness is, it
+[00:40:23] must be the full functioning of
+[00:40:25] all parts of the human soul,
+[00:40:26] including reason.  So
+[00:40:30] we will get another definition of what
+[00:40:32] eudaimonia or even virtue are.
+[00:40:37] That happiness or eudaimonia is the
+[00:40:37] activity of the human soul in accordance
+[00:40:39] with virtue.  And that means in
+[00:40:42] accordance with reason.  Not surrendered
+[00:40:45] solely to reason, but in
+[00:40:48] accordance with reason.  There are many.
+[00:41:02] How far do we go?  Perhaps this is the
+[00:41:03] question.  How far does your
+[00:41:06] activity extend?  Think about all the
+[00:41:07] activities of your body.  Are they all
+[00:41:11] reasonable?
+[00:41:16] Yes. What do you mean by that?  Like
+[00:41:16] the activities in our body.
+[00:41:18] Everything your body does, everything that
+[00:41:21] is part of the movement and change in which you
+[00:41:24] participate as a living being.    They
+[00:41:26] are much more intuition than reason.
+[00:41:29] Yes. Well, could they be reasoned out?  And
+[00:41:32] really everything.  Think about all the
+[00:41:35] things you are doing right now.
+[00:41:36] You seem relatively still, as if you were
+[00:41:37] n't doing much.  You're doing
+[00:41:39] so much right now.  You are
+[00:41:41] metabolizing food.  You're
+[00:41:43] moving things through your
+[00:41:44] intestines.  You are pumping blood
+[00:41:46] throughout your body.  You are breathing.
+[00:41:48] You're blinking.  You are regulating
+[00:41:50] your hormones.  Since all your hair
+[00:41:53] is growing right now.  Much of what
+[00:41:56] your body does now, much of what
+[00:41:59] your soul does now has nothing
+[00:42:01] to do with reason.  This is an
+[00:42:05] important aspect of the human soul.
+[00:42:07] But we mentioned this when
+[00:42:09] we were talking about you wanting something.  Ah,
+[00:42:10] but you realize that this is a
+[00:42:12] desire that won't lead you to any other,
+[00:42:14] greater desire.  Then you decide, you make
+[00:42:16] a choice.  You think about the problem and
+[00:42:18] say: I want it, but I'm not going to go for
+[00:42:21] it.  I'll go for this other thing instead
+[00:42:22] .  I'm going to eat healthy food
+[00:42:25] instead of delicious food because I want
+[00:42:27] physical health even though I also want
+[00:42:29] tasty food.  I need to sit down there,
+[00:42:31] weigh things up, and think about this.  This is the
+[00:42:34] triumph of the rational soul over the
+[00:42:36] irrational soul, suggesting that the two
+[00:42:37] are not always aligned with each other.
+[00:42:40] TRUE?  Sometimes your irrational soul
+[00:42:44] wants one thing, your rational soul
+[00:42:46] wants another.  Aristotle takes up an
+[00:42:56] idea that Plato also played with
+[00:42:58] .  This idea that the rational soul
+[00:43:01] should be in charge.  The rational soul
+[00:43:03] needs to bring everyone else into
+[00:43:05] line.  So we have reason
+[00:43:08] where we have the rational soul.  In
+[00:43:11] fact, let's put it here.  We have
+[00:43:13] a rational soul.  And then we have the
+[00:43:18] vegetative and animal soul, which are
+[00:43:20] irrational by definition, right?    They
+[00:43:23] are not part of the rational soul.  They are
+[00:43:24] irrational.  I don't think when I do them
+[00:43:29] or when these parts of my soul are
+[00:43:31] working.  And the idea here is that the
+[00:43:39] rational soul must be in charge of, or
+[00:43:42] order or govern, the irrational soul.
+[00:43:45] But it's worth noting that you can't
+[00:43:47] do this with everything.  There are some parts
+[00:43:49] of the irrational soul that are simply
+[00:43:51] intriguing.  No matter how hard you try, you can't
+[00:43:55] use reason to speed up your
+[00:43:57] metabolism.  Does that make sense?    You can't
+[00:44:03] just think about your
+[00:44:03] hair growing faster and expect it to happen.
+[00:44:11] There are many things your body does,
+[00:44:11] especially those associated with the
+[00:44:13] nourishing or vegetative soul, that simply
+[00:44:15] have nothing to do with reason.
+[00:44:17] We have an irrational soul that is
+[00:44:19] completely independent.  of
+[00:44:27] reason.  And then Aristotle points out
+[00:44:31] that we have another part of the
+[00:44:33] irrational soul which, as he says, speaks the
+[00:44:36] same language as reason.  Speak with
+[00:44:48] reason, or reason can speak with
+[00:44:50] it.  How is that?  These
+[00:44:55] irrational aspects of my soul that speak with
+[00:44:57] reason.  Don't know.  Let's say, wow.    Let
+[00:45:09] 's say something scares you, but you know it's
+[00:45:09] not really that
+[00:45:10] dangerous.  Can you calm yourself down
+[00:45:13] ? Can you see something like, "Oh my God
+[00:45:16] , that's scary"?  And then you feel
+[00:45:17] fear.  Can you make fear
+[00:45:20] disappear simply by thinking about it?
+[00:45:23] Can you do this with anger? Can you
+[00:45:26] do this with any emotion?  It
+[00:45:30] arises irrationally, but it
+[00:45:32] also speaks the same language as
+[00:45:35] reason, right?  You can say something
+[00:45:37] like, "Okay, okay, calm down
+[00:45:38] ."  Many people are saying, "Yes."    Is
+[00:45:40] there anyone here who is skeptical?
+[00:45:41] As if they were thinking, "Not me."  Sometimes, I'm going
+[00:45:45] to say it.  Sometimes I get angry and
+[00:45:48] think, "This is completely
+[00:45:49] irrational."  And I'm still sitting there as
+[00:45:54] usual, like you made that
+[00:45:54] decision.  So, you know, this is
+[00:45:56] irrational, but I'm going to be irrational
+[00:45:57] anyway.  Do you know what I
+[00:45:58] mean?
+[00:45:59] Oh, I almost never say I'm going to be
+[00:46:00] irrational anyway.  But maybe
+[00:46:02] that's just me.
+[00:46:04] Sometimes I try to be mindful of it
+[00:46:05] for the sake of others.  I say something
+[00:46:06] like, "I'm angry right now and it's
+[00:46:08] completely irrational."  I prefer not to
+[00:46:10] be angry because it's completely
+[00:46:11] irrational, but everyone knows I don't
+[00:46:13] have total control over it.
+[00:46:15] Very good.  It looks slippery, doesn't it?
+[00:46:19] Sometimes you can calm down, but other
+[00:46:21] times it seems like the emotion has a
+[00:46:23] mind of its own, even though it's not really
+[00:46:25] a mind at all.  It's irrational, isn't
+[00:46:27] it?  You're simply going to be
+[00:46:29] irrationally angry.  You're going to be
+[00:46:30] irrationally happy, right?
+[00:46:32] You could desire something irrationally.
+[00:46:35] You say, "I know that's a terrible thing,"
+[00:46:37] can you convince yourself not to wish for things you
+[00:46:39] know are harmful to you?
+[00:46:44] Sometimes, a little.  Sometimes, the heart
+[00:46:47] wants what it wants.  All I can
+[00:46:50] do is be aware of this desire and
+[00:46:52] try to stop myself.
+[00:46:58] Gretchen.  Yes.
+[00:46:58] That's kind of the basis of
+[00:47:00] cognitive-behavioral therapy.  This thought,
+[00:47:04] however, is irrational.  Why is that?
+[00:47:07] That's why...
+[00:47:13] If you like
+[00:47:13] cognitive-behavioral therapy, you'll love
+[00:47:14] Aristotle's virtue ethics.  That's
+[00:47:16] exactly what it's about.
+[00:47:22] He acknowledges that there is a part of the soul
+[00:47:22] that simply does not understand reason.    It's going to
+[00:47:25] be the way it has to be.  Your
+[00:47:27] metabolism is simply the way it is.
+[00:47:33] You need to sleep a certain number of
+[00:47:33] hours each night.  Try to reason with yourself to
+[00:47:36] avoid this as much as you want.  You can
+[00:47:38] reason to stay awake for a
+[00:47:39] little while.  Eventually, your
+[00:47:41] body will say, "You know what?"  "I'll
+[00:47:43] take care of it from here on out."  "Let's go to
+[00:47:44] sleep right now."  You fall.  You do the
+[00:47:48] same with breathing, right?
+[00:47:50] You say, "I'm not going to breathe."  You can
+[00:47:53] do it for a moment before your
+[00:47:55] body says, "Okay, I'll take care of it
+[00:47:56] from here on out."  You can do it
+[00:47:58] with blinking too.  You say, "I
+[00:48:00] 'm not going to blink," but only for a
+[00:48:02] while before your body says, "That's
+[00:48:04] enough, idiot."  There are these
+[00:48:08] irrational parts of your soul that are
+[00:48:10] completely independent of
+[00:48:11] reason and cannot be otherwise.
+[00:48:14] Aristotle says that these are our
+[00:48:16] soul.  This is what we are by
+[00:48:17] nature.  There it is again, that word,
+[00:48:19] nature.  We are
+[00:48:20] getting a third meaning of "by
+[00:48:21] nature".  In this case, it refers to
+[00:48:23] that which cannot be otherwise.
+[00:48:36] But the rational soul can be
+[00:48:36] otherwise.  It involves things like
+[00:48:38] decisions and choices.  We will see in the
+[00:48:44] third book that these end up being
+[00:48:45] important components of this theory
+[00:48:47] of virtue.  But yes, there are things about
+[00:48:49] the rational soul that can be
+[00:48:51] otherwise.  You can reach one conclusion
+[00:48:53] or another through the application of
+[00:48:56] reason.  And also this part of the
+[00:48:59] irrational soul that speaks the same
+[00:49:01] language as reason, to which
+[00:49:03] reason speaks.  These are things that
+[00:49:05] could be different.  You have
+[00:49:07] some control over them.  And so
+[00:49:09] , this is where virtue and
+[00:49:11] vice reside.  That which cannot be otherwise
+[00:49:13] .  It makes no sense to talk about
+[00:49:16] better or worse forms of your soul that
+[00:49:18] cannot be any other way than they already
+[00:49:20] are, right?  There is no "how it
+[00:49:22] should be" or "how it shouldn't be"
+[00:49:23] .  There is no better or worse.  It just is
+[00:49:25] the way it is.  But of all the
+[00:49:28] things that can be otherwise, like
+[00:49:30] this part of the irrational soul that
+[00:49:31] speaks the same language as reason and
+[00:49:33] the rational soul, for all those things
+[00:49:35] that can vary, there is indeed a better and
+[00:49:36] a worse.  And it's worth talking about
+[00:49:38] what that better and that worse are like.  It is worthwhile to
+[00:49:40] talk about what kinds of things
+[00:49:42] are virtuous and what kinds of things are
+[00:49:43] vicious.  Now, when it comes to the
+[00:49:46] activity of the rational soul
+[00:49:48] alone, we have a set of virtues
+[00:49:50] associated with this.  These are what are
+[00:49:52] known as intellectual virtues.
+[00:49:59] That is the rational soul in and of itself.
+[00:50:04] This appears in book six of the
+[00:50:04] Nicomachean Ethics.  We're not going to read it
+[00:50:06] in this class, but it's worth
+[00:50:08] taking a look at.  There are five
+[00:50:10] intellectual virtues.  What makes them
+[00:50:12] interesting, I suppose, or different from
+[00:50:13] other types of virtues, we'll see
+[00:50:15] in a second.  The other types of
+[00:50:17] virtues that concern us have to
+[00:50:19] do with this irrational part of the soul
+[00:50:21] that can be otherwise, the one that does
+[00:50:23] speak the same language as reason.  And
+[00:50:25] these have to do with
+[00:50:28] moral virtues.  Moral virtue is like the
+[00:50:34] proper functioning of this part
+[00:50:36] of the irrational soul that speaks the same
+[00:50:38] language as reason.  The rational soul,
+[00:50:40] its proper functioning at least by
+[00:50:41] itself, concerns the
+[00:50:43] intellectual virtues.
+[00:50:44] Intellectual virtues are acquired through
+[00:50:46] education.  Aristotle says that
+[00:50:48] through learning, through
+[00:50:49] contemplation.  You can sit and
+[00:50:51] talk and acquire
+[00:50:53] intellectual virtues.  Moral virtues are
+[00:50:55] acquired in a slightly
+[00:50:56] different way.  How are
+[00:50:58] moral virtues acquired? How do you make the
+[00:51:00] irrational soul agree with what
+[00:51:03] the rational soul wants it to be?  And
+[00:51:05] this is, this is the trick that happens
+[00:51:07] here.  There is this part of your soul that
+[00:51:09] cannot be any other way.    It's
+[00:51:10] simply going to be the way it is.  You just have
+[00:51:11] to accept that this is the way
+[00:51:13] of life you have.  I would prefer not to have to
+[00:51:15] sleep so much, but
+[00:51:17] I am simply a sleeping being.  That's it
+[00:51:19] , that's who I am.  This part can
+[00:51:22] be better or worse.  I can adjust it a
+[00:51:24] little, more or less.  And I want to adjust it
+[00:51:26] so that it's in the same vein
+[00:51:27] as reason.  Because when these two
+[00:51:29] parts of my soul are in conflict
+[00:51:31] with each other, things don't go well for me.  When I desire
+[00:51:35] something that harms me and I think, "Oh,
+[00:51:37] but I don't want that, that's not nice
+[00:51:40] ."  That's not living the way a human being
+[00:51:43] should live.  A human being should
+[00:51:45] be able to say, "That's not
+[00:51:47] healthy for me."  "I don't want it."  And
+[00:51:49] just stay calm.  Wouldn't it be
+[00:51:51] nice not to have to fight
+[00:51:53] to do the right thing?  If
+[00:51:56] you could just see it and say, "Ah, yes, that
+[00:51:58] 's what needs to be done."  That is what we
+[00:52:01] seek here, to align moral virtue
+[00:52:04] with reason so that there is no
+[00:52:06] conflict or tension between the two.  Yes,
+[00:52:08] Francesca.  Murderers who say they
+[00:52:13] want to do it, that they can't help it, that it's
+[00:52:15] part of who they are, but they know it's
+[00:52:16] wrong, even though they can't...stop doing it
+[00:52:20] .  But when they do, wouldn't
+[00:52:22] that be, in a way?  Even though
+[00:52:25] we know it's wrong, it
+[00:52:26] would be pleasurable.  That's why a life
+[00:52:28] dedicated solely to seeking pleasure isn't a
+[00:52:30] good life, right?  It is not a
+[00:52:32] good and fulfilling life.  So maybe, and
+[00:52:35] I have a feeling that many of these
+[00:52:37] people know that what they are doing is
+[00:52:39] wrong and that it harms others, but they can't help
+[00:52:40] wanting it.  Well, I was going to
+[00:52:46] leave this for later, but perhaps now is
+[00:52:47] a good time to address it.  There are
+[00:53:12] three components in any action.
+[00:53:14] There is the desire that motivates the action.
+[00:53:17] There's the reason behind the action, and
+[00:53:19] then there's what is ultimately done,
+[00:53:21] right?  So, we know that sometimes
+[00:53:24] these three things are not aligned, they
+[00:53:26] don't say exactly the same thing.  When
+[00:53:29] someone is virtuous, they desire what is
+[00:53:32] right.  He has reasoned it out in his mind.
+[00:53:35] He understands what is right and does what
+[00:53:38] is right.  You have all three
+[00:53:41] components.  That is a
+[00:53:43] virtuous person.  A vicious person.  It is
+[00:53:46] someone who desires the wrong thing.  They see
+[00:53:49] things that are harmful to
+[00:53:51] themselves and others and say, "That's what I
+[00:53:52] want."  And when they reflect,
+[00:53:54] when they say: "What is the best thing in
+[00:53:57] life?"  They say all the most
+[00:53:59] terrible things.  They are completely
+[00:54:01] backwards.  They think that harmful things
+[00:54:02] are beneficial and that beneficial things
+[00:54:04] are harmful.  Like Thrasymachus, perhaps.
+[00:54:07] They desire what is wrong.  They think that what is
+[00:54:09] wrong is right.  And when it comes
+[00:54:12] time to act, they do the
+[00:54:13] wrong thing.  That's a vicious person.
+[00:54:16] It's really hard to find
+[00:54:18] vicious people.  In other words, you have to be in a really
+[00:54:20] bad place to be addicted.  Just like
+[00:54:22] you have to be, well, you have to
+[00:54:24] have everything ready to be virtuous,
+[00:54:26] completely virtuous.  Then there are
+[00:54:28] these two intermediate categories.
+[00:54:35] Aristotle calls the first one "
+[00:54:35] enkratés".  Being in control, right?
+[00:54:41] Or to have self-control.  "
+[00:54:45] Kratos" is like in a democracy, which is
+[00:54:48] the government of the "demos", right?
+[00:54:51] Ordinary people.  "Enkrateia" means being in
+[00:54:53] control.  You don't want what's right, but
+[00:54:57] you know what's right; your reason
+[00:55:00] triumphs over your desire and you manage to do what's
+[00:55:03] right.  This is a moral victory
+[00:55:05] for most of us
+[00:55:06] most days, right?  You're
+[00:55:08] more or less like this.  I want that, but it's
+[00:55:11] bad, so I'm not going to do it.  And
+[00:55:13] you say, very good, give yourself a pat on
+[00:55:15] the back.  But don't get too carried away with
+[00:55:17] yourself.  That is not yet a
+[00:55:19] virtue.  You need to get this
+[00:55:21] on board.  You also have the
+[00:55:24] acratic person, the "akrates",
+[00:55:27] someone who has no control, who desires
+[00:55:29] what is not good.  They know what is
+[00:55:33] good, but they don't want it.  His
+[00:55:36] rational soul and his irrational soul are not
+[00:55:38] on the same wavelength.  And when it's
+[00:55:40] time to act, guess who
+[00:55:42] wins?  Yes, desire wins.  That person
+[00:55:47] is anarchic.  That's not good.  You don't
+[00:55:49] want to be like that.  These are most
+[00:55:50] of our moral failings.  Most
+[00:55:52] of us are bouncing between
+[00:55:53] these two.  Aristotle points out that this is what we
+[00:55:55] should aspire to.  And this
+[00:55:58] implies moral virtue.  And
+[00:56:02] moral virtue is not achieved
+[00:56:04] only through talking or through education.
+[00:56:06] It is through habituation.  It is
+[00:56:10] through, it is through
+[00:56:11] training.  You train your
+[00:56:16] irrational soul.  You train your
+[00:56:18] irrational soul to desire the right kind of
+[00:56:20] things.  That's why some people
+[00:56:22] are, yes.
+[00:56:23] Cognitive behavioral therapy is
+[00:56:25] all about this.  It's about thinking about what
+[00:56:29] you want your soul to be like and practicing it
+[00:56:31] over and over again until it
+[00:56:33] becomes natural, until it
+[00:56:35] becomes
+[00:56:39] a habit.  TRUE?  Yes. Until it
+[00:56:39] becomes a "hexis," until it's
+[00:56:41] simply the way your soul
+[00:56:43] is ordered to have the
+[00:56:44] propensity to act this way.  Can you
+[00:56:47] train your desires?  Aristotle says
+[00:56:49] yes, you can.  Many
+[00:56:50] cognitive-behavioral therapists say, "Of
+[00:56:51] course you can."  Give me a
+[00:56:53] car battery with enough charge.  I can
+[00:56:54] train anyone's desires.  It
+[00:56:58] can be done.  And Aristotle says that
+[00:57:02] this is the trick.  This is the trick to
+[00:57:04] living a fulfilling life.  If you don't achieve
+[00:57:06] this part of habituation, you
+[00:57:09] 'll never be better than the encratic person.
+[00:57:14] And note that this is what
+[00:57:14] Socrates and Plato said.  They said that
+[00:57:16] knowledge of good is all that is
+[00:57:17] required to do what is right.  And
+[00:57:18] some of us suspected
+[00:57:19] this.  Some of us thought: I'm not
+[00:57:21] sure about that.  Is
+[00:57:22] knowledge of good enough?  Because sometimes
+[00:57:24] I know what's right, but I still manage
+[00:57:25] not to do it.  That's
+[00:57:28] because I'm here.  That's because
+[00:57:32] we have a kind of struggle between
+[00:57:34] desire and rational will, and
+[00:57:36] rational will didn't win this time.
+[00:57:42] There are two approaches to this.  One, you might
+[00:57:42] hope that your rational will is
+[00:57:44] strong enough to
+[00:57:45] always triumph over desire, but
+[00:57:47] it seems that this is being at war
+[00:57:49] with yourself all the time.
+[00:57:54] Aristotle says: "No, no, no. The
+[00:57:54] easiest way is to train desire to
+[00:57:55] be in tune with your
+[00:57:56] rational will. They should not be
+[00:57:58] in conflict with each other.
+[00:57:59] They should be in accord
+[00:58:01] with each other. There should be harmony
+[00:58:03] between these various parts of the soul."
+[00:58:05] It cannot be any other way than it
+[00:58:06] is.  Don't try to change it.  This
+[00:58:08] one may be different.  Perhaps
+[00:58:10] we have the option of letting it do what it
+[00:58:12] does and then hoping that our
+[00:58:14] will is strong enough
+[00:58:16] to always do the right thing.  But
+[00:58:18] Aristotle says: no, no, no, no.
+[00:58:20] You have to shape this.  You have to
+[00:58:21] train her.  You have to get her used to it.  There is
+[00:58:26] one more thing that needs to be said
+[00:58:32] about moral virtue.  Well, that's not
+[00:58:32] true.  There are many more things that
+[00:58:34] need to be said about moral virtue
+[00:58:35] .  There is one more big topic I want to
+[00:58:39] address here at this meeting, and that is the
+[00:58:42] famous doctrine of the golden mean.  Just
+[00:58:54] as Plato's allegory of the cave
+[00:58:55] is one of those things that,
+[00:58:56] even if you've never read Plato, you
+[00:58:57] may have heard of the allegory of
+[00:58:59] the cave.  Even if you've never read
+[00:59:01] Aristotle, you may have heard of
+[00:59:02] the doctrine of the golden mean.  Only
+[00:59:04] raise your hand if, before our
+[00:59:05] last reading, you had at least
+[00:59:06] heard about the doctrine of the
+[00:59:08] golden mean.  Oh, maybe it's not as
+[00:59:10] popular as I thought it was or as it once
+[00:59:12] was.  Very good.  Well,
+[00:59:13] then this will be instructive.  The
+[00:59:16] doctrine of the golden mean is this idea
+[00:59:18] that every virtue is a mean between
+[00:59:25] two extremes.  And I have to be honest
+[00:59:34] with you, of all the things I've
+[00:59:36] read in the many, many years I've been
+[00:59:38] studying philosophy, of all
+[00:59:40] the little ideas, of all the
+[00:59:41] books that, when I ask myself what I keep coming back to
+[00:59:43] in my daily life
+[00:59:45] , I have to say that the Nicomachean Ethics
+[00:59:47] is probably the work of philosophy I
+[00:59:49] 've read that has had the greatest
+[00:59:51] impact on my life.  Perhaps it's not like that
+[00:59:54] for everyone, but when I start to
+[00:59:56] think about when I get into a tight spot,
+[00:59:57] especially a moral one, I
+[00:59:59] ask myself: am I going down the
+[01:00:00] right path?  I think about what
+[01:00:02] Aristotle would say and, in a way, I follow
+[01:00:05] that.  And this is the central idea.  It is the
+[01:00:10] idea that every virtue is a
+[01:00:12] midpoint between two extremes.  Every virtue
+[01:00:14] is a midpoint between two extremes,
+[01:00:17] meaning that although vice is
+[01:00:21] the opposite of virtue, every virtue
+[01:00:24] actually has two associated vices.
+[01:00:34] It has a vice of excess and it has a
+[01:00:34] vice of deficiency.  Now, keep in
+[01:00:44] mind that when I point out that we have
+[01:00:46] a vice of deficiency and one of
+[01:00:48] excess, there is no such thing as being
+[01:00:49] too virtuous.  Virtue is the
+[01:00:52] midpoint between the two extremes of
+[01:00:54] excess and deficiency.  You can't
+[01:00:56] be too balanced.  Does
+[01:00:58] that make sense?  It's not like saying, oh,
+[01:01:00] I'm balanced.  And then they tell you: oh,
+[01:01:01] maybe you're too balanced.
+[01:01:02] What on earth does that mean?  There is no such thing as
+[01:01:04] being too balanced.  There is
+[01:01:05] too much to the right, too much to
+[01:01:06] the left, but there is no such thing
+[01:01:08] as too balanced.  We are
+[01:01:10] thinking about this in terms of a
+[01:01:11] goal.  That virtue is a target I
+[01:01:13] aim for.  There's the center, and someone
+[01:01:15] says, "Oh, you were too far in the
+[01:01:17] center of the target."  You say, "No, there
+[01:01:19] is no such thing."  You can't be too much
+[01:01:20] in the center.  You can be
+[01:01:22] too far to the right, too far to the
+[01:01:23] left, too high, too
+[01:01:25] low, but not too far to the center.    There is
+[01:01:28] no such thing as being too
+[01:01:29] virtuous.  Yes, it is possible to have an excess
+[01:01:32] with respect to that which
+[01:01:34] virtue deals with.  Because all our
+[01:01:38] virtues concern those parts of the
+[01:01:40] irrational soul that speak the same
+[01:01:41] language as the rational soul.  What we are
+[01:01:44] going to observe here is that each
+[01:01:46] virtue is related to some kind of
+[01:01:48] emotion.  So let's take the two
+[01:01:51] most basic emotions that every animal
+[01:01:53] has, including us.  Fear and
+[01:01:57] desire.  Let's start with fear.  Is
+[01:02:02] there a virtue associated with fear
+[01:02:04] ? What is it called?  Courage.  Now,
+[01:02:14] is bravery the same as not being
+[01:02:16] afraid at all?  No, courage is
+[01:02:24] the midpoint between two extremes with
+[01:02:24] respect to fear.  It's about having the
+[01:02:27] right amount of fear at the
+[01:02:33] right time, with the right feeling, and
+[01:02:39] so on.  in the right sense.  There's a
+[01:02:43] whole list of requirements: it has to be
+[01:02:45] done the right way, at the
+[01:02:47] right time, and with the
+[01:02:48] right feeling, etc.  Fear is the
+[01:02:50] right amount of courage.  What is
+[01:02:52] too much?  Sorry.  Fear is,
+[01:02:54] courage is the right amount of
+[01:02:55] fear.  Did I say that fear is the
+[01:02:57] right amount of courage?  That's
+[01:02:58] silly.  Courage is the right amount or
+[01:03:00] type of fear.  Too much fear
+[01:03:04] .  What do we call that?
+[01:03:10] Yes, that's what we call cowardice.  And
+[01:03:10] many of us stop there.
+[01:03:12] Many of us simply say that
+[01:03:14] bravery is like the opposite of
+[01:03:17] cowardice.  Cowardice is too much
+[01:03:18] fear.  I suppose bravery is not
+[01:03:21] being afraid.  That's why people sometimes
+[01:03:23] say that bravery isn't always a
+[01:03:25] good thing.  Foolishness.
+[01:03:27] Too much courage.
+[01:03:28] Yes. Or you might be too
+[01:03:29] brave.  No, no, no.  Courage is
+[01:03:31] the right amount.  Courage is
+[01:03:33] always the right thing to do.  The default vice
+[01:03:37] .  What do we call that?  Not
+[01:03:39] being afraid enough.  Is there a
+[01:03:42] word for that
+[01:03:47] which captures not only that it is a lack of
+[01:03:47] fear, but that it is a bad kind of lack
+[01:03:49] of fear?  It is a corruption of the soul,
+[01:03:51] in a way.  Yes.
+[01:03:52] Arrogance.
+[01:03:53] Part of that.
+[01:03:54] Naivety.  Ignorance.  But
+[01:03:56] ignorance is about knowledge.
+[01:03:58] Specifically about fear.
+[01:03:59] Imprudence.  Yes. Imprudence or
+[01:04:01] recklessness.  Yes. There it is.
+[01:04:04] Imprudence.  So we have a
+[01:04:08] default vice in recklessness.  We have
+[01:04:09] a vice of excessive cowardice.  And
+[01:04:11] then we have the right kind of
+[01:04:12] balance.  We have found the
+[01:04:14] middle ground between recklessness and
+[01:04:16] cowardice.  And that's what
+[01:04:17] courage is all about.  It's about having the
+[01:04:19] right kind of fear.  For example, you want to be
+[01:04:22] afraid of things that are truly
+[01:04:24] dangerous.  That fear is a
+[01:04:26] very useful tool that keeps you
+[01:04:28] alive, that allows you to thrive.  If you don't
+[01:04:33] have it, you won't do very well.
+[01:04:37] Do you know people who aren't
+[01:04:38] scared enough? And who get into
+[01:04:41] trouble because of it?
+[01:04:46] Yes, that's not good.  Do you want to have
+[01:04:46] that fear?  On the other hand, sometimes there is
+[01:04:48] too much fear, and other times it's that there is
+[01:04:51] something that is genuinely
+[01:04:53] terrifying because it is dangerous, but it
+[01:04:56] scares me too much.  For example, I have a
+[01:04:59] problem with heights.  I realized it
+[01:05:01] when I was 19 and I was
+[01:05:03] painting my parents' house, I was
+[01:05:04] on the roof and I suddenly thought, "Oh,
+[01:05:06] you know what? This scares me."  It
+[01:05:09] really scares me and I don't know if I'll be able to get down
+[01:05:11] without help.  I can...well, there
+[01:05:16] 's a crack in the floor tile here.
+[01:05:23] I can walk right up to that line.
+[01:05:23] I can lean over it, stand on
+[01:05:26] one foot like that.  I mean, I'm not the
+[01:05:28] most elegant person in the world, but I can
+[01:05:30] do this.  If this were the rim of the
+[01:05:32] Grand Canyon, there's no way I
+[01:05:34] could do that.  Not even close.  And it's not that I would
+[01:05:38] n't do it because it seems
+[01:05:40] too risky or reckless.  I
+[01:05:41] couldn't do it even if I had to
+[01:05:43] .  It was like there was a
+[01:05:45] million dollar bill hanging from a
+[01:05:47] tree at the edge and I had to reach out
+[01:05:49] to grab it and I thought, "Well, it's
+[01:05:51] risky, but a million dollars
+[01:05:52] , maybe it's worth it."  I can...
+[01:05:54] I could totally do it here.  No
+[01:05:55] problem.  "If this were the Grand
+[01:05:57] Canyon, there's no way I could
+[01:05:58] do it. I'd be too scared if
+[01:06:00] I had to save someone's life.
+[01:06:01] Some child who'd fallen over the edge and
+[01:06:03] was holding onto a root, and someone was yelling, '
+[01:06:05] Save my baby! Save my baby!'"
+[01:06:07] "And I say, 'I'll save your baby.'
+[01:06:08] And then I get close to the edge and it's like,
+[01:06:10] no way. I want to. I
+[01:06:15] really want to. And then, as I get
+[01:06:17] closer, I'd say, 'I can't do it.'
+[01:06:26] That's cowardice. It's a...it's a
+[01:06:26] problem. It's too much. It's an
+[01:06:28] irrational amount of fear. It's fear of something
+[01:06:32] that is genuinely dangerous, but I
+[01:06:34] feel it too strongly and it's paralyzing. Does
+[01:06:37] anyone here have a fear of spiders
+[01:06:39] ?
+[01:06:43] Yes. I mean, a crazy, cowardly fear of
+[01:06:43] spiders, when they're really not
+[01:06:45] that dangerous? There are a small
+[01:06:47] number of spiders that are dangerous
+[01:06:49] to adult humans. It
+[01:06:50] depends.
+[01:06:51] And only two of them live in
+[01:06:53] North America. And even with those, if
+[01:06:56] you go to the doctor, you'll be fine.
+[01:06:59] Maybe you'll have a small scar. That's
+[01:07:02] true. But these are usually not
+[01:07:05] black widows or brown recluses. That's
+[01:07:07] not the spider that's walking on
+[01:07:09] your wall or the one that
+[01:07:10] those of you who are afraid of
+[01:07:11] spiders might be fearing. What if it were  Imagine you
+[01:07:13] 're at bedtime, so
+[01:07:15] tired you just want to rest, and
+[01:07:16] there's a spider on your pillow?
+[01:07:19] No.
+[01:07:19] And you don't have any roommates
+[01:07:21] nearby who could come and, like,
+[01:07:23] take care of the spider. Most
+[01:07:25] people I know who are
+[01:07:26] afraid of spiders don't even
+[01:07:27] kill them. They certainly wouldn't pick them up and
+[01:07:30] take them outside, which seems like
+[01:07:33] the proper way to handle a
+[01:07:35] spider. It's more like, "Oh, you're an
+[01:07:36] inconvenience to me, and I'm scared of you
+[01:07:37] ."  "Boom. I'll kill you."    It
+[01:07:42] 's not actually that dangerous.  Would
+[01:07:42] you sleep on the couch instead of
+[01:07:44] your own bed rather than try to
+[01:07:45] deal with this spider?  One person.
+[01:07:47] Yes. Yes. My friends are terrified of
+[01:07:49] spiders.  That's a problem.  That's
+[01:07:51] like, that's too much fear of something that
+[01:07:54] isn't actually dangerous, and it prevents you from
+[01:07:57] doing the things you need to do.
+[01:08:02] Now, of course, you could have very
+[01:08:02] little fear and be very far from
+[01:08:03] this side as well.  I think part of
+[01:08:05] what's interesting about this doctrine of the
+[01:08:07] middle ground is that, while it's difficult to
+[01:08:10] give an abstract prescription of
+[01:08:12] exactly what the
+[01:08:14] right amount of fear is, it does pinpoint exactly where
+[01:08:16] that optimal point for courage lies.    I know how I
+[01:08:24] often make mistakes.  I know which side of
+[01:08:24] this I'm on.  Am I like...?  And maybe it's
+[01:08:26] different for different kinds of
+[01:08:28] things.  I'm too reckless with some things
+[01:08:30] .  I'm too cowardly about some things
+[01:08:31] .  But I know when... I know
+[01:08:33] when I'm wrong and I know how
+[01:08:36] .  Simply having these two
+[01:08:43] vices, the vice of deficiency and the vice
+[01:08:43] of excess.  And by the way, you can look at
+[01:08:45] this in a couple of different ways.
+[01:08:47] I used recklessness as the
+[01:08:49] default vice because it was like not having
+[01:08:51] enough fear, right?  A
+[01:08:53] deficient amount of fear.  Whereas
+[01:08:54] cowardice is an
+[01:08:55] excessive amount of fear.  We can all,
+[01:08:57] instead of fear, think of it as, I don't
+[01:08:59] know, your ability to face
+[01:09:01] fear, which is an important thing to have.
+[01:09:04] But you could have too much of it.
+[01:09:06] You might find yourself in situations where
+[01:09:07] you say, "I feel the fear, but, to
+[01:09:09] hell with it."  I'll do it anyway because
+[01:09:11] you have this ability to stand
+[01:09:13] firm in the face of fear, which is
+[01:09:14] important.  Everyone should
+[01:09:16] have one.  Being brave requires that there are
+[01:09:18] moments when things like,
+[01:09:20] this is scary, happen.  It's like being a
+[01:09:22] soldier and the enemy is coming to kill you;
+[01:09:24] you need to hold your position and
+[01:09:26] fight anyway.  That's what's
+[01:09:30] required.  You need to have this thing that says something
+[01:09:32] like "they're going to kill me and I'm scared".  It is
+[01:09:34] appropriate.  It would be reckless for a
+[01:09:37] soldier to have no fear of dying at
+[01:09:39] all.  They wouldn't last long.  They would die
+[01:09:41] , wouldn't they?  You need to be a little
+[01:09:44] afraid.  And that fear, like in those of
+[01:09:46] us who perhaps someone here has
+[01:09:48] been a soldier before.  Some people have
+[01:09:51] been, that's fine.  Yes. So,
+[01:09:53] these situations exist, and perhaps it's about
+[01:09:55] war.  Perhaps it's
+[01:09:57] other things where fear really
+[01:09:59] wakes you up, like when your adrenaline is
+[01:10:01] pumping and you're ready to act.  It's an
+[01:10:03] important thing to be able to have.    It is
+[01:10:05] also important to be able to stand
+[01:10:07] firm in the face of fear and not run away every time you
+[01:10:08] are afraid.  So, you might
+[01:10:11] have that in excess.  Dealing with
+[01:10:13] fear might be something you have in
+[01:10:15] excess, and that's reckless.  Or you could
+[01:10:17] have a deficiency in the ability
+[01:10:18] to face fear, and that would be
+[01:10:20] cowardice.  So there are many ways
+[01:10:21] to describe this.  Yes.
+[01:10:23] I have a question.  Uh, would bravery or
+[01:10:26] cowardice be part of the
+[01:10:28] rational soul or something irrational?  Because, are
+[01:10:30] you born with...
+[01:10:31] this is a moral virtue, courage is
+[01:10:33] a moral virtue.  You're not born with courage.
+[01:10:42] You are born with the capacity to feel fear
+[01:10:42] and you are born with the ability, whether it's you or
+[01:10:44] your parents.  At first it's your parents,
+[01:10:48] and then, as you grow up, you
+[01:10:50] take over to train that
+[01:10:51] fear, so that you have it in the
+[01:10:53] right amount regarding the
+[01:10:55] right things, at the right time, blah,
+[01:10:56] blah, blah, blah, all that stuff.
+[01:10:58] Fear is part of the irrational soul that
+[01:11:01] speaks the same language as the
+[01:11:03] rational soul.  It is a trainable part of the
+[01:11:05] irrational soul.  The same applies to
+[01:11:08] desire, by the way.
+[01:11:09] Everyone is born with a capacity for
+[01:11:11] desire.  You're not born with courage.  You are born with
+[01:11:14] the potential to be brave,
+[01:11:15] reckless, or cowardly because you are born with
+[01:11:17] the capacity to experience fear.
+[01:11:20] You are born with the capacity to experience
+[01:11:21] desire.  Can you wish too much?
+[01:11:25] What do you call it when you wish
+[01:11:27] too much?
+[01:11:28] Greed.  If it's about money,
+[01:11:30] it's greed.  There are all sorts of things.
+[01:11:32] We have different...we have so many
+[01:11:33] different words for wanting too much
+[01:11:34] that we have a
+[01:11:36] different word for the different things that
+[01:11:37] are desired.
+[01:11:37] Obsession.
+[01:11:38] Yes. Obsession.  What else? What
+[01:11:40] if it's... what if it's food?  I crave
+[01:11:41] food so much.
+[01:11:43] Gluttony.  What if I want sex too much
+[01:11:45] ?
+[01:11:45] Lust.  Well, like most of the
+[01:11:47] deadly sins, they are
+[01:11:48] like excesses of desire.  Inability
+[01:11:51] to control desire.  Is it bad to
+[01:11:53] have no desires at all?
+[01:11:55] Can you have a desire deficiency?
+[01:11:57] Yes.
+[01:11:58] Note that we don't have that many words
+[01:11:59] for that.
+[01:12:00] Laziness.  Perhaps because, yes, laziness
+[01:12:03] could be one of them.
+[01:12:05] Clinical depression could be the description of
+[01:12:06] someone who simply has no desire
+[01:12:08] or not enough desire.  What is
+[01:12:09] the ideal point? What do we call it?  The
+[01:12:11] right amount of desire.
+[01:12:13] Moderation.
+[01:12:14] Moderation.  Temperance.  Temperance is,
+[01:12:16] is usually the word.
+[01:12:21] Temperance is having control over
+[01:12:21] yourself and your desires.  Having the
+[01:12:23] right amount of desire and the
+[01:12:25] right attitude towards it.  Wishing for the
+[01:12:27] right things, indeed, too.  Those are
+[01:12:30] two great ones.  But we can do this
+[01:12:31] with anything.  We could do it
+[01:12:33] with friendship.  We could do it with
+[01:12:34] honesty.  We could do it with
+[01:12:36] anger.  Any emotion you feel,
+[01:12:39] any virtue, anything you
+[01:12:40] think to yourself, like "that's a
+[01:12:41] good way to be" or "I want to work
+[01:12:43] on this about myself."  We can apply
+[01:12:45] this to the doctrine of the
+[01:12:46] golden mean and find out, very clearly,
+[01:12:48] what the vice of excess is? What
+[01:12:49] the vice of deficiency is? Which side do I tend
+[01:12:51] to be on and where do I need to
+[01:12:54] work? What, what do I need to train
+[01:12:55] in my soul to do better?  Yes. To be
+[01:12:58] virtuous.  Do you need to be a virtuoso in
+[01:13:00] every aspect of
+[01:13:05] Yes, it depends on whether we're referring to a
+[01:13:05] capital V or a lowercase v.  If
+[01:13:08] you want it as the legitimate virtue, as
+[01:13:10] the telos, as the goal that perhaps you do not
+[01:13:12] really reach, but for which
+[01:13:14] you always strive.  Sometimes people
+[01:13:17] will think of this virtue as being
+[01:13:18] too perfectionistic.  I just
+[01:13:20] think, well, it's a goal.  It's a
+[01:13:22] goal.  You don't always hit the target,
+[01:13:25] but you always try to get closer to the
+[01:13:27] center, right?  So, yes,
+[01:13:30] virtue with a capital V would be
+[01:13:31] complete virtue where everything is as if
+[01:13:33] you never made a mistake.  Now, keep
+[01:13:35] in mind that this doesn't guarantee a
+[01:13:37] good life.  That doesn't guarantee
+[01:13:38] fulfillment because you could simply
+[01:13:40] have bad luck.  An airplane engine
+[01:13:42] could fall from the sky and, I don't know,
+[01:13:44] kill you.
+[01:13:47] Killed by an airplane engine,
+[01:13:48] you could simply have been unlucky.
+[01:13:49] But as Aristotle says, and this is
+[01:13:51] something I think we should all keep in
+[01:13:54] mind, when misfortune strikes,
+[01:13:56] the virtuous person is usually able to
+[01:13:58] weather that storm better than the
+[01:14:00] vicious person.  So perhaps we can't
+[01:14:03] say you're totally
+[01:14:04] finished if the universe is just
+[01:14:06] picking on you.  But you'll come out
+[01:14:08] of that mess better if you're virtuous
+[01:14:10] than if you're vicious, or even if
+[01:14:12] you're encratic or acratic.
+[01:14:17] We'll continue with this a little longer,
+[01:14:17] what day is it today?  Thursday.  So
+[01:14:19] we'll continue with this a little more on
+[01:14:21] Tuesday.  We'll talk a little more about
+[01:14:22] this and then we'll get into book three,
+[01:14:24] where we start talking about
+[01:14:25] decisions, about whether virtue is
+[01:14:26] really under our control or not.
+[01:14:28] Hey.

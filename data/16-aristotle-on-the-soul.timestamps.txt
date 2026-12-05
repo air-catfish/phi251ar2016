@@ -1,0 +1,1712 @@
+[00:00:09] Can you pass this back?
+[00:00:09] No.  You can be my freshman.
+[00:00:16] Give it to Rachel.  Rachel, you
+[00:00:16] will be responsible for making sure the people in the back
+[00:00:18] rows get the microphone.  Hey, how are
+[00:00:21] you?
+[00:00:22] Good.
+[00:00:22] A little more Aristotle.
+[00:00:25] Again, it's not easy at all, but I
+[00:00:28] don't know, it seems a little easier to me
+[00:00:30] than physics and metaphysics.
+[00:00:33] Yes, that was it.  It gets even better in the
+[00:00:36] Nicomachean Ethics.  Nicomachean Ethics
+[00:00:38] will start to become...Oh, yes.  Yes.  Yes.  I see
+[00:00:41] .  I understand what he's getting at.
+[00:00:45] Remind me quickly.
+[00:00:51] What were we talking about when we discussed
+[00:00:51] Aristotle's physics and metaphysics?
+[00:00:54] Remember, last time we touched on
+[00:00:56] three topics.  We talked about nature, the very
+[00:00:59] essence of nature.  We talked about
+[00:01:01] the relationship between matter and form.  And we
+[00:01:04] talked about four reasons.  What's up with
+[00:01:06] these three things?  Can someone tell
+[00:01:08] me about nature?  What is nature?
+[00:01:11] And I'll give you a hint.  If we're
+[00:01:13] ever talking about Aristotle, and I
+[00:01:15] ask, "What does Aristotle say about something?"   It would be
+[00:01:17] a good idea to start by saying, "Well,
+[00:01:20] this 'something' is understood in different ways."
+[00:01:23] Yes.
+[00:01:30] There are natural objects and artificial objects.
+[00:01:30] Artifacts.  Yes.  So, that's our first
+[00:01:33] difference.  When we say, "What are we
+[00:01:35] talking about when we discuss nature?"  We
+[00:01:37] are talking about distinction;  Perhaps one
+[00:01:39] way to talk about nature is
+[00:01:42] to distinguish between natural objects and artificial ones.
+[00:01:44] What's the difference?  Um, in natural objects, the
+[00:01:46] source of the principle of movement or change is
+[00:01:48] from within.
+[00:01:49] Right.
+[00:01:50] And in artificial objects, the principle of movement or
+[00:01:52] change comes from outside.
+[00:01:53] Good.  So, yes.  Once again, just in
+[00:01:56] case my microphone
+[00:01:58] or the microphone on the tablet didn't record this: for natural
+[00:02:00] objects, the source of movement and change, the "arche
+[00:02:02] kineton," we'll talk about that a little more today
+[00:02:04] .
+[00:02:06] The source of change or the source of movement comes
+[00:02:09] from the living or natural thing itself.
+[00:02:13] And for artificial objects, it comes
+[00:02:15] from outside.  Does this sound
+[00:02:17] intuitively clear?  That is, whatever it
+[00:02:19] is, it makes something move.
+[00:02:22] And we can think of it, you know, as if
+[00:02:25] we're getting a little ahead of ourselves by talking
+[00:02:27] about efficient cause, or we could
+[00:02:29] talk about more subtle ways of describing
+[00:02:31] what the principle of motion and change is, like
+[00:02:34] formal cause or even final
+[00:02:36] cause.
+[00:02:37] All of this is contained within the thing itself, the
+[00:02:40] natural thing.
+[00:02:42] Whereas a computer has what it is, what a
+[00:02:45] computer needs to be a
+[00:02:46] computer and perform computer
+[00:02:49] tasks, it depends very much on
+[00:02:51] something outside of it.
+[00:02:53] We can think about it in terms of
+[00:02:55] its design.  We can think about it in terms of
+[00:02:57] its use and function
+[00:02:59] .  What computers are for, what
+[00:03:01] they're useful for, what makes a computer a
+[00:03:03] computer—
+[00:03:05] it almost necessarily, in fact, yes,
+[00:03:07] let's say necessarily, depends
+[00:03:09] on some user.  Computers—what
+[00:03:11] are computers?  They exist for what
+[00:03:13] we do with them.  Same with
+[00:03:15] watches.  Same with tables.  Same
+[00:03:17] with chairs.  What is the essence of the chair?
+[00:03:20] It's for sitting on,
+[00:03:21] right?  So yes, we see how this works
+[00:03:24] as the beginning of movement (arche kineos).  Although
+[00:03:26] chairs don't move very much, what
+[00:03:28] makes a chair a chair comes
+[00:03:30] from outside the chair itself.
+[00:03:33] These are artificial objects.  Natural objects
+[00:03:35] seem to have their own origin (arche).  What
+[00:03:38] else can be said about nature?  There was
+[00:03:40] at least one other meaning of nature as
+[00:03:42] such.
+[00:03:44] Let's think about it a bit.  Yes.
+[00:03:52] That's right.  Yes.  Nature as a substance.
+[00:03:52] So, it's like the essence of something.  I just
+[00:03:54] touched on this a moment ago when
+[00:03:56] I asked: What makes this chair a chair
+[00:03:58] ?  What is the nature of this chair?  If
+[00:04:00] that makes sense, even though it's not a natural
+[00:04:02] object, right?  This is the second meaning of nature
+[00:04:04] , where we talk about its essence, its
+[00:04:06] substance, about what it means to be.   The
+[00:04:08] Greek word that Aristotle
+[00:04:10] uses repeatedly here is "ousia."
+[00:04:17] Today we will learn about the third
+[00:04:17] meaning of nature,
+[00:04:19] but we haven't had time to consider it yet.  How
+[00:04:21] about the next one?  Matter and form.  What's
+[00:04:24] with Aristotle's matter and form?   Are
+[00:04:39] you just shy?  Yes,
+[00:04:39] they are inextricably dependent on each other
+[00:04:42] .
+[00:04:43] You cannot have formless matter, and
+[00:04:45] you cannot have
+[00:04:46] immaterial form.
+[00:04:47] Intangible form.
+[00:04:49] Yes.  So this idea of ​​their purity,
+[00:04:51] at least when it comes to "everything,"
+[00:04:53] right?  When it comes to substances, to
+[00:04:55] things, to existing things, there is no formless
+[00:04:58] matter;  There is no matter without form.
+[00:05:01] This is interesting because Aristotle
+[00:05:04] disagrees with several of the thinkers we have
+[00:05:06] already mentioned.
+[00:05:11] Anaximander spoke of apeiron,
+[00:05:11] formless matter;  Aristotle says: "
+[00:05:14] Nonsense."
+[00:05:15] Perhaps they can be divided in thought,
+[00:05:17] but not in being.  So, does this mean that
+[00:05:19] form and matter can be distinguished
+[00:05:22] conceptually?
+[00:05:23] They are separate according to logos, but
+[00:05:25] only at the level of language and thought;  you
+[00:05:28] can never actually separate them
+[00:05:30] from each other.
+[00:05:32] So we come to this hylomorphic
+[00:05:35] unity for all things that are usia.  For
+[00:05:37] all things that have substance, you will
+[00:05:39] always have matter and form together.
+[00:05:41] Matter combined with form, shaped
+[00:05:43] matter, or materialized form—however
+[00:05:46] you look at it, right?  Plato
+[00:05:48] said that forms are separate, pure, and
+[00:05:50] exist by themselves.  And again Aristotle
+[00:05:52] says, "No, no, no."  This doesn't make sense.  This is
+[00:05:55] complete nonsense.  We'll see how
+[00:05:57] he, depending on how much
+[00:05:59] time we have today, maybe starts to
+[00:06:00] back away from that position a little bit.  These are the strange
+[00:06:03] things that happen in the third book,
+[00:06:05] fifth chapter of the work "On the Soul."
+[00:06:08] Um, okay.
+[00:06:11] So, this is matter and form: indistinguishable in
+[00:06:14] being, but perhaps distinct in thought
+[00:06:16] .
+[00:06:24] Moreover, when it comes to understanding
+[00:06:24] the nature of things, substance, essence, or
+[00:06:26] what it means to be something, Aristotle
+[00:06:29] says that this is the realm of thought.
+[00:06:35] We speak in a somewhat strange way, we
+[00:06:35] speak of reflections on the nature or
+[00:06:37] essence of things.
+[00:06:40] And so it kind of leans back a little bit towards
+[00:06:42] form.
+[00:06:44] He says that they are inseparable in being,
+[00:06:46] although they can be distinguished conceptually.
+[00:06:55] But when we try to understand things,
+[00:06:55] when it comes to the fact that "all people by
+[00:06:57] nature desire to know," this
+[00:06:59] desire inclines us a little towards the form of
+[00:07:01] things, and we focus on the form more
+[00:07:03] than on the matter.
+[00:07:11] Okay, so this is a hylomorphism, a hylomorphic
+[00:07:11] unity.  What about the last question?  How about
+[00:07:13] four reasons?   I'll give
+[00:07:15] you a hint.  There are four of them.
+[00:07:21] Let's start with...Yes,
+[00:07:21] material.
+[00:07:22] Material reason.  OK.  So, this
+[00:07:25] is matter, right?  And in particular, I don't know if
+[00:07:27] I emphasized this.  I hope so
+[00:07:29] .  There is a subtle difference between the material.
+[00:07:32] For example, when I talk about matter, it's
+[00:07:33] almost too easy to just talk about
+[00:07:35] primary matter, right?  Unformed
+[00:07:37] matter, just some substance.  But
+[00:07:40] when I say "material," material is
+[00:07:42] always matter for something, right?
+[00:07:44] So I could say something like,
+[00:07:51] "For example, timber is good..."
+[00:07:51] We can talk about wood as a type of
+[00:07:54] matter, as a substance.  But
+[00:07:56] if we are talking about wood for something
+[00:07:58] , for any
+[00:08:04] technical or artificial object, then the word
+[00:08:04] "wood" is hardly appropriate.
+[00:08:06] Timber.  This is the word I
+[00:08:09] need, right?  This is the material for creating
+[00:08:11] something.  So, this is a material reason.  What
+[00:08:14] else do we have?
+[00:08:15] Valid reason.  I heard "formal".  We'll
+[00:08:17] get to it in a second.  Let's
+[00:08:19] look at the real reason.  So what is a
+[00:08:20] valid reason?
+[00:08:29] Yes.  So, if we're talking about
+[00:08:29] making a table out of lumber, then
+[00:08:31] lumber is the material, the nailing
+[00:08:33] , right?  All the movement, all the work of the master
+[00:08:36] in creating the table.  This is the real
+[00:08:38] reason.
+[00:08:45] Anaxagoras understood something about this, and
+[00:08:45] many pluralists, like Empedocles and
+[00:08:47] Anaxagoras, came to the idea that something
+[00:08:49] must move matter.
+[00:08:51] We have matter, of course, but something has to
+[00:08:54] move it.  Whether for Empedocles it is love and
+[00:08:57] enmity, or for Anaxagoras it is nous (reason
+[00:09:00] ), but it is to some extent an "unreasoning" nous.
+[00:09:03] By "dumb" nous, I don't mean
+[00:09:06] that the idea itself is stupid.  I mean,
+[00:09:08] this nous doesn't seem to be thinking about anything in particular
+[00:09:09] .  He just kind of moves things.
+[00:09:12] OK.  This is our valid reason.  And I also
+[00:09:14] heard "formal reason."  Who said that
+[00:09:16] ?
+[00:09:16] Formal reason.  So what is a formal
+[00:09:19] reason?
+[00:09:28] Close.  Let's go back to the table.
+[00:09:28] Lumber is the material reason.
+[00:09:31] The work of a master.  This is a valid reason.
+[00:09:35] What is a formal reason?
+[00:09:37] How is that?
+[00:09:39] Like its shape, appearance, that is, its "
+[00:09:41] tableness".
+[00:09:43] Yes, you can think that way.  And this is where
+[00:09:45] we will experience how
+[00:09:47] vague and slippery a
+[00:09:50] term like “form” (morphe) would be for Aristotle.
+[00:09:52] He will be quite free with this
+[00:09:54] when he talks about the soul.  But we
+[00:09:56] can think of it as the shape of a table
+[00:09:58] , right?  Appearance.  We can also
+[00:10:00] think of it as an entity.  Although we
+[00:10:02] have to be careful with this, because essence is
+[00:10:03] what a thing is.  This is its substance.  This is a
+[00:10:06] scythe.  And we know that we need both
+[00:10:08] matter and form.  Right?  We do not
+[00:10:10] want to directly identify form and
+[00:10:12] essence.
+[00:10:14] But Aristotle often leans towards
+[00:10:16] this.  He will say that the way to understand the
+[00:10:19] essence of something is to think about its
+[00:10:21] form.
+[00:10:23] So, I can think about the external shape of the
+[00:10:25] table.
+[00:10:27] Aristotle interprets this a little more broadly.
+[00:10:30] He uses the term "idos" when he
+[00:10:32] wants to talk about the outline or appearance of
+[00:10:34] something.  "Morphe," which he uses
+[00:10:37] much more often when you see
+[00:10:39] the translation as "form," is a slightly more
+[00:10:41] abstract idea.  So, we have the
+[00:10:43] external shape of the table.
+[00:10:45] We can also consider its function
+[00:10:48] , because what it does is an important
+[00:10:50] part of the table's shape.
+[00:10:56] And finally, the ultimate reason.   The
+[00:10:56] ultimate reason.  Gretchen, this is exactly what
+[00:10:58] you were talking about.  What exactly?  It's kind of
+[00:11:01] , how should I put it?  What is the ultimate
+[00:11:04] cause?
+[00:11:06] The purpose, the "telos", what it is useful for
+[00:11:08] , right?  This is a way of talking about the cause
+[00:11:11] that may be somewhat unusual.  Although we
+[00:11:13] will notice that sometimes this is exactly what
+[00:11:15] a person means when he asks the question "why?".   These
+[00:11:17] are Aristotle's four reasons.  These are
+[00:11:19] four different ways to answer the
+[00:11:21] question "why?".  And also four different
+[00:11:23] ways to ask the question "why?".
+[00:11:25] Focusing on different aspects of
+[00:11:27] understanding why the world is the way it
+[00:11:30] is, or why a particular part of it, like a
+[00:11:32] table, is the way it is.
+[00:11:36] And one way to answer that is,
+[00:11:38] why is the table the way it is?  Because of what
+[00:11:40] it is intended for.  Because of its purpose.
+[00:11:44] This is a cause that does not stand temporally before the
+[00:11:46] event, pushing it forward.  This is a cause
+[00:11:49] that is in the future with respect to the
+[00:11:50] event.  She seems to be pulling her along,
+[00:11:53] saying, "Oh, come on, come to me."  "I am the goal
+[00:11:55] you are striving for."
+[00:12:05] There are plenty of examples for this, right?
+[00:12:05] Why did the student give the professor a lot of money?
+[00:12:07] Because they wanted to get a good grade,
+[00:12:10] right?  That—that would be the final reason.
+[00:12:12] This is what something is done for.
+[00:12:15] Don't try to bribe your
+[00:12:16] professors.
+[00:12:19] So,
+[00:12:28] We will talk about how we see it in the
+[00:12:28] second book of Aristotle's "On the Soul."
+[00:12:32] Um, if we have time, we'll talk a little bit
+[00:12:34] about what happens in the third book,
+[00:12:36] it's just weird stuff, and then we'll move on
+[00:12:39] to the first book of the Nicomachean Ethics.
+[00:12:42] So, we consider Aristotle on the soul
+[00:12:45] .
+[00:12:54] Remind me what Plato said about
+[00:12:54] the soul.
+[00:13:01] That it was one of the ideas, or very
+[00:13:01] similar to the ideas.
+[00:13:07] She is immortal.  Yes.
+[00:13:07] It exists separately from the body, doesn't it?
+[00:13:10] It's—it's separated from the body.  When
+[00:13:12] the body dies, the soul continues to live.  So,
+[00:13:15] in Plato, the soul is identified with form,
+[00:13:17] but form is that which is actually separated from
+[00:13:19] matter, not only in terms of thinking
+[00:13:22] , but also in terms of being.
+[00:13:25] And that's where we get the whole idea of ​​the
+[00:13:27] immortal soul, right?
+[00:13:34] What about Aristotle?
+[00:13:34] What is a soul?
+[00:13:36] What is—perhaps we could start with
+[00:13:38] what the soul is not?
+[00:13:49] This is not a
+[00:13:49] Yes, form, right?  But the way in this—
+[00:13:52] yeah, we'll see it get blurry,
+[00:13:54] but yeah.
+[00:13:56] It's like—it seems like the example was that
+[00:13:58] brass thing that looked like a horse.  It's not a living
+[00:14:01] animal
+[00:14:02] because it doesn't have the form of a living being, right?
+[00:14:05] She has the appearance of a horse.  You
+[00:14:07] can make a statue of a horse.  It has a
+[00:14:09] form, but it does not have the form of a horse in the sense of the
+[00:14:12] form of a living body.
+[00:14:14] Yes?  So, we will get several such
+[00:14:17] definitions.  Here's a good place to start.  The soul
+[00:14:20] is the
+[00:14:39] The form here is "morphe".
+[00:14:39] So it's not just an appearance, not
+[00:14:41] Plato's "eidos".  This is not just an idea.  This is not a
+[00:14:44] concept.
+[00:14:45] We'll see.  This is a much looser and
+[00:14:48] slightly more vague concept.  And
+[00:14:50] one of the reasons why this seems
+[00:14:52] vague and a little fuzzy around the edges
+[00:14:55] is because of what we saw in our last
+[00:14:57] meeting, which is these four causes according to
+[00:14:59] Aristotle: material, motive,
+[00:15:01] formal, and final causes.
+[00:15:04] especially when we're talking about living
+[00:15:06] things, but we can also apply this
+[00:15:09] to art, to artifacts.
+[00:15:11] They tend to blend into
+[00:15:13] each other a bit.   It is
+[00:15:16] easiest to conceptually distinguish between
+[00:15:18] the material and formal aspects of
+[00:15:20] something's being.
+[00:15:25] But when we talk about efficient,
+[00:15:25] formal, and final causes, we see
+[00:15:27] how they begin to blur and
+[00:15:29] mix.  And that's actually intentional.  This is
+[00:15:32] not a flaw in what Aristotle does.
+[00:15:34] At least he doesn't see it as a disadvantage.
+[00:15:36] He is trying to say that these are different
+[00:15:38] views on the same thing.  To understand
+[00:15:40] them all together is to truly progress.
+[00:15:42] It means seeing things as
+[00:15:44] they are.  These four reasons are simply ways of
+[00:15:47] thinking or ways of asking questions and
+[00:15:49] giving answers.
+[00:15:50] These are not descriptions of reality itself.
+[00:15:53] These are ways of dividing things in thought,
+[00:15:55] not necessarily in relation to being itself.
+[00:15:59] So, the soul is the form of a living body.  And we'll
+[00:16:01] quickly find out what it isn't.
+[00:16:04] The soul is not an
+[00:16:21] When we say that it is not an independent
+[00:16:21] substance, we are saying that it is not an existing
+[00:16:24] thing.   There
+[00:16:25] is no soul.
+[00:16:28] He wrote a whole book about the soul, where in the
+[00:16:31] second part he starts by saying that yes,
+[00:16:33] the soul is not really a thing,
+[00:16:41] or an independently existing thing.  Why would someone
+[00:16:41] write an entire book about the soul if they
+[00:16:43] were going to say that it is not actually an
+[00:16:45] independently existing thing?  The soul is not "
+[00:16:47] ussia".
+[00:16:55] Why is the soul not an independently existing thing
+[00:16:55] ?  We just said that this is the form of a living
+[00:16:58] body.  Yes.
+[00:17:00] Because it is a form of a living body, it must
+[00:17:02] be part of the body, just as
+[00:17:05] my thumb is part of my body
+[00:17:08] .
+[00:17:08] Yes.
+[00:17:09] I would say, or maybe I know, it's like
+[00:17:11] when something dies, like that.
+[00:17:15] This is true.  Right.  Yes.  So,
+[00:17:18] especially since it is a form of a living body.
+[00:17:20] Andrew gave an example of something that has the shape of a
+[00:17:22] horse but does not have a soul.  It's
+[00:17:24] not actually alive.  We could also
+[00:17:26] talk about the corpse of a horse, in which case
+[00:17:29] we would say that there is no soul there.  Is there a
+[00:17:31] horse's body there?
+[00:17:37] Probably so.
+[00:17:37] We'll talk about that in a moment.  Yes, Andrew
+[00:17:40] .
+[00:17:40] I think it's a more Cartesian approach
+[00:17:43] , if I understand correctly
+[00:17:45] that the soul is a part of a living organism, just as a
+[00:17:48] part of the body is a part of a living thing,
+[00:17:51] or something like that.
+[00:17:53] Pineal gland.
+[00:17:55] Yes.
+[00:17:55] something like that, but it's not quite like that,
+[00:17:58] well, the pineal gland is not the soul, it's a place for
+[00:18:00] Descartes, it's a meeting place of the soul and the body,
+[00:18:03] right?
+[00:18:04] yes, but would it be
+[00:18:12] fair to say that the soul
+[00:18:12] depends on the body?
+[00:18:15] Perhaps.  Yes.  Or at least, since we
+[00:18:17] know that if it's a living body form, then
+[00:18:19] , well, let's think about it.  Is there a
+[00:18:22] form, or is the form a substance in
+[00:18:32] I'll give you a hint.  We were just talking
+[00:18:32] about this.  This was one of the three things
+[00:18:34] we talked about in our last
+[00:18:36] meeting, which I just summarized and which
+[00:18:38] you just relayed.
+[00:18:40] Can I get an existing independent thing
+[00:18:43] if I only have a form?
+[00:18:49] No.  What else do I need?
+[00:18:49] I need matter, right?  I
+[00:18:51] need some material.  And does this
+[00:18:53] material exist independently
+[00:18:56] as a thing?
+[00:19:01] No, not at all.
+[00:19:01] He needs a uniform.
+[00:19:03] So, let's go back to the horse's corpse for a second
+[00:19:06] .
+[00:19:07] Is a horse's corpse a horse's body?
+[00:19:17] Because he has no soul.  Are horses
+[00:19:17] living beings?
+[00:19:19] Is a horse's body a living being?  At least a
+[00:19:22] corpse.  Is this a living thing?
+[00:19:25] This is one of...Yeah, this is horse material,
+[00:19:27] right?
+[00:19:29] But if he's not going to do "
+[00:19:31] horsey" things, Aristotle will say, "Ah, this is the
+[00:19:33] body."  "Dead bodies are bodies in
+[00:19:36] name only."  Perhaps they are not really like that
+[00:19:38] , if we apply the approach of
+[00:19:41] Thrasymachus and Socrates.   A
+[00:19:43] dead body is not a body in the strict sense.
+[00:19:45] We say that a dead body is a body only
+[00:19:48] for the sake of conversation.
+[00:19:50] Bodies are like parts of living organisms,
+[00:19:53] right?  So if something is dead, uh, now it's a
+[00:19:56] pile of flesh and bones, maybe.  Maybe that's what
+[00:19:58] it is.  It's just material, and we're
+[00:20:01] like...material for what?  If it's a
+[00:20:03] dead horse, it's not the material to
+[00:20:05] stand up, eat oats, jump
+[00:20:06] fences, or anything like that.  It's just
+[00:20:09] material, maybe now for mushrooms so
+[00:20:11] they can eat it.  Right.  Yes.
+[00:20:19] Does this mean that our bodies are not
+[00:20:19] really us?
+[00:20:21] We are our souls, and our bodies are more like
+[00:20:24] just a bunch of flesh.
+[00:20:27] Well, if we are existing things, if I am "
+[00:20:29] ussia", which I am almost sure of.  I'm pretty
+[00:20:32] sure I'm a thing.  I'm a little less
+[00:20:35] sure, but I'm pretty sure you're a
+[00:20:37] thing too.
+[00:20:38] As a real thing.
+[00:20:42] This means that I am not just my soul.
+[00:20:46] My soul is like a part of a unity
+[00:20:48] consisting of matter and form, right?   The
+[00:20:51] material part is my body.   The
+[00:20:53] formal part is my soul.
+[00:20:57] It is the form of a living body, thanks to which it
+[00:20:59] lives.  We can talk about dead bodies
+[00:21:02] or even body parts.  I can
+[00:21:04] cut off a hand and ask: is this a hand?  And
+[00:21:07] then we'll say that it's a hand in
+[00:21:09] name only, I guess.
+[00:21:11] After all, if it does not perform the functions of a hand,
+[00:21:13] it can only have the shape and
+[00:21:16] appearance of a hand.  But if it is not involved
+[00:21:18] in the activities that are characteristic of hands, if
+[00:21:20] it is perhaps not connected to my
+[00:21:22] shoulder in the way that a hand is usually connected,
+[00:21:26] then we will say: yes, it is no longer a hand in the
+[00:21:28] proper sense.  It's just flesh and
+[00:21:31] bones lying on the table.  If I could
+[00:21:33] sew it on, then maybe we could call
+[00:21:35] it a potential hand.
+[00:21:37] This brings us to a consideration of
+[00:21:39] actuality and potentiality, as
+[00:21:41] Aristotle quickly moves from talking
+[00:21:44] about the soul as the form of the living body to the body as
+[00:21:46] matter.
+[00:21:54] If an individual person is a body, then the body is a
+[00:21:54] gile and the soul is a morphe, right?
+[00:21:58] It is hylemorphic unity that makes something
+[00:22:00] a substance, makes something whole.
+[00:22:03] So, the soul is form, the body is
+[00:22:19] You lose one of these things when
+[00:22:19] only matter remains and the form of a living
+[00:22:21] body is no longer there.
+[00:22:28] The organism is gone, right?  The individual thing
+[00:22:28] has disappeared.
+[00:22:33] This is different from what
+[00:22:33] Socrates and Plato talked about.  Socrates and
+[00:22:35] Plato spoke of the soul living on
+[00:22:37] after the death of the body.  That's not the case here.
+[00:22:41] When a living organism dies, according to
+[00:22:43] Aristotle, it is the end.   There is
+[00:22:54] Which probably causes some anxiety
+[00:22:54] when you realize that you will die someday.  It's
+[00:22:57] not just that I'm going to some
+[00:22:59] unfamiliar place.
+[00:23:00] It's not even something that could be
+[00:23:02] enjoyable.
+[00:23:04] I, they say, will free my soul from the prison of the
+[00:23:07] body.  Right here—no, no, no.  These two things are not
+[00:23:10] inherently separate.  According to
+[00:23:11] Aristotle, you cease to exist when you
+[00:23:14] die.   I
+[00:23:19] don't know if that's better or worse.
+[00:23:19] Certainly, it's stranger,
+[00:23:22] because nonexistence is a strange thing, right?
+[00:23:25] Yes.
+[00:23:27] Um, he says that the soul, um, is the source of
+[00:23:29] perception and things like that.
+[00:23:33] But isn't the brain, well, isn't it
+[00:23:35] part of your body?  It's not your
+[00:23:38] brain—it's part of your body.  Yes.
+[00:23:40] It's like a real body.
+[00:23:41] Yes.  So the brain is just like my body,
+[00:23:44] I can do all sorts of bodily actions
+[00:23:47] , right?
+[00:23:49] I can dance a little bit and we'll say,
+[00:23:51] "Oh, this is just my body," and we're like, "this is
+[00:23:54] my body, shaped a certain way and
+[00:23:56] doing certain things."  Do you know what made
+[00:23:59] him move?  We can say the same
+[00:24:01] about my brain, right?  My brain
+[00:24:03] perceives, it does a bunch of things, but it
+[00:24:05] doesn't do it automatically.  Something is making it
+[00:24:08] move somehow, right?
+[00:24:11] Aristotle wasn't just ignorant about the
+[00:24:14] existence of brains.
+[00:24:16] The Greeks have broken enough heads to know
+[00:24:18] that there are brains inside.  They didn't
+[00:24:20] do any vivisections or
+[00:24:22] experiments on humans to figure out
+[00:24:25] what exactly the brain does.
+[00:24:28] But they knew they needed him.
+[00:24:30] They knew that if it was damaged, it was
+[00:24:33] the end, you wouldn't be able to live anymore.
+[00:24:36] But still, the question remains: yes
+[00:24:38] , but the work of the brain, its functioning
+[00:24:40] , seems to be at least conceptually a
+[00:24:43] somewhat different thing, right?
+[00:24:46] So, simply reducing everything to a "pile" of brains
+[00:24:48] will not be enough.
+[00:24:50] This is only half of the equation.  We need
+[00:24:53] formed matter, not just matter
+[00:24:55] .  And perhaps that's what we mean
+[00:24:57] when we say "brain."
+[00:24:59] I don't mean the thing in the jar on the table,
+[00:25:01] because that's not the brain, that's just the name of the brain.
+[00:25:04] Brains do "brainy" things.  They
+[00:25:07] think they should be attached to
+[00:25:09] the rest of the body.  They have to get oxygen
+[00:25:11] from the blood.  They have to think.
+[00:25:15] We'll get to the point soon enough, how strange it is
+[00:25:17] to consider this: what if the brain isn't thinking—
+[00:25:19] as many of you are right now, or when you're
+[00:25:21] sleeping without dreams—what
+[00:25:23] happens to the brain then?
+[00:25:26] Where is his activity?  OK.
+[00:25:32] We need to get to that, and that
+[00:25:32] means taking a slight detour from
+[00:25:34] matter and form to discussing the
+[00:25:36] parallel conversation that Aristotle
+[00:25:38] laid out very well in the Metaphysics books Zeta
+[00:25:40] and Eta.
+[00:25:45] If you're looking for something else to read from
+[00:25:45] Aristotle, and I know many of
+[00:25:47] you are,
+[00:25:49] right?  If you are looking for more
+[00:25:51] Aristotle to read, the Metaphysics by Zeta
+[00:25:54] and Eta deal with things he only
+[00:25:56] hints at.  But I think we can
+[00:25:58] understand where it leads.  We have an
+[00:26:00] idea, let's start with the body.
+[00:26:24] Greek words here would be "dunamis"—that
+[00:26:24] 's the word he uses for
+[00:26:25] potentiality, and for actuality—we
+[00:26:28] actually have a few different words that
+[00:26:30] play on the idea of ​​actuality.  But the one
+[00:26:32] he uses here is "energeia,"
+[00:26:36] well, a bit of Greek.
+[00:26:38] Well, it's "en ergon".  It's "in the works."  This is
+[00:26:41] another way of thinking about relevance
+[00:26:43] .  This is the state of being "in operation" of
+[00:26:46] something that is in "ergon".  "
+[00:26:48] Ergon" is work.
+[00:26:55] Therefore, the body has potentiality, the soul has
+[00:26:55] actuality;  similarly we can think
+[00:26:58] of matter and form.
+[00:27:00] Matter is always potentially something.
+[00:27:02] Especially when you think about something
+[00:27:04] like a pot I'll make out of clay,
+[00:27:07] or a piece of brass I'll make into a
+[00:27:09] statue.  It is always potential.  We can
+[00:27:12] think of stories like
+[00:27:13] Michelangelo looking at a block of marble and
+[00:27:15] seeing potential in it.  Here are all the places
+[00:27:17] where I could cut out the excess.  It's almost as
+[00:27:19] if the potential of the block of marble is
+[00:27:21] already speaking to the sculptor.  As soon as they
+[00:27:24] see it, they say, "This is what I
+[00:27:26] can do with this," it creates some
+[00:27:28] possibilities.  There is the potentiality that
+[00:27:30] the body represents, and there is this actuality, "
+[00:27:32] being at work."  And Aristotle says that this
+[00:27:35] is the soul.  The soul is the actuality of the living
+[00:27:38] body.
+[00:27:40] So, this is the form of the living body, this is
+[00:27:42] the actuality of the organism or the "being at
+[00:27:44] work" of the organism.
+[00:27:52] Perhaps another way to think about it is as an
+[00:27:52] activity,
+[00:27:59] and I've already hinted at this a little bit, that when we
+[00:27:59] talk about the form, the soul as the form of a living
+[00:28:02] body, I mean not only its outline, but
+[00:28:04] perhaps its activity.
+[00:28:11] So we get another pair of concepts
+[00:28:11] alongside matter and form: these are the concepts of
+[00:28:13] potentiality, potentiality, and
+[00:28:15] actuality, or activity, or "being
+[00:28:18] at work."
+[00:28:20] That's how Joe Sachs—there are other translators
+[00:28:22] who will translate these terms differently.
+[00:28:25] Joe Sachs handles every such technical
+[00:28:27] term of Aristotle.  Joe Sachs turns
+[00:28:29] it into a long hyphenated word so that it stands out
+[00:28:31] when reading, as if to say,
+[00:28:33] "Oh, that's a technical term."
+[00:28:36] So, “energeia” is the actualization of
+[00:28:38] the organism, and this is the soul.
+[00:28:46] This is the activity of a living body.   Does
+[00:28:46] it contradict itself or are we simply
+[00:28:48] seeing another side of the same idea?
+[00:28:55] What is the difference between a living being and a
+[00:28:55] dead one?
+[00:28:57] Does a dead creature do anything?
+[00:29:00] Yes, it is rotting.  But it's very passive,
+[00:29:03] the rot just happens to it, right
+[00:29:05] ?
+[00:29:07] Living things do something.  They have
+[00:29:09] activity.  This is the soul.
+[00:29:18] But we have a problem: things are not always
+[00:29:18] active.
+[00:29:25] Here is a chair, for example, what is
+[00:29:25] the activity of a chair?  If he has any
+[00:29:27] activity that is his essence,
+[00:29:30] it is support.
+[00:29:31] What is this?
+[00:29:32] Hold things.
+[00:29:33] Yes, but he's not doing that now.  So
+[00:29:36] , it's not a chair anymore?   Is
+[00:29:37] it a chair only when I sit on it
+[00:29:40] ?
+[00:29:41] We could say the same about the body
+[00:29:43] .
+[00:29:47] What does a person do when they are asleep and not
+[00:29:47] doing any of the things they usually do
+[00:29:50] ?   Does
+[00:29:51] your soul just disappear?
+[00:29:58] That would be strange.  Locke actually talks
+[00:29:58] about this.  He says, "Maybe."  Yes.  When
+[00:30:00] you sleep and don't dream, your soul is
+[00:30:03] simply not there.
+[00:30:04] This may sound strange, but if you think about it
+[00:30:07] from your subjective perspective, this is exactly what
+[00:30:09] happens.  The world just
+[00:30:11] turns off when you go to sleep, and
+[00:30:13] when you wake up, everything goes back to normal
+[00:30:15] .  Sometimes you don't even know.
+[00:30:17] You wake up and ask, "How much
+[00:30:19] time has passed?" "Nine hours."  Wow
+[00:30:21] .  OK.
+[00:30:23] Remember the times when you slept
+[00:30:25] nine hours?  It was back in the summer.
+[00:30:33] Ironically, this is the time when
+[00:30:33] you want to go out the most.  And you sleep the
+[00:30:35] most.
+[00:30:36] The body is potentiality.  The soul is
+[00:30:38] relevance.  But the question arises
+[00:30:41] : yes, yes, yes, but souls are not constantly
+[00:30:43] active.  They don't always do what they're
+[00:30:46] supposed to.
+[00:30:52] So what to do about it?
+[00:30:52] And the way Aristotle addresses this is
+[00:30:59] by distinguishing between what he
+[00:30:59] calls first and second energies or
+[00:31:01] first and second actualities.
+[00:31:12] And we can think about it like this.
+[00:31:12] Elsewhere, Aristotle does this by
+[00:31:14] operating with the concepts of first and second
+[00:31:16] potentiality.  So it could be that the
+[00:31:19] first energy is actually the second dynamis
+[00:31:21] , or we have four things.  This is a great
+[00:31:23] question for a seminar to
+[00:31:25] ponder, but we won't
+[00:31:27] dwell on it now.  We are concerned with
+[00:31:30] the difference between the first energy and the second
+[00:31:32] energy, which is related to the question of the
+[00:31:35] soul not always being in action.
+[00:31:42] So, it seems like it's only sometimes present
+[00:31:42] and sometimes disappears?  What is happening?  Well,
+[00:31:45] we can think of it this way.   Can
+[00:31:56] I?
+[00:31:56] Well, come on, you guys don't know about
+[00:31:58] me.  Let's talk about you, Kylie
+[00:32:01] .  Can you play the violin?  I can't
+[00:32:03] play the violin.
+[00:32:05] So you're, like, not even
+[00:32:07] potentially a violinist?
+[00:32:15] Well, maybe, potentially yes, right?
+[00:32:15] No, not even potentially.
+[00:32:17] You have fingers, don't you?
+[00:32:24] You have all the necessary body parts.  I
+[00:32:24] believe you probably are, unless you are
+[00:32:26] completely musically unintelligible and one of
+[00:32:28] those people for whom pitch and the
+[00:32:31] organization of sounds into a melody make no
+[00:32:33] sense.  But I'm sure you
+[00:32:35] listen to music
+[00:32:36] and enjoy it?  You can play the
+[00:32:39] violin.  But not right now, right?  If
+[00:32:42] we just gave her a violin, she wouldn't be
+[00:32:44] able to play.  She has some potential
+[00:32:46] for playing the violin that has not yet been
+[00:32:48] realized.  This is probably true.  Is there
+[00:32:50] anyone here who can play the violin?
+[00:32:52] One.  Two.  OK.  Everyone else is just
+[00:32:55] potential violinists.  And even those of us
+[00:32:58] who don't have hands, we could say that
+[00:33:00] this is already a technological problem for us.  We
+[00:33:03] will find a way for you to play the
+[00:33:05] violin.
+[00:33:06] Yes, technology.  If you were
+[00:33:09] brain dead, maybe then we would say, "
+[00:33:11] Okay, not even a potential violinist."
+[00:33:16] No, they would just connect robots to your body
+[00:33:16] and
+[00:33:16] then you wouldn't be a violinist.  You are a machine that plays the
+[00:33:19] violin.  You are part of a machine that plays the
+[00:33:22] violin.  Perhaps we will insist
+[00:33:24] that the violinist must be human.  Maybe
+[00:33:26] not.  Now we, now we're just picking
+[00:33:29] on the little things, right?  Good.
+[00:33:35] So, we all have some potential
+[00:33:35] to play the violin, as we could
+[00:33:37] learn if someone taught us.
+[00:33:40] So come on, let's talk about Nick
+[00:33:42] and Andrew, who raised their hand and said they
+[00:33:44] could play the violin.  They
+[00:33:47] fulfilled their potential more than we did,
+[00:33:49] right?
+[00:33:50] But they're not playing the violin right now, are
+[00:33:52] they?  So you're not really a
+[00:33:54] violinist.  A real violinist is only one
+[00:33:57] who is playing the violin now, who is
+[00:33:59] busy with this work.
+[00:34:02] But you see, we need to distinguish between what is
+[00:34:04] simply raw potential that needs
+[00:34:07] training or some organization to
+[00:34:09] be accessible.
+[00:34:11] We have another one ready to use
+[00:34:13] when the time comes.  And there is another, second
+[00:34:16] entelechy that is operating right now.
+[00:34:24] We can even note that
+[00:34:24] even to be a good violinist, one
+[00:34:26] cannot be constantly in the second
+[00:34:28] entelechy.  And it's not just because you
+[00:34:30] need a lunch break.  And because
+[00:34:32] any violinist who plays non-
+[00:34:34] stop is a terrible violinist.  The song has to
+[00:34:37] end sometime.  And a violinist who doesn't
+[00:34:40] know when to stop is hardly a
+[00:34:42] good musician.
+[00:34:44] There are places in the song where the violinist needs to
+[00:34:46] wait, rather than playing notes continuously
+[00:34:48] throughout the entire composition.  Maybe there are
+[00:34:50] songs where the violinist plays the whole time.  "
+[00:34:52] Flight of the Bumblebee" or something like that.
+[00:34:59] But any relevance involves a
+[00:34:59] kind of oscillation back and forth.
+[00:35:06] Any energy involves restraint
+[00:35:06] and at the same time a splash, readiness for action and the
+[00:35:08] action itself.
+[00:35:10] It's like switching between the first and second
+[00:35:13] states, and so,
+[00:35:14] let's say, using the example of music,
+[00:35:16] something beautiful by Mozart.
+[00:35:18] Music is not only notes, but also silence.
+[00:35:21] Silence between notes, right?  Yes.
+[00:35:23] And not just continuous sound.
+[00:35:25] Yes.  We saw the same thing when we talked
+[00:35:27] about the arch.  An arch is not just matter, it's
+[00:35:29] space within matter, right?  We
+[00:35:31] can talk about this in any
+[00:35:33] architecture.  It's not just the materials, but also the
+[00:35:35] space that these materials frame.   The
+[00:35:38] same can be said about music.
+[00:35:46] Do we understand what is happening here?
+[00:35:46] And why is this such a compelling shift in the
+[00:35:48] structure of thinking about it?
+[00:35:51] We think of the body as matter or
+[00:35:53] material.  This is what the
+[00:35:55] body is made of.
+[00:35:58] And then there is form, which also includes
+[00:36:00] the activity or actuality of the organism.
+[00:36:04] It's, you know, the same thing that's missing from a corpse
+[00:36:07] to make something an existing living
+[00:36:09] organism or object.
+[00:36:16] And now we need to make this division
+[00:36:16] , recognizing that there is a kind of active
+[00:36:18] potential or potential activity, which
+[00:36:21] we will call the first energy, and then there is
+[00:36:23] actual activity, active activity
+[00:36:25] , which we will call the second energy, and the soul
+[00:36:28] is both.
+[00:36:33] This certainly applies to both, and we
+[00:36:33] will see, especially when we start talking
+[00:36:35] about virtue, that it is focused on the
+[00:36:37] first energy.
+[00:36:44] Any questions?  I saw squinted eyes and movements
+[00:36:44] as if people were about to raise their hands.  Yes.
+[00:36:47] So, the first would be the sleeping person.
+[00:36:54] Yes.  So yes, we could say that.  Oh
+[00:36:54] yes.  So, let's say a sleeping person is... a
+[00:36:59] real person.
+[00:37:00] Yes, a sleeping person is a real person.
+[00:37:03] Actually, especially if you recognize that it is
+[00:37:06] natural for all people to sleep at least
+[00:37:08] part of the day.
+[00:37:09] Any person who has never slept is
+[00:37:12] not a person.
+[00:37:14] Not alive.
+[00:37:15] No longer alive.  Yes.  Or it won't be like that soon
+[00:37:17] .  Right.  If they manage to
+[00:37:19] stay, so to speak, alive, then
+[00:37:22] we will say that this is a different form of life than
+[00:37:24] human.  A creature that doesn't need
+[00:37:27] sleep.
+[00:37:29] So yes, we could say that.  And if
+[00:37:32] we reflect on what actions
+[00:37:34] make people human?
+[00:37:37] Is sleep an activity, so to speak?
+[00:37:41] Is inaction an activity?
+[00:37:51] This is abstinence from activity, isn't it
+[00:37:51] ?  Yes.  So yes, we can think of sleep
+[00:37:53] as the first energy.  We can also
+[00:37:55] think about whether you really want to
+[00:37:58] consider sleep as an activity, which some of us,
+[00:38:00] you know, sleep enthusiasts, I think some of
+[00:38:02] us do, because I've seen it in
+[00:38:04] surveys, like, "what do you
+[00:38:06] like to do the most?"   Is
+[00:38:20] state of rest.  Yes.  Be at peace,
+[00:38:20] but ready for action.  Yes.  And it would be
+[00:38:22] like...
+[00:38:27] some kind of unstructuredness or maybe
+[00:38:27] disorganization, whatever we have
+[00:38:29] , the body as potentiality—it's more
+[00:38:32] than just a state of rest.
+[00:38:38] Just like when you see a dead body, you don't
+[00:38:38] think to yourself, "Oh, he's sleeping,"
+[00:38:40] you might think that, but do we all
+[00:38:42] realize that it's just a metaphor?
+[00:38:49] That a dead body is not actually asleep, it is not a
+[00:38:49] body at rest, it is not even a body at all
+[00:38:52] .
+[00:38:53] It's just a bunch of material now.  With
+[00:38:56] zombies.
+[00:38:58] Do zombies sleep?
+[00:38:59] Is the zombie alive?
+[00:39:00] Is a zombie a living being?  What?  Where is this, Ark
+[00:39:04] Kineton?  Is it inside or does it
+[00:39:06] move on its own?  What made the zombie
+[00:39:08] move?
+[00:39:09] It moved by itself.   The
+[00:39:10] living dead.   The
+[00:39:11] living dead.  Yes.
+[00:39:13] First of all, it's worth saying that zombies don't
+[00:39:16] really exist.
+[00:39:19] So this is already a strange conversation.
+[00:39:21] But if they existed, what kind of
+[00:39:23] zombies would they be?
+[00:39:29] Like Romero, I think, like in the movies, not
+[00:39:29] philosophical zombies.
+[00:39:35] But there are different types of zombies in movies and media.
+[00:39:35] This is true.  Zombies from "The Walking Dead."
+[00:39:38] Will this work?
+[00:39:39] I'm not familiar with The Walking Dead,
+[00:39:41] so I guess most
+[00:39:42] people might know.  So I just
+[00:39:44] Let's distinguish between zombies.  He doesn't even
+[00:39:46] know about the most famous zombie story right
+[00:39:48] now.  So, what kind of zombies do you like
+[00:39:51] ?  What difference do you see between them?
+[00:39:54] Well, there are many creatures that are called or
+[00:39:56] considered zombies, like in The
+[00:39:58] Last of Us,
+[00:40:06] which are people who have been taken over and essentially killed by a
+[00:40:06] fungus that makes their bodies move.
+[00:40:10] Yes.  So, in that case,
+[00:40:12] carnivorous appendages,
+[00:40:14] if that's the case, then the fungus is an organism,
+[00:40:16] right?
+[00:40:18] A fungus is a living thing, and a zombie corpse, a
+[00:40:21] zombie body, is just, how should I put it?
+[00:40:24] It's like a glove puppet for fungus.
+[00:40:27] Yes.
+[00:40:28] Then we would say, "Well, maybe not
+[00:40:30] exactly."
+[00:40:31] I guess then zombies aren't... It all depends
+[00:40:34] on what you mean.  Is a
+[00:40:36] zombie a fungus?
+[00:40:38] The whole, this, this, this...
+[00:40:40] symbiosis—that's what zombies are.
+[00:40:44] Ah, the unity of fungus and corpse is a zombie.
+[00:40:47] Without a corpse, the fungus cannot...
+[00:40:48] It's true.  Because if a fungus just grows
+[00:40:51] on a stump, we don't say, "Oh, it's a zombie."  We
+[00:40:53] say it's a fungus that causes
+[00:40:55] zombification.
+[00:40:55] Of course.
+[00:40:56] But when they come together...yes.  Good.
+[00:40:59] I would say, "Yes, it's a living thing."  But
+[00:41:02] this is not a person anymore,
+[00:41:03] right?
+[00:41:09] No.
+[00:41:09] Does this fungus take over the tree?
+[00:41:12] There are mushrooms that do this to ants
+[00:41:14] .  I know there's a fungus that attacks ants,
+[00:41:17] gets into their little ant brains
+[00:41:19] , starts growing, and makes them do things
+[00:41:21] they wouldn't normally do, like
+[00:41:23] climb to the highest point they
+[00:41:25] can find, and then they die, and the
+[00:41:28] fungus blooms, spreading its spores
+[00:41:30] as far as it can.  This is one of the creepiest
+[00:41:32] things I've ever heard of.  It's like a
+[00:41:34] fungus that takes over, and then there are other
+[00:41:36] things like, well, what's it called?  Um, what is the
+[00:41:38] name of the thing that affects cats?  Um, something
+[00:41:41] pregnant women shouldn't
+[00:41:42] touch.  What is it called?   Er
+[00:41:44] , toxoplasmosis.
+[00:41:46] Something else.
+[00:41:47] Toxoplasmosis, which affects, um, which
+[00:41:49] affects mice and rats and makes them
+[00:41:51] especially bold, brazen, and they're
+[00:41:53] no longer afraid of cats.
+[00:41:56] Rats usually don't want to go near a
+[00:41:59] cat, mainly because the cat can
+[00:42:01] kill them and often does.  But
+[00:42:03] toxoplasmosis gets into the cat's brain, oh
+[00:42:05] , it gets into the mouse or rat's brain and says,
+[00:42:08] "Oh, come on, go ahead."  Forward.  And
+[00:42:11] then the cat eats the rat, and now the disease
+[00:42:14] spreads itself.
+[00:42:16] Madness.  Diseases are strange in this regard.
+[00:42:18] They take over bodies and force them...
+[00:42:20] She even does it to you, and you're
+[00:42:22] like, "I have this disease."  I have this
+[00:42:24] infection in my body, and here I am, just
+[00:42:26] producing a bunch of mucus, sneezing and coughing
+[00:42:28] everywhere.  This is what the disease wants from you
+[00:42:30] .  This will spread it to new bodies.
+[00:42:32] Yes.
+[00:42:42] Oh, they can.  They may simply
+[00:42:42] get sick, and this may affect the
+[00:42:43] development of the fetus.
+[00:42:49] No, they don't develop.  Yes, they don't
+[00:42:49] suddenly develop a lack of fear of
+[00:42:51] cats.  Yes, that's right.
+[00:42:53] Here's what's happening.  "Cats".
+[00:42:56] Yes, please.  Yes, let's
+[00:42:58] get back to that.  through the potential
+[00:43:01] for that
+[00:43:02] potential for all the activity that
+[00:43:05] the organism performs
+[00:43:06] if the soul
+[00:43:07] if the soul were there.  Yes.
+[00:43:10] And, actually, meaning that
+[00:43:12] both matter and form are needed, a
+[00:43:15] hylemorphic unity is needed for a thing to exist.
+[00:43:23] When we have a body in the proper sense
+[00:43:23] , we have form;  The body is always
+[00:43:25] informed matter, and when we have
+[00:43:27] the form of a living body, it is always the form of a
+[00:43:29] living body, right, it is always
+[00:43:31] informed matter.
+[00:43:37] So, these two will always be together in their own sense
+[00:43:37] .  They differ
+[00:43:40] only in their opinions.
+[00:43:42] OK.
+[00:43:44] Relevance first and relevance second
+[00:43:46] .
+[00:43:47] We'll find another way to think about it.
+[00:43:51] We will think of the soul as the
+[00:43:53] organizing principle
+[00:44:09] And we've already seen this phrase "organizing
+[00:44:09] principle" in several places.
+[00:44:12] This is archaea, right?
+[00:44:24] And this isn't just any old body.  This is a living
+[00:44:24] body.
+[00:44:26] The organizing principle for a living body is the
+[00:44:28] archaea of ​​that living body.
+[00:44:31] This is the soul.
+[00:44:38] It is what keeps the living body in proper
+[00:44:38] shape by performing the right kinds of actions.
+[00:44:41] This is, by the way, when I talk about a living body,
+[00:44:44] and sometimes I use the word "organism" to
+[00:44:46] talk about it.
+[00:44:52] We call it an organism because it is an
+[00:44:52] organizational structure, a connection between
+[00:44:54] body parts, right?  All organisms
+[00:44:57] have parts, and they are organized in a
+[00:44:59] certain way.
+[00:45:06] And that organizing principle that keeps
+[00:45:06] them in proper order, so that the body is
+[00:45:08] alive and real, and not just a body in a
+[00:45:10] figurative sense, not just a corpse
+[00:45:12] fit only for necrophagous people.
+[00:45:21] This is the soul.  This is a body without a soul.  And the soul is what
+[00:45:21] carries out all this ordering
+[00:45:23] , it is the organizing principle of the living.  And when
+[00:45:26] we say, what exactly does the body need to be
+[00:45:28] organized for in order to live?  Well, it
+[00:45:30] moves, right?  It moves and
+[00:45:32] changes.  So, we have "arche".  This is "
+[00:45:35] arche" for a living body.  This is the "arche kineton
+[00:45:38] ".
+[00:45:38] This is the organizing principle of movement and change in a
+[00:45:41] living being.
+[00:45:50] Yes.
+[00:45:50] Um,
+[00:45:57] like a harmony for a harp, doesn't
+[00:45:57] it sound like that?
+[00:45:58] This, this is so.  Yes.  So, if you recognize
+[00:46:00] this a little bit from the Phaedo and say, “Oh, that
+[00:46:02] sounds like a story with a harp harmony,” then
+[00:46:04] you’re absolutely right, it sounds quite like a
+[00:46:05] story with a harp harmony.  Especially when
+[00:46:07] we realized that there was some
+[00:46:09] ambiguity when we talked about
+[00:46:10] harmony.  For example, I know what a
+[00:46:12] harp is.  This is matter.  What is harmony?   At
+[00:46:16] one point we considered the idea that this was
+[00:46:18] music played on a harp.  This is the activity of the
+[00:46:21] harp.  When you pluck the strings, it
+[00:46:23] creates music.  And Aristotle seems to be saying,
+[00:46:25] "Yes, something like this."  But we
+[00:46:27] also considered the idea that it was perhaps a
+[00:46:29] harp tuning.  This is a harp.  This is the way
+[00:46:32] you give the harp the right shape so that
+[00:46:34] it sounds when played.  And Aristotle
+[00:46:37] says, "Yes, that too."
+[00:46:39] Because pay attention: this is what a living
+[00:46:42] creature does.   A
+[00:46:44] significant part of his activity is
+[00:46:46] maintaining proper form and
+[00:46:48] self-organization.
+[00:46:53] When the soul stops this organizational
+[00:46:53] work, what happens to the body?
+[00:46:56] It is decomposed.  It falls
+[00:46:59] apart.
+[00:47:09] Tell me about this, since we are
+[00:47:09] talking about the organizing principle of the living
+[00:47:11] body.
+[00:47:12] Let's start with a few examples so
+[00:47:14] we can begin to understand what this is all about
+[00:47:17] .
+[00:47:18] Um, let's start with the knife.  I know that a knife is not
+[00:47:21] alive, but let's assume that a knife is
+[00:47:24] alive and has a soul.
+[00:47:26] What would the activity be?
+[00:47:32] If a knife were alive, what would be the
+[00:47:32] activity inherent in the things that
+[00:47:34] knives do?
+[00:47:35] What is it?  This is cutting, right?  That's what
+[00:47:38] knives do.  They cut things.  And if the
+[00:47:41] knife had a soul, it would be able to
+[00:47:43] support itself.  He would organize himself
+[00:47:45] to perform these actions, to cut.  Knives
+[00:47:48] don't really have that.  That's why we
+[00:47:50] say knives have no soul.
+[00:47:51] Aristotle, however, gives the eye as an example
+[00:47:53] .  Is that what you wanted to say?
+[00:47:56] No, actually, I just...the knife needs
+[00:47:58] sharpening.  This is why a
+[00:47:59] knife really needs to be sharpened.  Yes.
+[00:48:02] And it's getting worse from the outside, right?  Where does
+[00:48:04] the organizing principle for a knife come from?
+[00:48:06] It comes from the master who made the knife,
+[00:48:08] right?  It comes from the person who makes the knife
+[00:48:10] , not from the knife itself.  That's why a knife is not
+[00:48:13] alive and does not sustain itself.   A
+[00:48:16] craftsman or chef sharpens a knife.
+[00:48:20] If a knife sharpened itself, and there are some
+[00:48:23] self-sharpening knives, they would probably be
+[00:48:25] better candidates for being alive,
+[00:48:28] but still no, not really.
+[00:48:44] But they still move and do
+[00:48:44] things on their own, right?
+[00:48:45] They have a certain degree of autonomy.
+[00:48:47] Some of them don't have any.
+[00:48:50] If you were so limited in your
+[00:48:52] capabilities that you couldn't do anything
+[00:48:54] for yourself, including moving blood through your
+[00:48:56] body,
+[00:48:56] then we could say, "Yes, you're
+[00:48:59] not alive anymore.
+[00:49:00] You're like a set of mechanisms."
+[00:49:04] Although this is also starting to get into some pretty
+[00:49:06] murky territory, right?
+[00:49:09] Yes, this is a difficult question.
+[00:49:12] And that also brings up an
+[00:49:14] interesting point that you've raised, which is
+[00:49:16] a little bit outside the scope of this course, but you're
+[00:49:19] right, Aristotle, I think, and many
+[00:49:21] after him, right up until the
+[00:49:22] Enlightenment, held the idea that
+[00:49:24] man is independent, man kind of does
+[00:49:27] everything for himself, and this is a question, for example, about
+[00:49:29] people with disabilities, about
+[00:49:31] young children who don't really
+[00:49:33] take care of themselves because other people
+[00:49:35] feed them, clothe them and help
+[00:49:37] take care of them, we could recognize
+[00:49:39] that there are some exceptional cases
+[00:49:41] that philosophers have long said, "Yes,
+[00:49:43] we'll have to find a way to
+[00:49:45] accommodate them."  And more recently, I would say
+[00:49:48] since the 1970s, some
+[00:49:50] feminist philosophers in particular have been saying, "You're all
+[00:49:52] wrong."  No one is completely
+[00:49:54] independent.  Everyone needs at least some
+[00:49:56] help.  We are all interdependent on each
+[00:49:59] other.
+[00:50:00] OK.
+[00:50:02] So, as an organizing principle—of course,
+[00:50:04] the eye is not exactly a living creature, but it's
+[00:50:06] close.
+[00:50:13] What would the soul of the eye be like if it had one
+[00:50:13] ?
+[00:50:16] Vision.
+[00:50:16] That would be a vision.  Yes.
+[00:50:19] This is a wonderful little metaphor that
+[00:50:21] Aristotle offers us.
+[00:50:24] If the eye had a soul, it would be
+[00:50:43] This brings us to the question: perhaps the
+[00:50:43] eye does not have a soul, and the organizing principle of the
+[00:50:46] eye is what allows it to see.
+[00:50:55] For example, removing dirt from the outside,
+[00:50:55] the ability to blink and clean itself, the ability to
+[00:50:57] maintain cell integrity to
+[00:51:00] recover from damage.
+[00:51:11] All actions of the eye are directed towards one thing, which is the
+[00:51:11] essential activity of the eye.
+[00:51:14] This is its essence.  This is another way of
+[00:51:17] thinking about the soul.  The soul as the
+[00:51:29] And again, we have to be careful
+[00:51:29] because we don't want to say that this is some
+[00:51:31] independently existing thing.
+[00:51:33] We've almost gone back to the beginning, where
+[00:51:35] we can see that these two concepts
+[00:51:37] don't really align very well with each other
+[00:51:40] .
+[00:51:40] So we must be careful when
+[00:51:42] we say that the soul is the essence of a living thing.  It is
+[00:51:45] not a substance, but rather a way in
+[00:51:48] which we understand the substance of a living
+[00:51:50] being.
+[00:51:51] This is what defines the essence of something
+[00:51:54] .  We must remember that it always
+[00:51:56] acts on matter.  There must be some
+[00:51:59] material.   It is
+[00:52:08] as if we are looking for a definition of the soul: by
+[00:52:08] analogy, if the eye had a soul, it would be
+[00:52:11] vision.
+[00:52:23] People—and all Aristotle means
+[00:52:23] is that you are alive, right?
+[00:52:27] All living things have a soul;  This is what the soul is: the form of a
+[00:52:30] living body.
+[00:52:32] Do people have living bodies?
+[00:52:35] Then we have souls.
+[00:52:41] What kind of activity are we talking about?
+[00:52:41] If we perceive form simply as
+[00:52:43] outlines, then I have some idea of ​​what the
+[00:52:45] average person roughly looks like.
+[00:52:46] But form is something more.
+[00:52:49] It is also the relevance, reality, and
+[00:52:51] activity of the human body.
+[00:52:53] This is also what the soul is.  So what are
+[00:52:55] people's activities?  What is this essential
+[00:52:58] activity?  What organizing principle
+[00:53:01] makes a person human?  For the eye, it is vision.
+[00:53:03] For a knife, it's cutting.  For a person, it is
+[00:53:08] humanity.
+[00:53:10] We will postpone this issue for a while.
+[00:53:12] We will come back to it, but it is a complex
+[00:53:15] issue.  Actually, you just need to turn
+[00:53:17] to any full-fledged organism.
+[00:53:19] Let's start with a plant, for example.  For example
+[00:53:22] , because plants are alive.  Plants have
+[00:53:24] living bodies.
+[00:53:30] Do they have souls?  Yes, they have living bodies
+[00:53:30] .  They have souls.
+[00:53:33] And they have a special type of soul.
+[00:53:37] This brings us to...it seems we're
+[00:53:39] still in the second book of "On the Soul."
+[00:53:41] Aristotle begins to do a little
+[00:53:43] taxonomy.  He begins to outline
+[00:53:46] soul types for us.  He examines plants,
+[00:53:49] animals, and people.  Do you remember this from
+[00:53:51] reading?  Tell me about the soul of a plant
+[00:53:54] .
+[00:54:01] What does the soul of a plant do?  What is the activity of
+[00:54:01] the plant?
+[00:54:07] It's nutritious, isn't it?  This is what
+[00:54:07] plants are capable of.
+[00:54:09] Plant souls are nutritive,
+[00:54:17] meaning they absorb nutrients.
+[00:54:17] They passively obtain nutrition, grow,
+[00:54:19] and maintain their bodies through a
+[00:54:22] specific type of cellular metabolism.
+[00:54:33] We could even say that they
+[00:54:33] behave in a certain way.  Have we
+[00:54:35] discussed this before?  The roots grow
+[00:54:37] downward, the stem toward the sun, or many plants
+[00:54:40] turn their leaves toward the light source.
+[00:54:46] So, they behave in a certain way, but it's
+[00:54:46] all aimed at feeding.
+[00:54:50] And when we think about how a plant
+[00:54:52] can move, for example, to get
+[00:54:55] more sunlight, it's always
+[00:54:57] based on growth and the question: where
+[00:54:59] will it grow?
+[00:55:01] Which way will she build her body
+[00:55:04] ?  She has within her an organizing principle
+[00:55:06] that builds and maintains her body so that
+[00:55:09] it is capable of performing the actions
+[00:55:11] necessary to be alive.
+[00:55:14] And not just being alive in any way,
+[00:55:16] but being alive in the way that a
+[00:55:18] plant lives, in the way that a
+[00:55:20] specific species of plant lives.
+[00:55:26] One thing plants can't do
+[00:55:26] , although that's actually not entirely true.  There
+[00:55:28] is at least one species of tree in the world that is
+[00:55:30] capable of this.  And if Aristotle
+[00:55:32] found it, he would simply go crazy.
+[00:55:39] But plants never look around
+[00:55:39] and say: "Here the soil is bad and there is
+[00:55:42] not enough water, but over there the soil is wonderful and there
+[00:55:44] is definitely water."
+[00:55:50] "So I'll just pack my things and
+[00:55:50] move from one place to another."
+[00:55:53] There is one type of tree that can do this,
+[00:55:55] and it's creepy.  In that case, this tree is
+[00:55:58] no longer a plant.  This tree is...
+[00:56:02] This is an animal.
+[00:56:03] If it can stand up and walk, it's an
+[00:56:05] animal.
+[00:56:13] Now about animal souls.  They do everything that
+[00:56:13] plant souls do.
+[00:56:15] Animal souls are also nutritious.  They,
+[00:56:17] animals, eat.
+[00:56:24] They are involved in basic cellular
+[00:56:24] processes.  They are growing.  They
+[00:56:26] repair their own tissues when they are
+[00:56:28] damaged.  Just like a
+[00:56:30] plant does.  Animal souls have a nutritional
+[00:56:32] component, but in addition, they have a part of the
+[00:56:34] soul that allows them to move.
+[00:56:38] This is the type of activity that
+[00:56:40] an animal can engage in, but not a plant.
+[00:56:44] And so, in a sense, the soul is this
+[00:56:46] activity, but it is also the organizing
+[00:56:49] principle that enables this activity.
+[00:56:52] What is the organizing principle that
+[00:56:54] allows something to move?
+[00:56:57] Because we have to understand: when animals
+[00:56:59] get up and move from place to place on the
+[00:57:02] surface of the earth, they don't do it
+[00:57:04] chaotically, as they please—there is
+[00:57:06] order in this, isn't there?
+[00:57:12] There is a certain purposefulness in this.
+[00:57:12] So we need some organizing
+[00:57:14] principle that makes animals move in a
+[00:57:17] certain way.   To
+[00:57:22] move in a way that contributes to maintaining
+[00:57:22] life and activity in accordance with
+[00:57:24] the characteristics of their living organism.
+[00:57:31] This particular life form.  What makes
+[00:57:31] animals move across the surface of the earth?
+[00:57:35] Propeller.
+[00:57:35] Desire.  Yes.  And it's not some mysterious
+[00:57:38] driving force.  It's internal, right?  That
+[00:57:40] inner thing that makes animals move,
+[00:57:43] which plants obviously don't have, because if they
+[00:57:45] did, they would move...
+[00:57:47] It's desire.  There is another side to desire.  There is
+[00:57:50] also fear.
+[00:57:53] Desire is a state of the animal soul that
+[00:57:56] prompts it to move toward something.
+[00:57:58] Fear is a state of the animal soul that
+[00:58:01] prompts it to move away from something.  Isn't that right
+[00:58:03] ?  So there's a certain balance between these two things
+[00:58:05] , right?  Something like
+[00:58:08] love and hate.  There is desire, and there is
+[00:58:10] fear.
+[00:58:12] And we must also recognize these things
+[00:58:14] .
+[00:58:15] So, in reality there is perception,
+[00:58:18] sensory perception, and with it an
+[00:58:20] assessment
+[00:58:32] And between these things we have perception with the
+[00:58:32] evaluation of desire and fear.  And we also have a
+[00:58:35] nourishing soul.  Now we have animals.  And
+[00:58:38] this explains why animal souls are able to
+[00:58:40] do what animals do.
+[00:58:42] Then we have the human soul.
+[00:58:54] Do human souls have a nutritional
+[00:58:54] component?
+[00:58:55] They have.
+[00:59:00] You can eat, digest, and do
+[00:59:00] everything with food, metabolize it, build
+[00:59:03] your own body, and maintain tissues.   The
+[00:59:10] nourishing soul is fully functioning in the
+[00:59:10] human body.
+[00:59:12] What about perception, desire, and fear
+[00:59:15] ?  People have it.
+[00:59:38] something that makes the human soul
+[00:59:38] different from the animal soul?
+[00:59:40] Mind.
+[00:59:44] Yes.
+[00:59:45] Not just the desire for intelligence, but
+[00:59:47] the ability for intelligence.  Yes.
+[00:59:55] Yes.  And we'll get to that in a moment when
+[00:59:55] we move on to the Nicomachean Ethics.  Yes.
+[00:59:57] Now parts will appear in the shower.  Actually
+[01:00:00] , we already understand that the soul has certain
+[01:00:02] parts, right?  There is a nourishing
+[01:00:04] part, and a perceiving and
+[01:00:06] appreciating part.
+[01:00:08] And now the rational part of the soul.
+[01:00:12] And what's essentially happening is this: we
+[01:00:14] recognize that animals can see something
+[01:00:16] and desire it.  Let's say a dog sees a
+[01:00:19] squirrel and thinks, "I want that squirrel."
+[01:00:22] and she will rush after that squirrel.  A person
+[01:00:25] can see a squirrel and desire it.
+[01:00:33] A person can see pizza, want it, and
+[01:00:33] say to themselves, "Yes, but I also want
+[01:00:35] to be healthy, and pizza doesn't contribute to that."
+[01:00:45] So, I will not give in to this desire.
+[01:00:45] I will make a rational decision where I say I
+[01:00:47] want this and that, and now I
+[01:00:49] think through the process:
+[01:00:51] how do I achieve what I really
+[01:00:53] want, and I start using my
+[01:00:56] mind.
+[01:00:57] I am not just a slave to desires and fears, like an
+[01:00:59] animal, like an ordinary animal.
+[01:01:02] I also have a mind.  Let's get started.
+[01:01:07] Um, I have an example, and I want to ask
+[01:01:10] if it's a real example, about dogs.
+[01:01:14] He went out, and she stayed inside
+[01:01:16] .  There was a bag of dog food on the floor
+[01:01:19] .  She ate every last one.
+[01:01:21] Absolutely everything.
+[01:01:29] She just ate while she could.
+[01:01:29] What breed?  Labrador.
+[01:01:31] No.
+[01:01:31] Golden.
+[01:01:35] Oh. Oh, wow.
+[01:01:35] Yes.   Would
+[01:01:36] this be an example?  For example,
+[01:01:38] she had a desire.  Yes.  Some animals
+[01:01:40] really do have an off switch where they
+[01:01:42] just say, "I'm full."  I don't
+[01:01:44] want to eat anymore.  Some animals, including
+[01:01:47] some dogs, Labradors, and Goldens, are
+[01:01:49] very bad at this;  If you leave them
+[01:01:52] food, they will definitely eat to the point of a food
+[01:01:54] coma.
+[01:01:55] Yes.
+[01:01:56] And very, very unhealthy.  I, you know, some
+[01:01:59] people, including me, there are moments where
+[01:02:01] I'm like, I'm full, but this is
+[01:02:03] so delicious, so what should I do?
+[01:02:05] Stop.
+[01:02:12] Maybe if my mind was involved
+[01:02:12] a little more actively, in the sense of the second energy
+[01:02:15] , and not just the first.
+[01:02:17] Yes.
+[01:02:27] Yes.  But yeah, that's the question.  Do
+[01:02:27] we believe that animals actually
+[01:02:29] use intelligence when they do this?
+[01:02:31] The type of classical conditioning that is
+[01:02:33] used, or behaviorist
+[01:02:35] tactics.
+[01:02:37] Or do we simply build this behavior
+[01:02:39] out of fear and desire,
+[01:02:42] and there is never any reason itself there.
+[01:02:45] If there was intelligence, we could imagine that you
+[01:02:47] could just talk to your
+[01:02:49] dog and explain: you must not
+[01:02:51] cross this line, because you could die,
+[01:02:54] and maybe there is just a language barrier.
+[01:02:58] Perhaps the dog simply does not understand what
+[01:03:00] death is, which does not necessarily mean a
+[01:03:02] lack of intelligence, because it is indeed a very
+[01:03:04] complex concept.
+[01:03:06] But yeah, I think most people expect that
+[01:03:09] no, dog training is still a game of
+[01:03:12] fear and desire.
+[01:03:14] We haven't quite come to our senses yet.
+[01:03:17] And it's also not entirely clear that humans—we
+[01:03:19] sit around and talk about how capable we are
+[01:03:22] of reason.  In fact, the fact that we sit around
+[01:03:24] talking about intelligence seems like pretty
+[01:03:26] good evidence that we have it
+[01:03:28] .
+[01:03:33] But I don't know how often we
+[01:03:33] use it.  For most of the day, I think
+[01:03:36] I can just hang around, driven by
+[01:03:38] fear and desire.
+[01:03:40] Sometimes someone stops me and says, "What are you
+[01:03:42] going to do?"  What would be the
+[01:03:44] right thing to do here?  And I have to stop and
+[01:03:47] think, "Okay."  And even then,
+[01:03:49] sometimes I say to myself, "God, what I want to
+[01:03:51] do is the right thing."  But
+[01:03:53] actually stopping and saying, “No, no
+[01:03:55] , no, no.  "Let's think about it."  This is that
+[01:03:57] extra step that
+[01:03:59] humans seem capable of.  Yes.
+[01:04:08] They build hives to protect themselves
+[01:04:08] .
+[01:04:30] That's the thing about ants or bees
+[01:04:30] , which seem incredibly organized
+[01:04:32] , and Aristotle himself
+[01:04:34] would even say in several places that bees are almost conscious.
+[01:04:38] It seems as if bees have a language.  They
+[01:04:40] do little dances to
+[01:04:42] communicate with each other.  Um, and they
+[01:04:44] seem to have a colony organizational structure
+[01:04:47] .  One view of this—and I'm not
+[01:04:50] sure what view
+[01:04:52] Aristotle holds—he says that bees are like
+[01:04:54] humans in some interesting ways, but
+[01:04:56] they're not...they're not really like that
+[01:04:58] , um, and his reasoning is a little
+[01:05:01] shaky.
+[01:05:03] But you could say that maybe it's the
+[01:05:05] colony, maybe an ant colony or a bee
+[01:05:07] colony—that...maybe that's what's real.
+[01:05:15] Does the colony think?
+[01:05:15] I don't think individual bees or ants
+[01:05:18] think.  Maybe they just have very
+[01:05:20] specific instincts.  Just as I don't
+[01:05:22] think the mitochondria in my cells or the
+[01:05:25] Golgi apparatus think.  They just
+[01:05:27] do what they do.  And I think that's how
+[01:05:29] ants work.  But you
+[01:05:31] raise an interesting question that I'm
+[01:05:32] sure concerns many people: "But
+[01:05:34] wait, maybe not only humans are
+[01:05:36] capable of reason?"  In that case,
+[01:05:38] Aristotle would say, "Ah, I'm pretty
+[01:05:40] sure it's only humans."
+[01:05:47] But I think if Aristotle were alive
+[01:05:47] today and saw the data on dolphins and
+[01:05:50] some other cetaceans, and, um,
+[01:05:52] apes, Koko the gorilla,
+[01:05:54] maybe even African parrots or
+[01:05:56] something like that.
+[01:06:11] Um, then Aristotle might have said, "Ah,
+[01:06:11] yes, let's open up, let's make our
+[01:06:14] club bigger."  Why not?  Of course, if
+[01:06:16] you have intelligence, you belong to the
+[01:06:18] third class of organisms,
+[01:06:20] above animals.  Maybe we want to
+[01:06:22] limit this to just humans.  And Aristotle
+[01:06:25] believed that this was inherent only to humans.
+[01:06:27] Actually, until recently, everyone
+[01:06:29] limited this to just humans.
+[01:06:31] But lately we've started to think that
+[01:06:33] maybe this circle is a little wider.  Maybe
+[01:06:36] other creatures get into it.  In
+[01:06:38] that case, we might say something
+[01:06:40] like, "Yes, but they don't do it that
+[01:06:41] well."  And we can answer this: "
+[01:06:43] Not all people do it well either."  Exactly
+[01:06:45] .  There are variations on this.
+[01:06:49] Yes.
+[01:06:50] But other animals
+[01:06:55] again.  Yes.
+[01:06:55] Do gorillas know they're gorillas, well, you
+[01:06:58] know what I mean?  Do they know they
+[01:07:00] have the ability to do this, while other
+[01:07:01] animals don't?  The fact that we know this.   Is
+[01:07:04] n't that part of why we... That's
+[01:07:05] right.  And you said we
+[01:07:07] can even think about these things and talk
+[01:07:09] about them.
+[01:07:09] So one of the things that could be
+[01:07:11] at play here is a bunch of problems, including the fact that
+[01:07:13] no one knows what's going on in a
+[01:07:16] gorilla's head.  Who knows what's going on in your
+[01:07:18] head but you, right?
+[01:07:21] So such things are quite difficult to figure out.
+[01:07:25] But
+[01:07:31] we can also realize, as you
+[01:07:31] said, that a gorilla doesn't know that it's a
+[01:07:33] gorilla.
+[01:07:34] Yes.  Are gorillas conscious?
+[01:07:36] I think Coco knows she's a gorilla,
+[01:07:38] right?
+[01:07:39] She knows sign language and shows "I'm a
+[01:07:41] gorilla," and it's pretty cool.  She
+[01:07:43] communicates with me.
+[01:07:45] Yes.  Now, let's note one thing:
+[01:07:47] this gorilla probably wouldn't do this in the
+[01:07:49] wild.  Only because we taught her.
+[01:07:51] But then again, a
+[01:07:53] human wouldn't do that in the wild either
+[01:07:55] .  If you left a human
+[01:07:57] baby with gorillas, I'm sure it wouldn't
+[01:07:59] learn language and might never
+[01:08:01] realize, "I'm human."  It might
+[01:08:04] not even realize: "I am a gorilla."  It
+[01:08:06] would just eat bananas or whatever
+[01:08:08] gorillas do.
+[01:08:11] So yes, this needs to be taught, but that just goes to
+[01:08:13] show that this is a potential that
+[01:08:15] needs to be developed, right?
+[01:08:18] And this also applies to people.
+[01:08:21] So perhaps many other animals have an
+[01:08:24] undiscovered intelligent soul that simply
+[01:08:26] needs nurturing.
+[01:08:29] Yes.
+[01:08:35] On the same topic, a not-so-
+[01:08:35] scientific study was conducted on whether
+[01:08:37] crows can recognize faces.
+[01:08:42] Yes.
+[01:08:42] So, they were watching what kind of ravens they were
+[01:08:44] , and they were showing them different masks, and these
+[01:08:47] ravens...
+[01:08:48] Yeah.
+[01:08:49] And it turned out that other ravens recognized
+[01:08:51] masks they had never seen before
+[01:08:54] .
+[01:08:55] Rumors spread.  Aha.
+[01:08:57] They seemed to convey what kind of faces they were.
+[01:08:59] Maybe they were saying, "That's that scary
+[01:09:02] guy."
+[01:09:03] "And all the other ravens are like, 'Oh, I see
+[01:09:05] .' Maybe that was the case: some of the ravens
+[01:09:09] who saw the masks said, 'Ah.'"  And then
+[01:09:12] everyone else is like, "What are we doing now?"
+[01:09:14] Like, "Oh, yeah."  And they just started
+[01:09:16] doing it without even knowing why.
+[01:09:20] Similar experiments were carried out, it seems
+[01:09:22] , on chimpanzees or some other
+[01:09:25] monkeys.
+[01:09:27] There are certain primates in which
+[01:09:29] cultural knowledge can be transmitted in a similar way.  I think
+[01:09:32] the experiment is that you
+[01:09:34] put a bunch of bananas on a ladder in
+[01:09:36] a room and you let monkeys in, and if they
+[01:09:38] climb up to the bananas, you turn on the
+[01:09:40] water sprayers and they all get wet,
+[01:09:42] so the monkeys learn very quickly not to touch the
+[01:09:44] bananas.
+[01:09:46] And then you start adding new monkeys
+[01:09:48] to that group, and those monkeys are trying to
+[01:09:49] get the bananas before they even
+[01:09:51] touch them.  The other monkeys beat them, saying
+[01:09:54] no.
+[01:09:56] And if you gradually replace all the monkeys,
+[01:09:58] you can get a group that knows that you
+[01:10:00] can't touch bananas, but no one knows
+[01:10:03] why, it's just not accepted.  Is this intelligence?   I do
+[01:10:08] n't know.  I don't know yet.  And that's actually
+[01:10:11] partly because we're almost
+[01:10:12] running out of time, but also because there's a
+[01:10:15] natural transition here.
+[01:10:17] We should talk about more than just the human
+[01:10:19] soul and what it is.
+[01:10:25] We should talk about the difference between a
+[01:10:25] soul that is good and a soul that is bad.
+[01:10:29] Which brings us to the transition to the
+[01:10:31] Nicomachean Ethics.
+[01:10:33] Nicomachean Ethics is not only about what the
+[01:10:36] soul is, but also about how to make the soul
+[01:10:38] good.
+[01:10:46] One of the reasons, this and all the things I just
+[01:10:46] erased, if you look at your notes
+[01:10:49] , you can figure out: all the reasons, all
+[01:10:51] four reasons.  But there is one that has
+[01:10:54] only been partially presented, and that is the ultimate
+[01:10:56] reason.
+[01:10:57] What is the ultimate reason for man?
+[01:11:01] What is the purpose of human existence?
+[01:11:03] This is a really difficult question, but one
+[01:11:05] way to approach it, as
+[01:11:07] Aristotle noted, is to look at any
+[01:11:09] human activity and simply ask, "
+[01:11:11] Why?"  Why did this person do this?
+[01:11:14] Why are you packing your things?
+[01:11:22] Because you need to go to another class.  Why do
+[01:11:22] you want to go to another class?
+[01:11:25] Sit on the floor.   To
+[01:11:27] take a seat, because you don't want
+[01:11:28] to sit on the floor.  Why don't you want to
+[01:11:30] sit on the floor?  Why do you
+[01:11:31] prefer sitting on a chair?
+[01:11:33] Because that would make you...yeah.  This is always
+[01:11:35] happiness.  This is the end of this long chain
+[01:11:37] .  Aristotle says, "Every time you
+[01:11:39] do something, you always come back to the fact
+[01:11:41] that people want to be happy."  The word is not
+[01:11:43] "happy" because it's in English.  And
+[01:11:45] Aristotle didn't speak English.  This
+[01:11:47] word is "eudaimonia."
+[01:11:57] Eudaimonia—literally “good spirit.”
+[01:11:57] And eudaimonia is one of the reasons why it is
+[01:12:00] sometimes translated as happiness.
+[01:12:03] But honestly, I think this is a terrible
+[01:12:05] translation because we tend to think
+[01:12:07] of happiness as a feeling.
+[01:12:10] I feel happy, don't I?
+[01:12:13] I feel hungry.  If I feel hungry
+[01:12:16] , could I be mistaken about whether
+[01:12:18] I am really hungry?  If I feel
+[01:12:20] hungry, am I hungry?
+[01:12:22] I could be wrong.
+[01:12:23] There is a type of hunger that you can't
+[01:12:26] go wrong with.
+[01:12:27] This is interesting.  If I'm cold, am
+[01:12:30] I really frozen?
+[01:12:33] like a feeling of cold—that's all cold is.
+[01:12:38] Maybe the temperature of my skin, but it's the
+[01:12:40] difference between whether my body is frozen or
+[01:12:42] ...
+[01:12:48] What about happiness?  If I say, "I
+[01:12:48] feel happy."  Is it possible that
+[01:12:50] I am actually unhappy?
+[01:12:52] If you say that, you are probably unhappy
+[01:12:54] .
+[01:12:54] If...yes.  If I say, "I feel
+[01:12:57] happy."
+[01:12:58] Yes.  It's almost like, "Maybe I'm actually
+[01:13:00] unhappy."  Especially if we think about
+[01:13:03] happiness, perhaps the better word here would be “
+[01:13:05] prosperity,” since Aristotle
+[01:13:08] makes it clear that eudaimonia is an activity,
+[01:13:10] not a feeling.
+[01:13:21] This is an activity.  This is the goal.
+[01:13:21] This is the activity of the human soul when it
+[01:13:23] does everything right.
+[01:13:31] The ideal form, the goal, the “telos,” the good of
+[01:13:31] any human soul—this is eudaimonia.
+[01:13:40] This is the activity of flourishing in all that is
+[01:13:40] characteristic of man, which we learn about
+[01:13:42] simply from this.
+[01:13:44] This should at least be compatible with
+[01:13:46] reason.
+[01:13:49] Five more minutes.  Five more minutes.  I would
+[01:13:52] definitely make it.  So, we will begin our
+[01:13:54] next meeting with the completion of the first
+[01:13:55] book of the Nicomachean Ethics, and actually,
+[01:13:57] perhaps, most of the first book.
+[01:13:59] You will also have a new
+[01:14:00] reading assignment.  This will be the second book of the Nicomachean
+[01:14:03] Ethics.  We will start talking about moral
+[01:14:05] virtue.

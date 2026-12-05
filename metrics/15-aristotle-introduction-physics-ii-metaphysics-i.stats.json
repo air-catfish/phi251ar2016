@@ -1,0 +1,12 @@
+﻿{
+    "rawCharacters":  621297,
+    "rawLines":  15113,
+    "cleanCharacters":  66777,
+    "cleanLines":  1937,
+    "savedPercent":  89.3,
+    "estimatedRawTokens":  207099,
+    "estimatedCleanTokens":  22259,
+    "source":  "captions",
+    "counterId":  "auto",
+    "promptTokensActual":  null
+}
