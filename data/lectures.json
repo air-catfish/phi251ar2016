@@ -1,0 +1,30 @@
+[
+  {
+    "index": 1,
+    "id": "SI9zZu9aOY8",
+    "slug": "01-milesians-pythagoreans",
+    "title": "The Pre-Socratics: Milesians and Pythagoreans",
+    "durationSeconds": 4359
+  },
+  {
+    "index": 2,
+    "id": "PXTviSFBVPo",
+    "slug": "02-xenophanes-heraclitus",
+    "title": "The Pre-Socratics: Xenophanes and Heraclitus",
+    "durationSeconds": 4352
+  },
+  {
+    "index": 3,
+    "id": "DsPnFPKnInQ",
+    "slug": "03-eleatics-parmenides-zeno",
+    "title": "The Eleatic Monists: Parmenides and Zeno",
+    "durationSeconds": 4450
+  },
+  {
+    "index": 4,
+    "id": "jJe26awUBSU",
+    "slug": "04-pluralists-sophists",
+    "title": "The Pluralists and the Sophists",
+    "durationSeconds": 4450
+  }
+]

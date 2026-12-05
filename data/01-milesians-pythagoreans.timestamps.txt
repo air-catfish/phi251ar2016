@@ -1,0 +1,1759 @@
+[00:00:07] welcome
+[00:00:07] back any questions so far about like
+[00:00:10] syllabus stuff those of you who are new
+[00:00:13] anybody want a paper syllabus there's a
+[00:00:14] digital one online as well paper raise
+[00:00:17] your hand if you want a paper even if
+[00:00:18] you were here before if you want another
+[00:00:20] one maybe you know one for the home one
+[00:00:22] for the
+[00:00:29] office probably yeah if you lost the
+[00:00:29] first one chances are good lose the
+[00:00:30] second one just stick with the digital
+[00:00:31] version right anybody else syllabus
+[00:00:34] syllabus syllabus
+[00:00:37] okay I won't go over it there is a
+[00:00:39] syllabus quiz if you have any questions
+[00:00:40] about the syllabus quiz let me know is
+[00:00:43] it
+[00:00:44] shahim shahem welcome
+[00:00:58] um last
+[00:00:58] time went around I got everybody's name
+[00:01:00] I asked you some questions I kind of
+[00:01:02] poked at you a little bit it
+[00:01:04] was fun I don't know what do you guys
+[00:01:06] think was it was it fun was it and
+[00:01:08] somebody somebody approached me after
+[00:01:09] the class and said like is this pretty
+[00:01:11] standard like is it there going to be
+[00:01:12] this much back and forth dialogue and I
+[00:01:15] was like like I hope so this yesterday
+[00:01:17] not yesterday Tuesday was definitely
+[00:01:19] tilted a little more in this direction
+[00:01:23] than our normal meetings will be there
+[00:01:24] might be a little more in in this
+[00:01:26] direction but I'd like to have that sort
+[00:01:27] of dialogue one difference that I would
+[00:01:29] would like to have is see if we could
+[00:01:31] focus it because it was a little bit
+[00:01:33] while it was fun and we were following
+[00:01:35] ideas wherever they LED and some of this
+[00:01:37] had to do with that I was forcing
+[00:01:38] everybody to talk even if they didn't
+[00:01:40] want to but there was a little bit of
+[00:01:42] kind of like let's go talk about this
+[00:01:44] this IDE have you ever had a
+[00:01:45] conversation like that where you're
+[00:01:47] trying to talk to somebody about
+[00:01:48] something and they keep like and you're
+[00:01:51] like get back here we're talking about
+[00:01:52] this thing one sustained conversation
+[00:01:56] about one idea at a time please let's
+[00:01:59] slow it down this is like a big Mark of
+[00:02:02] philosophy it's a slowing down of your
+[00:02:04] thought process so that you can become a
+[00:02:05] little more careful in your thought
+[00:02:07] process philosophy is very slow this is
+[00:02:09] why we're still in conversation with
+[00:02:12] things that were happening like 2 200
+[00:02:14] years ago right that's how slow the
+[00:02:15] conversation is we still haven't stopped
+[00:02:18] talking to the folks at the very
+[00:02:20] beginning and that's what that's what
+[00:02:21] this class is all about that's in fact
+[00:02:22] that's what today's class meeting is all
+[00:02:24] about we're going to go like all the way
+[00:02:26] back to the very very beginning um
+[00:02:29] we talked last time about this question
+[00:02:32] and in I tried to weave it into and cram
+[00:02:34] it into the end of our little
+[00:02:36] free-for-all
+[00:02:38] conversation um that
+[00:02:40] sounded that sounded like I wasn't
+[00:02:42] impressed with it our little
+[00:02:43] free-for-all conversation it was good it
+[00:02:45] was good for what it was
+[00:02:48] um this question about like why should
+[00:02:50] we study ancient philosophy I I kind of
+[00:02:52] sketched out a couple of possible
+[00:02:54] answers one if you'll recall was just a
+[00:02:56] standard history of ideas sort of answer
+[00:02:58] like if we want to know where we are if
+[00:03:00] we H want to understand who we are we
+[00:03:02] need to understand like where we came
+[00:03:04] from as a culture and this is like the
+[00:03:07] moment where I think a lot of folks will
+[00:03:08] be like what culture man like white
+[00:03:11] European culture like male chauvinist
+[00:03:13] culture and they be like yeah that's the
+[00:03:15] C that's like where we come from a lot
+[00:03:17] of us do come from even those of us who
+[00:03:19] would challenge that sort of uh
+[00:03:21] colonialist narrative like you can't
+[00:03:23] deny that Western colonialism has been a
+[00:03:25] really really big part of world history
+[00:03:27] and hugely influential so like we need
+[00:03:30] to pay attention to it even if we want
+[00:03:31] to critique it perhaps especially if we
+[00:03:33] want to critique it
+[00:03:35] um then there was this second answer
+[00:03:37] which is that like these texts are not
+[00:03:40] part of the philosophical Western
+[00:03:42] philosophical Canon just because like it
+[00:03:45] wasn't arbitrary they're actually like
+[00:03:48] really good stuff that stood the test of
+[00:03:50] time and the questions that they're
+[00:03:51] engaging are Timeless questions they
+[00:03:55] haven't gone away we're still asking
+[00:03:56] them we're still answering them in much
+[00:03:59] the same way that the ancient
+[00:04:00] philosophers did so uh we want to
+[00:04:03] understand it in that way as well what I
+[00:04:05] didn't really get around to was this
+[00:04:07] third idea about like what it means to
+[00:04:10] engage philosophically with really
+[00:04:12] really old
+[00:04:15] texts
+[00:04:16] um you guys know this movie Goodwill
+[00:04:20] Hunting okay um there's a scene in that
+[00:04:24] where the late Robin Williams is talking
+[00:04:26] to Matt Damon and he asks Matt Damon
+[00:04:30] Will Hunting he says will do you have a
+[00:04:32] soulmate and um Will's like I got I got
+[00:04:35] plenty and he starts rattling off a list
+[00:04:37] of like people who who kind of like
+[00:04:39] touch him not like physically
+[00:04:42] spiritually folks who spiritually touch
+[00:04:44] him and and his list is like John Lock N
+[00:04:48] Kant Pope OK
+[00:04:51] Conor dead people right a whole bunch of
+[00:04:53] dead people and Robin Williams's
+[00:04:55] character says like yeah but they're
+[00:04:57] they're dead like you're not going to
+[00:04:58] have a real conversation with them
+[00:05:01] that's an interesting little moment
+[00:05:02] right there because I think that's not
+[00:05:03] entirely true there's a way of reading
+[00:05:06] this this stuff charitably that does
+[00:05:08] make it come alive we're talking about
+[00:05:11] having a convers like a genuine
+[00:05:12] conversation with somebody where I'm
+[00:05:13] trying to see where they're coming from
+[00:05:15] what the 20th century philosopher Hans
+[00:05:17] gor goder will call a fusion of Horizons
+[00:05:20] this kind of moment where somebody else
+[00:05:22] is talking about something and I try to
+[00:05:24] take up their perspective and see it how
+[00:05:26] they're describing it see what it is
+[00:05:28] that they're talking about and think
+[00:05:30] with them this is like a really
+[00:05:31] impressive moment we might even say
+[00:05:33] something like this is one of the
+[00:05:35] most precious of human experiences this
+[00:05:39] is this is the moment when we really
+[00:05:40] connect with people um I don't know if
+[00:05:42] you've ever had like these long you know
+[00:05:44] perhaps fueled by some controlled
+[00:05:46] substance like long conversations till
+[00:05:49] like 3:00 a.m. with somebody you stayed
+[00:05:51] up in the dorm and you talked like these
+[00:05:53] are your friends right the people that
+[00:05:54] you have those conversations with these
+[00:05:57] are the people who are kind of important
+[00:05:58] in your life this is how you really
+[00:06:00] interact this is like the best way to
+[00:06:02] interact with people there are other
+[00:06:03] ways as well you can play tennis with
+[00:06:06] them you can have sex with them they're
+[00:06:08] all but this is like there's something
+[00:06:09] uniquely human about that trying to
+[00:06:12] share perspectives and see where the
+[00:06:14] other person's coming from and when you
+[00:06:16] actually do engage that and it's not
+[00:06:18] just a passivity where you're just like
+[00:06:20] I'm just going to see it the way that
+[00:06:21] Plato says it in order to like
+[00:06:24] understand it you need to kind of push
+[00:06:25] back a little bit there needs to be a
+[00:06:27] critique there needs to be like he says
+[00:06:29] this
+[00:06:30] but like how could that be and then
+[00:06:31] you're coming back oh all right I see
+[00:06:33] how we would oh oh and it's a back and
+[00:06:34] forth and this is how it becomes a
+[00:06:36] conversation this is how it becomes
+[00:06:38] alive this is how your philosophical
+[00:06:40] Community your your community of
+[00:06:43] interlocutors becomes bigger not just
+[00:06:45] the people in your classroom certainly
+[00:06:47] not just the people like we have this
+[00:06:49] problem it's a contemporary social
+[00:06:50] problem right that we have little
+[00:06:53] bubbles it's almost exacerbated by by
+[00:06:56] the way that we technologically mediate
+[00:06:58] our our social sphere that a whole bunch
+[00:07:00] of eyes just glazed does nobody nobody
+[00:07:02] care about like are you familiar with
+[00:07:03] this that we we work ourselves into
+[00:07:05] bubbles where the only ideas we ever
+[00:07:06] hear are the ones that we like and
+[00:07:09] somebody says something that we disagree
+[00:07:10] with and we're like you're out of the
+[00:07:11] bubble and they join their own bubble
+[00:07:13] and then it's just like we're all over
+[00:07:14] here like what's wrong with them they're
+[00:07:15] crazy blah blah obviously and they're
+[00:07:18] all over here like obviously they're
+[00:07:19] idiots over here and so like
+[00:07:22] that's a problem we need to like have
+[00:07:25] those conversations be real and engaging
+[00:07:28] and not just expanded to everybody in
+[00:07:30] our community but expanded to people who
+[00:07:33] are outside of our community expanded to
+[00:07:35] people who are dead long long time ago
+[00:07:38] this is a 2500 year long conversation
+[00:07:40] and it's still going on and in order to
+[00:07:43] really get what philosophy is all about
+[00:07:44] in order to get as much as you can out
+[00:07:45] of this sort of course it needs to be
+[00:07:48] more than just stamp collecting for you
+[00:07:50] it needs to be more than like phy said
+[00:07:52] this and an ax Mander said this an anex
+[00:07:55] said this and the pythagoreans say this
+[00:07:59] this is these are all their positions
+[00:08:01] that's not philosophy philosophy is not
+[00:08:03] just knowing what people said that's
+[00:08:05] philology that's just the study of what
+[00:08:08] people said
+[00:08:10] philosophy is the love of wisdom there's
+[00:08:13] an engagement there right it's not just
+[00:08:16] that I know what they said it's that I
+[00:08:19] struck up a conversation with them
+[00:08:26] okay that's the introduction to the
+[00:08:26] class that we took 50 minutes to kind of
+[00:08:28] sort us sketch out on Tuesday and
+[00:08:31] hopefully I just kind of compressed into
+[00:08:34] a little diamond for us just now does
+[00:08:36] that sound about right does that sound
+[00:08:37] like the sort of thing like I'll spend a
+[00:08:39] semester doing
+[00:08:41] that
+[00:09:20] oh yeah okay um so
+[00:09:20] uh then not to scale okay
+[00:09:24] um that's the med the general
+[00:09:26] Mediterranean right as like we all like
+[00:09:30] oh that's what he's talking about thanks
+[00:09:32] for the person who recognized Italy
+[00:09:33] right off the bat that's where I said
+[00:09:35] you got to start with the boot right you
+[00:09:37] got to start with the boot tons of
+[00:09:39] islands out
+[00:09:40] here just just lousy with
+[00:09:44] Islands which is a big part of like how
+[00:09:46] Greek civilization began
+[00:09:49] um this is this is geographically what
+[00:09:52] we're talking about it's particularly
+[00:09:53] important for when we're talking about
+[00:09:55] the presocratic philosophers presocratic
+[00:09:56] philosopher what do we mean by that well
+[00:09:58] the ones who came before rates and um in
+[00:10:01] Reading be my hope is that like you got
+[00:10:04] a sense of
+[00:10:07] that there's some ambivalence I think
+[00:10:10] amongst most ancient philosophers about
+[00:10:11] this term presocratic it's almost like
+[00:10:14] not fair to the presocratic philosophers
+[00:10:16] that were like oh what do they all have
+[00:10:17] in common well they're all before
+[00:10:18] Socrates it's just like if imagine if
+[00:10:21] your parents talked about you as anybody
+[00:10:22] have an older sibling or a younger
+[00:10:24] sibling or something like that yeah
+[00:10:25] imagine if you were just like your
+[00:10:26] sibling's brother or sister right some
+[00:10:29] of us might have experienced it like
+[00:10:30] coming up through school and oh yeah
+[00:10:32] that's Adam's sister my sister hated
+[00:10:33] that um so yeah it's almost not
+[00:10:36] really fair to the presocratic
+[00:10:38] philosophers there's something genuine
+[00:10:39] going on there but I'll also say that
+[00:10:42] once we hit like you'll hopefully you'll
+[00:10:44] notice once we get to Socrates there's
+[00:10:46] going to be a noticeable shift a kind of
+[00:10:48] a Quantum Leap Forward where like we're
+[00:10:50] doing something perhaps qualitatively
+[00:10:53] different at the very least like it's
+[00:10:55] almost like we're in the early stages of
+[00:10:57] philosophy it's starting to come
+[00:10:58] together with the presocratic by the
+[00:11:00] time it's hit
+[00:11:01] Socrates it's definitely going this
+[00:11:04] question about like who the first
+[00:11:06] philosopher is is a really weird and
+[00:11:09] delicate question it's uh the sort of
+[00:11:11] thing that uh first of all we don't we
+[00:11:13] don't know who all was saying what and
+[00:11:16] like no matter who you pick as like I
+[00:11:17] think that person is the first
+[00:11:18] philosopher somebody's going to be like
+[00:11:19] well somebody came before or well I
+[00:11:22] don't know if it was quite philosophy at
+[00:11:23] that point yet part of what we need to
+[00:11:25] answer this is to have some idea of what
+[00:11:27] a philosopher is and what philosophy is
+[00:11:30] we talked about this a little bit at our
+[00:11:31] last meeting too that it's we had all
+[00:11:34] kinds of answers but one thing that we
+[00:11:36] stuck on that at least seems
+[00:11:38] etymologically resonant is this idea
+[00:11:40] it's the love of
+[00:11:41] wisdom for the Greeks and I think for
+[00:11:44] the this story of Western philosophical
+[00:11:46] thought and the story of its
+[00:11:49] Beginnings I think a lot of times this
+[00:11:51] gets cashed out as a movement from
+[00:11:54] Mythos to
+[00:11:56] logos Mythos to
+[00:12:09] logos with muthos is just it's the it's
+[00:12:09] the dominant myth of the day right it's
+[00:12:11] uh it's what's anybody do any studying
+[00:12:14] in Classics or ancient history
+[00:12:17] like no okay theog no nobody
+[00:12:22] knows the ogyny
+[00:12:30] okay are you familiar with Greek
+[00:12:30] mythology all right so that's this
+[00:12:32] that's that like it's all the stories
+[00:12:34] that everybody is telling it's about
+[00:12:35] like Zeus who overthrew his father
+[00:12:38] Kronos and Kronos uh in in the The Clash
+[00:12:42] of the Titans and Kronos overthrew his
+[00:12:43] father uros by
+[00:12:47] um yeah he cut off his testicles with
+[00:12:50] athe and threw them into the ocean what
+[00:12:52] a
+[00:12:53] jerk he did that to his own father oh my
+[00:12:56] gosh
+[00:12:57] um but to be fair his father was
+[00:13:00] horrible tried to eat everybody and it
+[00:13:03] was so anyway so that's the that's the
+[00:13:05] Mythos and we're moving into logos which
+[00:13:08] is something else like whole books have
+[00:13:10] been written about like what do the
+[00:13:11] Greeks mean by logos we see some of its
+[00:13:15] sense in the The Echoes that work its
+[00:13:17] way into our language now what like what
+[00:13:19] is logos what does it remind you of
+[00:13:21] logic logic yeah obviously so logic is
+[00:13:24] yeah so sometimes um Socrates will talk
+[00:13:26] about or Plato will talk about log in
+[00:13:29] the sense of an account he wants it to
+[00:13:31] be like a telling this also comes from
+[00:13:33] the root legan logos and Lagan kind of
+[00:13:36] bring a whole bunch of really
+[00:13:37] interesting ideas together logos is
+[00:13:39] frequently used to talk about speech
+[00:13:41] that's this kind of the same idea as an
+[00:13:43] account and the root lagain comes from
+[00:13:47] this uh we see a lot of uses of It kind
+[00:13:48] of being to gather things up and put
+[00:13:51] them into an order like uh to gather up
+[00:13:54] sticks for firewood and put all the
+[00:13:56] small ones together and the medium ones
+[00:13:57] together and the bigger ones together
+[00:13:59] together that would be to like go lean
+[00:14:01] some sticks and you're like okay I get
+[00:14:02] them and then I order them and this is
+[00:14:04] kind of this kind of this provides some
+[00:14:07] provocative ideas about what we're doing
+[00:14:08] when we use language when we give an
+[00:14:10] account right you're Gathering things
+[00:14:12] together you're organizing them and
+[00:14:14] you're kind of like presenting them in
+[00:14:15] an easy to use way so it's this movement
+[00:14:18] from Mythos to
+[00:14:20] logos what is the
+[00:14:23] Mythos you can learn a lot about a
+[00:14:25] people by looking at
+[00:14:29] they're
+[00:14:30] Gods tell me about the Greek gods those
+[00:14:32] of you who know a little something about
+[00:14:35] the Greek gods either you read I don't
+[00:14:36] know maybe you read The Iliad maybe you
+[00:14:38] read theogony yeah they're really human
+[00:14:41] they're awfully human right yeah make a
+[00:14:44] lot of mistakes they do make a lot of
+[00:14:46] mistakes a lot of pett things and
+[00:14:48] they're Petty right they're Petty
+[00:14:51] they're yeah anything else
+[00:15:00] O'Neal let's try this real quick O'Neal
+[00:15:00] catch the
+[00:15:02] microphone okay all right say I think
+[00:15:06] they represent the different parts of
+[00:15:07] humans like emotions and uh mental
+[00:15:11] States basically that make up humans as
+[00:15:13] a whole okay yeah I like that too
+[00:15:15] there's a yeah there and this kind of
+[00:15:16] gets at this idea that Omar was getting
+[00:15:18] at too that there's a kind of a
+[00:15:19] humanness to them right you can just
+[00:15:21] hold on to it put it down and we'll pass
+[00:15:24] it to whoever else wants to talk next
+[00:15:25] who's in the back um
+[00:15:29] yeah Petty awfully human kind of
+[00:15:33] capricious right how predictable are
+[00:15:37] humans relatively very yeah depends it
+[00:15:40] depends on like your major I suppose
+[00:15:43] right all the psychologists are like
+[00:15:45] pretty predictable I
+[00:15:51] hope all of the Performing artists are
+[00:15:51] like completely
+[00:16:02] I should have had glitter in my pocket
+[00:16:02] that would have been great then you
+[00:16:04] would have been cleaning up for yeah
+[00:16:05] that's true
+[00:16:08] um this says an awful lot about
+[00:16:10] somebody's worldview that like so like
+[00:16:12] why do things happen why does the sun go
+[00:16:14] across the sky why did the stars move
+[00:16:16] the way that they move why was there an
+[00:16:18] earthquake why was there a flood why did
+[00:16:19] a plague come and wipe things out cuz
+[00:16:22] the gods made it happen and what about
+[00:16:25] the gods they're Petty they're
+[00:16:27] capricious who knows what they're going
+[00:16:29] to
+[00:16:30] do there's a kind of a mysteriousness
+[00:16:33] about this and if you can imagine living
+[00:16:35] in I don't know 600
+[00:16:37] BC
+[00:16:39] Greece and like you're kind of humming
+[00:16:41] along you're like oh this is like the
+[00:16:42] sun comes up the sun goes down there's a
+[00:16:44] nice regularity to it holy an
+[00:16:46] eclipse oh my God what's
+[00:16:49] happening or oh my God all the crops
+[00:16:52] just failed we have no idea why oh it's
+[00:16:55] cuz this guy was rude towards the gods
+[00:16:58] that's what it was ostracize him ah and
+[00:17:00] then the crops came back next year we
+[00:17:02] did the right thing all right good all
+[00:17:04] right so this is the way that we're
+[00:17:05] thinking through things and it's through
+[00:17:06] a kind of a popular storytelling that
+[00:17:08] that arises organically people start
+[00:17:10] telling stories there are crossover
+[00:17:12] characters it's like one big huge
+[00:17:14] fanfiction orgy and then he had puts it
+[00:17:18] all together in one book and that kind
+[00:17:19] of becomes like that's that's what the
+[00:17:21] gods are
+[00:17:22] like moving away from that kind of
+[00:17:25] Storytelling to a logos
+[00:17:29] is something
+[00:17:31] that's yeah it's kind of that line gets
+[00:17:35] blurry I'm not sure like why does the
+[00:17:39] sun go across the sky like that because
+[00:17:41] Apollo drives it in his Chariot there I
+[00:17:43] gave a logos right I gave an account of
+[00:17:45] what's
+[00:17:47] Happening why was there an
+[00:17:50] eclipse because a Apollo was
+[00:17:57] angry where does the sun go when like
+[00:17:57] over there in the West like yeah I'm
+[00:18:00] giving an account right so it's not
+[00:18:02] clear that we're like Mythos is
+[00:18:04] completely divorced from the logos but
+[00:18:06] notice what happens when we start
+[00:18:07] getting into these early presocratic
+[00:18:09] philosophers any questions so far to
+[00:18:11] where we
+[00:18:26] okay where we are
+[00:18:26] huh we're here and
+[00:18:29] that's a little off we're here
+[00:18:59] yeah is red and okay voice here can can
+[00:18:59] folks in the back read
+[00:19:01] this okay good what about can we get it
+[00:19:05] is it showing up on the yeah that's
+[00:19:06] readable okay good
+[00:19:10] um the milesians so-called because they
+[00:19:12] were from the city of myus we're
+[00:19:14] starting at about 600 BC BCE however
+[00:19:17] like sometimes I'll I'll I'll
+[00:19:18] interchange between the two but 600
+[00:19:21] years
+[00:19:22] before year
+[00:19:28] zero in the city of molus we have some
+[00:19:28] something that kind of pops up and it's
+[00:19:30] Three Philosophers at the very least
+[00:19:32] they have this in common they're all
+[00:19:33] from the same city and they all know
+[00:19:35] each other and they're all talking to
+[00:19:36] one another there's a little bit of
+[00:19:37] overlap the first one is
+[00:19:40] thees he's the older fellow and then
+[00:19:42] after thees comes
+[00:19:49] anaximander and then after anaximander
+[00:19:49] an
+[00:19:58] aemes they're weird names
+[00:19:58] you'll have to do a little bit of work
+[00:19:59] to remember
+[00:20:07] him let's start with thees because he
+[00:20:07] came
+[00:20:12] first thees
+[00:20:12] was a big deal actually thees was one of
+[00:20:16] known all over like the like all of the
+[00:20:19] Greek territories as one of the seven
+[00:20:21] sages like seven wise people that
+[00:20:25] occasionally would all come together and
+[00:20:27] meet to kind of talk know inter
+[00:20:30] political sort of Affairs right if
+[00:20:32] there's some talk of like what's going
+[00:20:33] on here maybe uh the Persians are trying
+[00:20:35] to invade from the East let's all get
+[00:20:37] together and talk about it one of the
+[00:20:38] big guys was thees he was a Statesman he
+[00:20:43] was a military strategist um did did we
+[00:20:46] get the fragment in our reading about
+[00:20:47] how there was like a river and everyone
+[00:20:49] was like how's the Army going to cross
+[00:20:50] the river and he like brilliantly says
+[00:20:53] like well let's go right up to the edge
+[00:20:54] of the river dig a trench behind us
+[00:20:58] almost complete it and then connect the
+[00:21:02] two and shut off the first we basically
+[00:21:04] will just like will move the river
+[00:21:05] behind us and that's how we'll cross it
+[00:21:08] everyone's like wow that's amazing thees
+[00:21:11] really cool hardly enough to call him a
+[00:21:12] philosopher yet though I don't know I'm
+[00:21:14] not not sure if that that'll do it um he
+[00:21:17] also was one of the first I don't know
+[00:21:19] if the first but one of the first
+[00:21:21] recorded people to allegedly predict an
+[00:21:23] eclipse a solar eclipse so you can
+[00:21:25] imagine how this might be the sort of
+[00:21:26] thing where if the prevalent story is
+[00:21:29] like cuz Apollo is angry or Zeus is
+[00:21:31] angry or like there's feuding between
+[00:21:33] the gods or somebody made the gods
+[00:21:36] upset and suddenly thees is able to
+[00:21:39] predict when this is going to happen
+[00:21:40] people are going to be like whoa what
+[00:21:42] just
+[00:21:43] happened and he was quite clear about it
+[00:21:46] about how he did it he said I did it by
+[00:21:48] observing all of the patterns and
+[00:21:49] reading through the histories of when
+[00:21:51] all the eclipses were and trying to find
+[00:21:54] some sort of pattern that would make a
+[00:21:56] prediction he was pretty clear about it
+[00:21:57] he also did the same thing with a um uh
+[00:22:00] there was a he predicted that there was
+[00:22:03] going to be a really big Olive crop one
+[00:22:05] year and nobody else really thought that
+[00:22:07] it was going to happen or had any reason
+[00:22:08] to suspect that the olive crop was going
+[00:22:10] to be really really big so way in
+[00:22:11] advance he buys up all of the presses
+[00:22:15] and when there is a big Olive crop and
+[00:22:16] everybody wants to take their olives
+[00:22:17] like olives all by themselves don't last
+[00:22:19] all that long olive oil very very useful
+[00:22:22] easy to transport so when they brought
+[00:22:23] all their olives to press to make into
+[00:22:26] olive oil phes was there the only person
+[00:22:29] who was in control of the presses and he
+[00:22:32] charged exorbitant feeds and made tons
+[00:22:34] and tons of
+[00:22:35] money not because he wanted the money
+[00:22:38] but because he wanted to prove to
+[00:22:39] everybody else that if a philosopher
+[00:22:41] wants to make lots of money they totally
+[00:22:44] can it's just not the sort of thing that
+[00:22:46] they're interested in it's just kind of
+[00:22:47] like a demonstration be like I could do
+[00:22:49] this if I wanted to I could make lots
+[00:22:50] and lots of money but that's that's not
+[00:22:53] the best use of my talents that's not
+[00:22:55] the best application of wisdom
+[00:23:05] if we want to and for a lot of our
+[00:23:05] presocratic we're going to be able to do
+[00:23:06] this we're going to kind of like
+[00:23:08] cliffnote summarize them in a really
+[00:23:11] sort of a violent way with just like one
+[00:23:13] little nugget one little
+[00:23:14] phrase and for almost all of them
+[00:23:17] there's going to be this idea of
+[00:23:20] everything is like we can think of a lot
+[00:23:21] of the the presocratic
+[00:23:24] as their positions being some kind of
+[00:23:27] elaboration
+[00:23:29] on this fragmentary sentence everything
+[00:23:32] is for thees it's everything is water
+[00:23:35] before we talk about like why phes
+[00:23:37] thought that everything was water and
+[00:23:38] why we would even talk about such a
+[00:23:40] ridiculous
+[00:23:46] idea let's talk about that everything is
+[00:23:46] part
+[00:24:02] most of the presocratic philosophers are
+[00:24:02] after what the Greeks called an
+[00:24:06] AR where do you recognize this word from
+[00:24:08] AR architecture right so what does it
+[00:24:10] mean what does RK
+[00:24:13] mean AR structure structure yeah
+[00:24:18] structure yeah
+[00:24:20] now yeah what is yeah what does this
+[00:24:22] word mean you might be sitting there I
+[00:24:23] don't know Rosenfeld tell me you're the
+[00:24:26] teacher what it means is
+[00:24:29] or and there's some debate like there
+[00:24:30] like whole books on like what exactly
+[00:24:32] the presocratic notion of RK was if we
+[00:24:34] can think of it as a
+[00:24:35] foundation as a fundamental principle a
+[00:24:39] fundamental organizing
+[00:24:42] principle in fact I like that let's
+[00:24:44] start with
+[00:24:46] that a
+[00:25:04] [Applause]
+[00:25:04] and in searching for this one of the
+[00:25:07] things that we're kind of tacitly
+[00:25:09] articulating is
+[00:25:11] that I think we can figure the world out
+[00:25:14] I think the world makes sense I think
+[00:25:15] it's not just random capricious acts of
+[00:25:18] gods I think if we pay enough clo if we
+[00:25:20] pay close enough attention and if we're
+[00:25:22] sufficiently rigorous in our inquiry we
+[00:25:25] can figure out what the fundamental
+[00:25:26] organizing principles of the cosmos are
+[00:25:28] we can figure out everything everything
+[00:25:31] can make sense if we just figure out
+[00:25:34] what its structure is if we just figure
+[00:25:36] out like what the basic building blocks
+[00:25:38] of reality are all about that's an
+[00:25:41] interesting move and we can see how it's
+[00:25:42] part of this shift from Mythos to logos
+[00:25:44] not just storytelling anymore we're
+[00:25:46] trying to crack the code we're trying to
+[00:25:48] render nature intelligible we're trying
+[00:25:50] to like strike up a conversation with
+[00:25:52] nature itself in fact we might look at
+[00:25:55] some of this this thinking about like
+[00:25:56] fundamental organizing princip
+[00:25:58] of um of the cosmos and especially look
+[00:26:02] at the way that the mesan do it we might
+[00:26:04] think to ourselves that looks a little
+[00:26:05] bit more like science than philosophy
+[00:26:07] we'll talk about that in just a second
+[00:26:09] but first thees and this idea that
+[00:26:12] everything is
+[00:26:18] water why would anybody think that
+[00:26:18] everything is
+[00:26:19] water because there's so much CU there's
+[00:26:22] a yeah there's a lot of it comes down as
+[00:26:25] rain comes down as it comes out of the
+[00:26:27] sky down underneath the ground
+[00:26:30] especially if you live in myus which is
+[00:26:33] on the coast You Dig Down far enough
+[00:26:35] like oh it's under the ground it comes
+[00:26:36] out of the sky it's under the ground
+[00:26:37] it's running all over the top of the
+[00:26:39] ground y you notice the water changes
+[00:26:42] and also compar that to how nature
+[00:26:44] changes a lot oh yeah water flows right
+[00:26:48] and it changes it move like it it takes
+[00:26:50] the shape of its container water could
+[00:26:52] if you were looking for like one thing
+[00:26:54] to say everything's made out of this it
+[00:26:56] should probably be something that's like
+[00:26:58] a little little flowy right something
+[00:27:01] that can turn into lots of different
+[00:27:02] things and yeah there's something almost
+[00:27:06] alive to it laa says this one of the's
+[00:27:09] contemporaries like all the way like far
+[00:27:11] far away they're not talking to each
+[00:27:13] other at all nobody nobody in East Asia
+[00:27:16] is going to be talking to anybody here
+[00:27:18] in Asia Minor for a long long time but
+[00:27:21] laa saying the same sorts of things
+[00:27:23] about like the da is like it's it's in
+[00:27:25] the movement of water right yeah Bruce
+[00:27:28] Lee talks about this too be like water
+[00:27:30] yeah um I'm assuming I'm assuming like
+[00:27:33] they feel thirst and The Sensation of
+[00:27:35] thirst is like the strongest like you
+[00:27:38] just want water so badly yeah it's
+[00:27:40] really intense more intense than hunger
+[00:27:43] too yeah and if you don't get it
+[00:27:47] you yeah you cease to exist as a person
+[00:27:49] right like you die humans are now we
+[00:27:51] know what is the it's like 70% like a a
+[00:27:54] big like we a lot of water so enough
+[00:27:57] that like you don't want to go inside a
+[00:27:58] microwave it's all over the it's all
+[00:28:01] over the planet and it's also it's not
+[00:28:03] just that it acts Alive Life happens
+[00:28:05] where there's
+[00:28:07] moisture and it doesn't happen like
+[00:28:09] where there isn't
+[00:28:15] moisture and we see like it's one of
+[00:28:15] very few substances where we see all
+[00:28:18] three of its phases in kind of like the
+[00:28:21] normal everyday lives of humans you go
+[00:28:24] up to the top of the mountain ah there's
+[00:28:25] solid water we can it's ice right you go
+[00:28:28] down to the sea oh it's liquid you boil
+[00:28:31] a pot of
+[00:28:32] water you see it turn into a
+[00:28:35] gas yeah okay all right I see where
+[00:28:39] you're coming from he's got reasons here
+[00:28:43] it's not
+[00:28:49] just because the Oracle said so it's not
+[00:28:49] just because I ate that plant and I had
+[00:28:52] a vision and that's what the gods told
+[00:28:56] me he's got some reasons
+[00:28:58] how plausible is this explanation
+[00:29:01] here for the time really good for the
+[00:29:04] time remarkable maybe
+[00:29:05] yeah everything's water and we're like
+[00:29:08] well not everything but a lot a lot is
+[00:29:10] yeah you're right a lot is a
+[00:29:11] surprisingly large amount is
+[00:29:14] water is it the fundamental Arc is it
+[00:29:16] the fundamental organizing principle of
+[00:29:19] all
+[00:29:20] things like
+[00:29:22] biolog biologically perhaps yeah the sun
+[00:29:26] and the Stars water fire
+[00:29:35] maybe is fire
+[00:29:35] water no I'm not sure exactly how HP
+[00:29:39] thees was to this but I don't know have
+[00:29:40] you ever like what is a fire all the
+[00:29:43] Chemists in the room what's yeah okay
+[00:29:46] combustion yeah there we
+[00:29:52] go yeah fire is hot and as far as the
+[00:29:52] chemist are concerned it's combustion
+[00:29:54] and what are the two products of every
+[00:29:55] complete combustion oxygen no carbon
+[00:29:58] dioxide it eats oxygen and it produces
+[00:30:00] carbon dioxide and water water anytime
+[00:30:03] you make a fire like water is being
+[00:30:05] produced so I don't know if thy knew
+[00:30:07] that in fact fire seems like it's a
+[00:30:08] weird outlier for him in trying to
+[00:30:10] explain everything but maybe the tools
+[00:30:13] might have been there for him this kind
+[00:30:15] of gets us into some territory where
+[00:30:16] we're like we're not sure exactly what
+[00:30:18] thy said or how he would have responded
+[00:30:19] to our question about like what do you
+[00:30:20] do about fire there bro like have you
+[00:30:23] done this experiment do you know that
+[00:30:24] fire produces water that's really really
+[00:30:25] interesting folks won't know that
+[00:30:27] combustion is turning a hydrocarbon by
+[00:30:31] combining it with oxygen into carbon
+[00:30:32] dioxide and water they're not going to
+[00:30:33] know that for a long long time there's
+[00:30:35] going to be a whole wacky flist Theory
+[00:30:37] before we can get to that theory of
+[00:30:40] oxidation but
+[00:30:42] um he's articulating a fundamental
+[00:30:45] organizing principle and he's reducing
+[00:30:47] it to just one thing one material thing
+[00:30:51] if we recognize that everything is made
+[00:30:52] out of water then the world will be
+[00:30:55] predictable
+[00:30:58] it will be wet and let's you know it'll
+[00:31:00] be
+[00:31:01] moist and the world is
+[00:31:09] moist in fact when we look for habitable
+[00:31:09] planets what's the one thing we're
+[00:31:10] always looking for is there water yeah
+[00:31:12] all
+[00:31:18] right that's
+[00:31:18] thees remarkable for his time remarkable
+[00:31:21] for his time is a very polite way of
+[00:31:23] saying stupid though
+[00:31:26] right or uninterested to us today what
+[00:31:29] do you think about this project to try
+[00:31:31] to figure out one thing that everything
+[00:31:34] is made of like does that even seem
+[00:31:36] plausible is that like an oldfashioned
+[00:31:38] idea or are we still thinking like is
+[00:31:40] this question like what's everything
+[00:31:42] made of is this still a question that
+[00:31:44] resonates for us and do we still try to
+[00:31:46] come up with like just one thing yeah I
+[00:31:48] mean you kind of look at these like
+[00:31:51] theist before Adam like were discovered
+[00:31:55] yeah and we'll study the atomist they're
+[00:31:58] got another 100 or so years but yeah and
+[00:32:01] so just the fact that they're trying to
+[00:32:03] find like one building block is
+[00:32:04] interesting in of itself because we
+[00:32:06] didn't find
+[00:32:08] out and here's another interesting thing
+[00:32:11] here the is not an atomist in fact none
+[00:32:14] of the Myans were atomists just yet so
+[00:32:16] when I talk about a fundamental thing
+[00:32:17] and we we think in the terms of building
+[00:32:19] blocks that's not really quite how
+[00:32:21] they're thinking they're not thinking of
+[00:32:23] like water molecules as Legos that we
+[00:32:25] build everything like the Legos that the
+[00:32:27] world has built for
+[00:32:28] it's water is still it's a continuous
+[00:32:30] substance for thees the same way that it
+[00:32:32] appears to all like I
+[00:32:34] don't when you drink a glass of water
+[00:32:36] are
+[00:32:38] you usually thinking
+[00:32:41] about the billions and billions of
+[00:32:44] molecules rolling around each other or
+[00:32:46] is it it's just a it's just a wet
+[00:32:47] continuous
+[00:32:49] substance how do you think of
+[00:32:52] water and I'm not talking about like oh
+[00:32:54] well when I really think about it like
+[00:32:56] just like your naive impression of water
+[00:32:59] is it made of atoms is it
+[00:33:05] continuous it's just a thing it's just
+[00:33:05] like one thing I mean if you have a
+[00:33:08] glass of water like I have a glass a lot
+[00:33:10] of water yeah I have some Waters no
+[00:33:13] nobody says that I have a
+[00:33:15] water I have a beer I have many beers
+[00:33:19] but many beers is not like the glass of
+[00:33:22] it's not the glass of beer it's like one
+[00:33:24] beer two beer many beers right yeah all
+[00:33:27] right
+[00:33:32] that's our friend
+[00:33:32] thy
+[00:33:33] anaximander is one of his younger
+[00:33:36] overlapping
+[00:33:38] contemporaries and a Max
+[00:33:41] anaximander like philes before him did
+[00:33:43] some really impressive stuff that we
+[00:33:45] typically don't talk about in terms of
+[00:33:47] philosophical contributions but he was a
+[00:33:49] wise guy and like really impressive he
+[00:33:51] did an awful lot of like really big
+[00:33:52] stuff in Geometry if you get into the
+[00:33:55] history of geometry especially history
+[00:33:57] of geometry anaximander is a really big
+[00:33:59] figure he um whereas ph's predicted a
+[00:34:02] solar eclipse anaximander determines
+[00:34:04] exactly when the Vernal and ainal
+[00:34:07] equinoxes are that's actually a really
+[00:34:09] difficult thing to do it's relatively
+[00:34:11] easy to figure out when the summer and
+[00:34:12] winter solstices are you just kind of
+[00:34:15] put a stick in the
+[00:34:20] ground called a no a
+[00:34:20] gomon and when the Sun is up it casts a
+[00:34:23] shadow and as the sun moves the shadow
+[00:34:26] gets longer and shorter and the shadow
+[00:34:29] moves and all you got to do is kind of
+[00:34:31] pay attention to those shadows and at
+[00:34:33] noon is when the shadow is going to be
+[00:34:35] the shortest
+[00:34:38] and at the let me see if make sure I get
+[00:34:41] this right yes at the um summer solstice
+[00:34:45] it's going to be the shortest of the
+[00:34:46] shortest like the shortest noon time
+[00:34:48] Shadow and at the um winter solstice
+[00:34:52] it's the longest noon time Shadow
+[00:34:54] relatively easy to figure out exactly
+[00:34:55] which day is the longest and the
+[00:34:57] shortest day of the year you got to do
+[00:34:59] this plus a lot of really fancy geometry
+[00:35:02] to figure out which are the days where
+[00:35:04] the sun where the the day and the night
+[00:35:07] are exactly equal and I know you might
+[00:35:08] be thinking to yourself like how hard is
+[00:35:10] it to figure out which like when is like
+[00:35:13] the night exactly the same length as the
+[00:35:14] day you just you just time it on your
+[00:35:17] stopwatch
+[00:35:19] right no not not 600 BCE you couldn't
+[00:35:23] measuring time is not a thing that's
+[00:35:25] going to happen for a very very long
+[00:35:27] time as a matter of fact it's like not
+[00:35:29] until like well into the modern era are
+[00:35:30] we going to have reliable standards of
+[00:35:32] time for scientists to use so this is a
+[00:35:35] like there's a whole lot of remarkable
+[00:35:36] Ingenuity going on with these folks as
+[00:35:38] they're putting into practice this idea
+[00:35:40] of like finding an arcade moving from
+[00:35:42] Mythos to logos we're going to figure
+[00:35:44] the world out we believe that it's
+[00:35:46] understandable we believe that it's
+[00:35:47] predictable we believe that it's not
+[00:35:49] just a big mystery and we're at the wind
+[00:35:50] of the Gods for an ax amander Everything
+[00:35:53] is Everything is Everything is
+[00:36:06] Aon the infinite perhaps yeah that's
+[00:36:06] that's so yeah Welcome to our how many
+[00:36:11] do we have here how many words have we
+[00:36:13] racked up where I'm kind of like we're
+[00:36:15] not sure exactly what it means it's a
+[00:36:17] mushy term we had well philosophy that's
+[00:36:19] the first one
+[00:36:26] right what the heck is that and then uh
+[00:36:26] Sophia itself wisdom was something that
+[00:36:29] we were like yeah not we can kind of
+[00:36:31] sort of sketch out but I don't know if I
+[00:36:33] know exactly what it is logos gets
+[00:36:35] tossed into the mix
+[00:36:37] today um
+[00:36:50] Pon which sometimes folks will say as
+[00:36:50] the
+[00:36:58] infinite literally
+[00:36:58] indefinite I think is maybe
+[00:37:11] unlimited and it comes from like we can
+[00:37:11] break it down into its its eological
+[00:37:12] parts here we've got a alpha privative
+[00:37:15] ah like um like atheist or asexual or um
+[00:37:22] you get the idea right like that that
+[00:37:24] privative a prefix and then pyron which
+[00:37:27] means a limit or a boundary if you think
+[00:37:30] of um what do you call what do you call
+[00:37:34] the if you trace the outside edge of a
+[00:37:37] circle what do we call that perimeter
+[00:37:40] perimeter right yeah not just a circle
+[00:37:42] any yeah any shape the outside if we
+[00:37:44] trace the outside we call it the
+[00:37:45] perimeter yes we do call it the
+[00:37:46] circumference as well the circumference
+[00:37:48] is the length of the perimeter right
+[00:37:53] okay and also the circum circumference
+[00:37:55] isn't yeah it's not anywhere in the word
+[00:37:58] paron but perimeter right Paras is a
+[00:38:01] limit a
+[00:38:03] boundary Everything is Everything is
+[00:38:07] Everything is the
+[00:38:10] infinite infinite everything is the
+[00:38:13] unlimited that this is the I see where
+[00:38:15] this is coming from here
+[00:38:18] the stuff that everything is made out of
+[00:38:21] the arcade the fundamental organizing
+[00:38:23] principle
+[00:38:24] is this unlimited stuff
+[00:38:28] unformed matter right unlimited matter
+[00:38:31] perhaps we might think of it it's it's
+[00:38:33] out of the
+[00:38:35] indefinite things are we put boundaries
+[00:38:38] around them you think of it like
+[00:38:40] this first there was
+[00:38:43] this indefinite stuff then somebody took
+[00:38:48] a little corner of it out and said like
+[00:38:50] here I'll put a boundary around this now
+[00:38:53] it's
+[00:38:55] a thing yeah it's a Square thing yeah
+[00:38:58] it's a square it becomes it only becomes
+[00:39:00] a thing when we put some bound do you
+[00:39:02] know any things that don't have
+[00:39:09] limits this is a thing does it have
+[00:39:09] limits yeah like right around there like
+[00:39:13] that yeah there's liit it's got a
+[00:39:14] boundary
+[00:39:21] right the unlimited the unlimited what a
+[00:39:21] weird idea
+[00:39:32] how about oh I think like mathematical
+[00:39:32] Infinity that seems to not be quite what
+[00:39:34] he means just yet we'll talk in a little
+[00:39:37] bit about like why I think that might
+[00:39:39] not be the direction that he's going in
+[00:39:42] some of it has to do with the fact that
+[00:39:43] the milesians are usually regarded as
+[00:39:45] kind of all sharing some certain
+[00:39:47] assumptions one of the big assumptions
+[00:39:48] that the mesan all shared was there's
+[00:39:51] one AR there's a fundament there's like
+[00:39:54] one single AR this is the reason why
+[00:39:57] think of them as
+[00:40:06] monists they are monists because they
+[00:40:06] think that there is one fundamental
+[00:40:08] organizing principle for thees it's
+[00:40:10] water for anaximander it's the
+[00:40:13] Aon the indefinite or the
+[00:40:15] unlimited interesting thing here can you
+[00:40:18] see the
+[00:40:25] Aon can you taste it can you touch
+[00:40:25] it I don't think so there's a there's a
+[00:40:28] kind of a weirdness to this
+[00:40:31] idea I'm not sure if it's the water is
+[00:40:34] like a very tangible definite thing
+[00:40:36] right Pon by its Nature by definition by
+[00:40:43] definition by the by definition it's
+[00:40:46] indefinite sounds about right can you
+[00:40:48] know the
+[00:40:50] indefinite describe the indefinite to me
+[00:40:54] Define the indefinite
+[00:40:58] can't be done right defined by a lack of
+[00:41:00] definition defined by lack of
+[00:41:02] definition but then I just defined it
+[00:41:04] now didn't I how indefinite could it
+[00:41:06] possibly
+[00:41:08] be well it's um it's a tological
+[00:41:11] definition so it's not that helpful
+[00:41:13] anyway it's not what anyway it's not
+[00:41:16] helpful that's a tological
+[00:41:18] definition just using the words in a
+[00:41:20] different order why don't you pass the
+[00:41:22] microphone
+[00:41:28] over so just one more time for the folks
+[00:41:28] at home so it's okay to define the
+[00:41:32] indefinite as
+[00:41:35] undefinable yes because it's tological
+[00:41:37] what do you mean by tological for those
+[00:41:39] who for whom that might be a new word um
+[00:41:43] when you use a word to Define itself or
+[00:41:46] like um like a like an equivalence or
+[00:41:49] like a mathematical identity yeah you
+[00:41:51] you don't really progress any
+[00:41:54] understanding of the subject by like
+[00:41:56] saying two equals two right I mean it's
+[00:41:58] a true statement but it doesn't mean
+[00:42:00] anything but what about 2al 1 plus 1 is
+[00:42:02] that a topology as well it's it's a more
+[00:42:05] meaningful tautology but it's also a
+[00:42:08] mathematical statement yeah in logic
+[00:42:10] usually we talk about toies as things
+[00:42:12] that are necessarily true oh we don't
+[00:42:14] even need to know what the terms mean we
+[00:42:15] can just analyze its structure and we'll
+[00:42:16] know that it's Tolus so uh yeah all
+[00:42:19] toies are to there's a nice XKCD comic
+[00:42:22] the first rule of toy club is the first
+[00:42:24] rule of toy club um
+[00:42:28] typically we use it as a kind of a oh
+[00:42:30] that's an uninteresting truth when we
+[00:42:31] talk about totalities some of them are a
+[00:42:33] little more interesting so what do we
+[00:42:35] think of if it's true that we're going
+[00:42:36] to say the indefinite is definable as
+[00:42:43] undefined is that an interesting
+[00:42:43] toy I would say it's philosophically
+[00:42:46] interesting but it doesn't get us very
+[00:42:48] far on its
+[00:42:50] own why is it oh I think you just gave
+[00:42:53] like a backhanded compliment to
+[00:42:55] philosophy yeah it's it's good for
+[00:42:58] philosophy but not really interesting
+[00:42:59] all by itself so what do you what do you
+[00:43:01] mean by this if if you don't mind I I'll
+[00:43:03] keep pressing because this is this is
+[00:43:04] fun um so uh everybody okay over there
+[00:43:10] had like a rubber band blow up all right
+[00:43:13] so um what makes it philosophically
+[00:43:16] interesting then if we if we have to
+[00:43:18] like Jin up some form like it's not
+[00:43:20] genuinely interesting only
+[00:43:22] philosophically interesting but if I was
+[00:43:24] interested in philosophical things say
+[00:43:26] if I was a philosopher or an aspiring
+[00:43:29] philosopher or just somebody in a
+[00:43:30] philosophy
+[00:43:33] class what's interesting about saying
+[00:43:35] that the indefinite is definable as
+[00:43:44] undefined is it because it
+[00:43:44] seems mysterious mysterious right
+[00:43:48] possibly self-contradictory
+[00:43:55] that's a cool little moment because it
+[00:43:55] notice what happen it sucks you in right
+[00:43:57] like there's a kind of you're like
+[00:44:00] hearing da says everything's water all
+[00:44:01] right I get it and then I like did you
+[00:44:04] feel like something pull that's like a
+[00:44:07] metaphor did you feel something pull
+[00:44:09] when we move from thees to
+[00:44:11] anaximander everything's water why CU
+[00:44:13] I'm explaining you're like all right I
+[00:44:15] see where he's coming from then animator
+[00:44:16] says the Aaron is the all of these
+[00:44:18] things it's defined as the fundamental
+[00:44:22] arcade the order of all things is that
+[00:44:26] it's undefinable people suddenly we're
+[00:44:28] just like o that's a that's a riddle you
+[00:44:30] have to pick it up and kind of look at
+[00:44:31] it a little bit you don't just walk by
+[00:44:33] and be like yeah that's St everything's
+[00:44:35] water now we get this thing that's a
+[00:44:37] puzzle when we get to heraclitis we'll
+[00:44:40] get like hella puzzles he that guy is
+[00:44:41] like Mr
+[00:44:43] puzzles anaxander everything's a payon
+[00:44:46] an aemes everything is air oh what a
+[00:44:51] disappointing step backwards
+[00:44:59] one of the things that anemones if we're
+[00:44:59] going to include him in here is is
+[00:45:01] adding to the conversation is now we've
+[00:45:03] got a mechanism it's not just that like
+[00:45:06] ah water can turn into everything like
+[00:45:08] Thy says anxon says it does it by this
+[00:45:11] process by compression and rare faction
+[00:45:13] when you compress
+[00:45:15] air it turns into water compress it even
+[00:45:17] more it turns into stone or Earth ice if
+[00:45:22] you take air and you rarify it you kind
+[00:45:24] of stretch it out that's when it turns
+[00:45:26] into fire and suddenly actually if we're
+[00:45:28] thinking in atomistic terms this is
+[00:45:31] pretty close to our idea of phase
+[00:45:32] changes today right compression rare
+[00:45:35] faction with some additional things like
+[00:45:37] strange things that are happening
+[00:45:38] between solid and liquid it's not always
+[00:45:40] like ice in fact is a a great example of
+[00:45:42] like how anemones might have thought he
+[00:45:44] was on the right track but was precisely
+[00:45:46] wrong in fact is that when you go from
+[00:45:49] are we all familiar with this liquid
+[00:45:50] water to solid water like usually the
+[00:45:52] phase change you actually have to expand
+[00:45:54] a little bit to turn from water to ice
+[00:45:55] this is why ice floats that didn't
+[00:45:57] happen our oceans would be mostly Frozen
+[00:46:00] um so everything's air and there's this
+[00:46:02] process of compression raction and
+[00:46:04] that's kind of close to our idea today
+[00:46:07] except that we still don't have an idea
+[00:46:09] of atoms
+[00:46:10] yet all these mions are monus and they
+[00:46:13] tend to be thought of as material
+[00:46:26] matter it's some kind of material
+[00:46:26] principle
+[00:46:28] that is the fundamental arcade that's
+[00:46:30] the fundamental organizing principle of
+[00:46:31] all things thees it's water anx it's air
+[00:46:41] anaximander is it material it could be
+[00:46:41] it could be and it seems to be this is
+[00:46:43] kind of like how he's thinking of it as
+[00:46:45] a formless formless matter if that ever
+[00:46:48] even makes sense that's you know it's
+[00:46:50] defined as the indefinite that's a
+[00:46:51] little puzzle and a riddle to kind of
+[00:46:53] like think about while you're on the
+[00:46:54] toilet another one to kind of like mull
+[00:46:57] over is this question of um is it
+[00:47:00] material
+[00:47:03] is unformed matter is it matter is that
+[00:47:07] is that like a sensible idea at all
+[00:47:09] matter with no form at
+[00:47:11] all matter before form matter before it
+[00:47:15] has form can you even have unformed
+[00:47:17] matter we'll we'll we'll hit that one
+[00:47:20] head on when we get to Aristotle this
+[00:47:22] question about what is the relationship
+[00:47:23] between matter and form or material and
+[00:47:25] form um that's our time no that's not
+[00:47:28] our
+[00:47:29] time Tuesday Thursday classes go
+[00:47:32] longer there's just a lot of people
+[00:47:35] talking outside okay for a second there
+[00:47:37] I was like I'm way
+[00:47:45] behind this is the Mion do we understand
+[00:47:45] why people usually refer to them as
+[00:47:46] material
+[00:47:48] monists what's the monus part mean one
+[00:47:51] principle just one yeah one RK yeah and
+[00:47:55] what's the material part
+[00:47:57] it's matter it's all material it's all
+[00:48:00] all matter and if I asked like a short
+[00:48:03] essay question to explain like tell me
+[00:48:06] why it is that an ax amander is maybe
+[00:48:09] like a questionable fit for the ter for
+[00:48:12] the label of material monist do you
+[00:48:14] think you could explain like why this is
+[00:48:16] dicey and possibly why I would like why
+[00:48:19] somebody might go either way like say
+[00:48:22] like actually I don't think an aand
+[00:48:24] should count as a material monus or I
+[00:48:25] think that he should
+[00:48:33] you could do that yeah maybe think about
+[00:48:33] it a little more that's a that's totally
+[00:48:35] the kind of exam question that I would
+[00:48:37] ask yeah
+[00:48:41] yes
+[00:48:43] F how he is a material monist yeah so in
+[00:48:46] order for him to do we get do we get why
+[00:48:48] he's a
+[00:48:50] monist yeah everything is like
+[00:48:52] everything is if the way that you finish
+[00:48:54] that sentence is like to talk about one
+[00:48:55] thing you're going to be a monus
+[00:49:00] why is he material is that the part
+[00:49:00] that's sticky for
+[00:49:08] you one thing the one thing is yeah it's
+[00:49:08] the Aeron right that which is without
+[00:49:09] peras the that which was that that which
+[00:49:12] is without
+[00:49:14] limit and we've got to think of that in
+[00:49:16] a way where we're thinking of like
+[00:49:18] that's stuff it's the stuff that reality
+[00:49:21] is made out
+[00:49:22] of fundamentally all of the reality is
+[00:49:25] that stuff
+[00:49:27] but we're talking about it in its
+[00:49:29] completely
+[00:49:31] unformed not yet anything
+[00:49:35] stuffiness and it's material
+[00:49:38] stuff if this is a confusing idea for
+[00:49:41] you you're not necessarily alone there
+[00:49:43] are plenty of philosophers and like I
+[00:49:45] said when we get to Aristotle Aristotle
+[00:49:46] will be like that don't make sense at
+[00:49:48] all like how could there be stuff like
+[00:49:50] how could there be stuff without form
+[00:49:52] it's got to have some form even if it's
+[00:49:54] like a Blobby form yeah
+[00:49:57] something that helped me kind of sort of
+[00:49:59] Mak sense of that thinking of like
+[00:50:01] algebra oras uh phes
+[00:50:05] and can we can we pass you a
+[00:50:11] microphone thanks so we're thinking of
+[00:50:11] it we should perhaps think of it like
+[00:50:13] algebra like a mathematical Infinity
+[00:50:15] kind well uh not so much that but um
+[00:50:18] whereas the other two guys would use an
+[00:50:20] actual number uh and ax amander was just
+[00:50:23] saying X instead of five or two
+[00:50:27] okay so yeah everything is so we might
+[00:50:29] think everything is made of fives which
+[00:50:31] is like what about the what about one
+[00:50:33] but like yeah we could say something
+[00:50:34] everything is made of ones everything is
+[00:50:36] made of twos and then it's like an ax
+[00:50:38] Commander saying everything is
+[00:50:40] number yeah which we might say one of
+[00:50:44] the things that we might identify here
+[00:50:45] is that the confusion might be because
+[00:50:47] I'm
+[00:50:49] thinking of material and
+[00:50:54] abstraction as somehow like incompatible
+[00:50:57] that there is a there's a move towards
+[00:50:59] the abstract for an aximand and this is
+[00:51:01] like one of the ways where we might kind
+[00:51:03] of Be Like O something weird going on
+[00:51:04] there something distinctly philosophical
+[00:51:06] is going on there these look like
+[00:51:08] they're maybe Proto
+[00:51:10] scientific and this one looks maybe
+[00:51:13] Proto philosophical if not genuinely
+[00:51:15] philosophical and one of the things we
+[00:51:17] got to keep in mind here is that like
+[00:51:18] there's no division between the two yet
+[00:51:21] there is like science is being born and
+[00:51:23] it won't really come into its own until
+[00:51:24] I don't know what 1500s bacon somebody
+[00:51:26] like that like we won't science won't
+[00:51:28] fully hit its stride no one's going to
+[00:51:29] use the word scientist until like the
+[00:51:32] late
+[00:51:33] 1800s in fact science as we know today
+[00:51:36] Natural Science was known for the
+[00:51:38] longest time and at this time as natural
+[00:51:40] philosophy so the two are not quite
+[00:51:42] distinct but we can already see like two
+[00:51:45] differing trajectories here like a
+[00:51:47] movement towards the concrete as an arc
+[00:51:51] of the
+[00:51:52] cosmos some kind of concrete material
+[00:51:55] stuff and here we have
+[00:51:58] an abstract sense of materiality maybe
+[00:52:00] like the abstraction of material maybe
+[00:52:02] this is what the material of matter in
+[00:52:06] its most abstract form is this this
+[00:52:08] might be what he's thinking of so that
+[00:52:10] might I don't know does that help kind
+[00:52:12] of clear it up it's the abstract form of
+[00:52:15] formless matter ah now we're back
+[00:52:17] into like little paradoxes again yeah uh
+[00:52:20] the other thing that I wanted to add was
+[00:52:22] kind of about uh where anex an ax
+[00:52:25] amander was coming from and airon I
+[00:52:27] don't know how to compare Greece of this
+[00:52:31] time frame with China of this time frame
+[00:52:33] but I think there's some really
+[00:52:34] interesting similarities between what
+[00:52:37] he's saying in Greece and what La is
+[00:52:39] saying in China yeah uh the way that
+[00:52:42] cannot be named is not the true way yes
+[00:52:45] and later cohens um I
+[00:52:47] think part of the one of the things
+[00:52:51] about Aon is the fact that its
+[00:52:54] definition contradicts itself
+[00:52:57] illustrates a lot of what Aeron is that
+[00:53:02] a pyron is what it's inherently
+[00:53:04] contradictory like contradiction comes
+[00:53:06] along with it we're getting shades of
+[00:53:08] heraclitis already and I want to like I
+[00:53:11] If there's a reason why I'm not
+[00:53:12] indulging this thought process right now
+[00:53:15] it's because we're going to hit it in a
+[00:53:16] really really big way at our next
+[00:53:18] meeting with another guy who Embraces
+[00:53:20] that part of the reason why I'm not I'm
+[00:53:22] kind of like I'm not sure exactly what
+[00:53:24] an ax amander would have said
+[00:53:27] about this is there something inherently
+[00:53:29] self-contradictory is there something
+[00:53:30] inherently paradoxical about the idea of
+[00:53:33] a Pon
+[00:53:35] um it's because we only have like a
+[00:53:37] couple little fragments we don't have a
+[00:53:39] whole lot from anaximander most of it's
+[00:53:42] second hand um there's a nice little
+[00:53:44] quote here that adds one more thing that
+[00:53:46] anaxander was able to add into the
+[00:53:48] conversation um and it's the only
+[00:53:51] surviving fragment that we have you had
+[00:53:53] a question though yeah yeah have you
+[00:53:55] considered not actually fully grasping
+[00:53:58] the concept of infity have I ever
+[00:54:00] considered anaximander not fully
+[00:54:02] grasping the concept of infinity
+[00:54:21] at oh
+[00:54:21] yes anex yeah thaty no say it say it an
+[00:54:27] anemones one more time
+[00:54:30] an close you much closer
+[00:54:34] anemones I cannot say let's try it all
+[00:54:37] together one and it's anemones one two
+[00:54:50] three that's great um it's worth it to
+[00:54:50] practice it to say the word so the
+[00:54:52] question all your question was is it
+[00:54:54] possible that he's not understanding
+[00:54:56] fully understanding the concept of a
+[00:54:59] Pon
+[00:55:01] um I wouldn't say that and for a couple
+[00:55:04] of reasons one I'm not sure if I fully
+[00:55:07] understand the concept of Aaron so I
+[00:55:08] don't know if I'm in a position to say
+[00:55:10] who is and who
+[00:55:11] isn't a little Socratic move right there
+[00:55:15] another reason is because I'm not sure
+[00:55:16] exactly what anaximander thought of the
+[00:55:18] appon because we only get a few
+[00:55:19] surviving fragments and second and third
+[00:55:21] hand accounts of what it is that he said
+[00:55:23] so I can't say that's a that's a really
+[00:55:25] really tough question answer um has he
+[00:55:28] introduced an idea that inherently like
+[00:55:31] demands to be picked up and examined and
+[00:55:33] kind of like played with a little bit I
+[00:55:35] think yeah definitely
+[00:55:49] that we can do interesting little
+[00:55:49] geometrical Pro projections too to think
+[00:55:51] about this the surface of the Earth is
+[00:55:52] infinite like well what do you mean like
+[00:55:54] well if you just like pick a direction
+[00:55:56] and walk you'll never get to the end
+[00:55:58] it's like complet there there's no Paras
+[00:56:00] you'll not encounter anything we're like
+[00:56:02] but there's a surface area right there's
+[00:56:04] definitely some limit and like oh you
+[00:56:06] have to think at a higher Dimension
+[00:56:08] there and so maybe this is like the
+[00:56:10] direction that we go when we start
+[00:56:11] thinking about the universe as being
+[00:56:12] infinite as well
+[00:56:14] um obviously though still a concept
+[00:56:18] that's rattling around in our
+[00:56:21] philosophical Consciousness right we
+[00:56:22] still wonder whether or not the universe
+[00:56:24] is infinite and how to think about
+[00:56:28] that one of the other things that
+[00:56:29] anaximander added to this conversation
+[00:56:32] was this idea and this is ah right fall
+[00:56:35] started a couple of times there and this
+[00:56:36] is the content of the only surviving
+[00:56:39] fragment that we're pretty sure like
+[00:56:40] came from him and it comes by way of
+[00:56:42] simplicius in the fifth century um it
+[00:56:51] says when things have their origin there
+[00:56:51] their destruction happens as it is
+[00:56:54] ordained according to the the
+[00:56:57] debt for they give Justice and
+[00:56:59] compensation to one another for their
+[00:57:01] Injustice according to the ordering of
+[00:57:04] time what he's saying here is when
+[00:57:07] things come from the
+[00:57:14] appon there's a debt to be paid how do
+[00:57:14] we pay that
+[00:57:15] debt going back to it got to put it back
+[00:57:18] right it's got to go back to the appon
+[00:57:21] things
+[00:57:22] die things that come out of things that
+[00:57:24] come into form
+[00:57:27] things that come into being also pass
+[00:57:30] away they Decay there's destruction
+[00:57:32] there's creation and there's destruction
+[00:57:35] and that creation and destruction is
+[00:57:37] this coming out of and going back into
+[00:57:40] the Aeron the indefinite the
+[00:57:44] infinite and that's
+[00:57:48] Justice we have that's a concept that
+[00:57:50] hasn't made an appearance yet at all
+[00:57:52] right that somehow Justice is involved
+[00:57:55] this there really sense of justice and
+[00:57:57] he says katat cron according to the debt
+[00:57:59] it's not he's not talking about Justice
+[00:58:01] itself like the personified Justice and
+[00:58:03] the word that like Plato is going to
+[00:58:04] pick up when he talks about Justice in
+[00:58:06] the in the Republic is DK so we have
+[00:58:09] according to crayon according to the
+[00:58:11] debt some maybe we need some scare
+[00:58:13] quotes around this but something looking
+[00:58:15] like justice has worked into the
+[00:58:18] conversation now as
+[00:58:40] yes yes right right the question in case
+[00:58:40] I didn't get picked up on the microphone
+[00:58:41] is how can we say that the indefinite is
+[00:58:43] in fact unlimited if things can come
+[00:58:45] into and out of
+[00:58:47] it same as we might say like if the
+[00:58:50] universe is
+[00:58:57] infinite what's outside of the
+[00:58:57] universe but then it's not infinite
+[00:58:59] right then there's a boundary there's a
+[00:59:01] boundary between this universe and
+[00:59:02] Another Universe we might say there's no
+[00:59:05] it there's it doesn't make sense but
+[00:59:07] we're kind of stuck with this idea of
+[00:59:08] coming into and out of the infinite
+[00:59:10] right or the indefinite and one way of
+[00:59:12] thinking about it is that it's not that
+[00:59:14] thinking about it as a physical movement
+[00:59:15] into and out of might be a little bit of
+[00:59:18] a metaphor and shouldn't be taken
+[00:59:21] literally that it's more like there's
+[00:59:24] indefiniteness and then like we form
+[00:59:26] things out of it and then we destroy
+[00:59:28] them when you destroy
+[00:59:29] something kind of like when a person
+[00:59:31] dies right when they return to the
+[00:59:33] infinite did they go
+[00:59:37] somewhere is it like a change of
+[00:59:39] location that happens when you
+[00:59:47] die before you were infinite then you
+[00:59:47] became a particular finite thing and
+[00:59:51] then you died and went back to the
+[00:59:54] infinite no longer ref
+[00:59:56] we had shades of heraclitis before we're
+[00:59:58] getting shades of Parmenides now so like
+[01:00:01] I'm going to table this because we're
+[01:00:03] dealing with fragmentary comments and
+[01:00:05] we're spinning the next couple of steps
+[01:00:06] already out of them good you guys are
+[01:00:08] you guys are good like you're you're
+[01:00:09] making approximately 100 Years of
+[01:00:11] philosophical progress in one hour I
+[01:00:13] like
+[01:00:20] it okay got to get at least one more guy
+[01:00:20] on the table and he is Pythagoras
+[01:00:23] Pythagoras and the pythagoreans
+[01:00:34] Pythagoras has rumored to have studied
+[01:00:34] with
+[01:00:36] anaximander and part of that is because
+[01:00:38] he grew up in Samos here a little island
+[01:00:42] just off the coast of cre and then
+[01:00:44] eventually
+[01:00:51] moved all the way over here to
+[01:00:51] croon part of the reason why I moved
+[01:00:53] there was because he had founded a
+[01:00:57] religion a cult a cult a cult he had
+[01:01:01] founded a cult the Pythagorean cult
+[01:01:03] which was kind of like a religion kind
+[01:01:05] of like a bunch of other stuff like
+[01:01:07] we'll see some stuff with Pythagoras
+[01:01:09] where we're like this seems like a
+[01:01:10] movement right back into the Mythos man
+[01:01:12] like the next philosopher is a cult
+[01:01:14] leader give me a break but like it's a
+[01:01:16] cult of mathematics which is a weird
+[01:01:19] cult right you like it's not what you
+[01:01:21] usually think of when you think of a
+[01:01:22] cult so Pythagoras and the and they were
+[01:01:26] like they were not very popular like
+[01:01:27] most Cults are like the other folks
+[01:01:29] around them are kind of like weirdos and
+[01:01:32] they go to Croton mostly to escape
+[01:01:35] persecution um so what's going on with
+[01:01:39] Pythagoras and the pythagoreans here are
+[01:01:41] some of the things that they believed in
+[01:01:44] their
+[01:01:46] Community um they believed that the soul
+[01:01:49] was Immortal and that when the body dies
+[01:01:51] the soul lives
+[01:01:53] on not the craziest thing I ever heard
+[01:02:07] um you shouldn't eat animals because
+[01:02:07] they might be a reincarnated friend or
+[01:02:11] relative they believe that you shouldn't
+[01:02:13] eat
+[01:02:14] beans they believed in gender equality
+[01:02:18] that was a really big deal at the time
+[01:02:19] like not there wasn't a whole lot of
+[01:02:21] that going on not just in Greece and
+[01:02:23] Asia Minor but like anywhere on the
+[01:02:25] planet there a whole lot of gender
+[01:02:27] equality and we can start to see how
+[01:02:29] some of these things go together right
+[01:02:31] if you think that the soul is something
+[01:02:33] that's distinct from an abstract thing
+[01:02:36] not a material thing this is like one of
+[01:02:38] the big moves that we get with
+[01:02:39] Pythagoras and pythagoreans is this huge
+[01:02:42] shift towards the abstract towards
+[01:02:44] something that is definitely not
+[01:02:45] mathematical maybe we got some hints at
+[01:02:47] it all already from anaximander but like
+[01:02:50] Pythagoras and pythagoreans are making a
+[01:02:52] huge shift away from the material and
+[01:02:54] say like no no no no you are not not
+[01:02:56] your body you are some other immaterial
+[01:02:59] thing and when your body dies that lives
+[01:03:01] on and eventually we'll be reincarnate
+[01:03:02] carnated in another body and this is why
+[01:03:04] we don't eat animals and this is perhaps
+[01:03:07] why we don't eat beans people like why
+[01:03:09] not beans and like if you eat a whole
+[01:03:12] bunch of
+[01:03:13] beans they'll start speaking through you
+[01:03:16] like there's some there's a life force
+[01:03:17] going on there this is the sort of thing
+[01:03:20] like we got got little shades of this
+[01:03:21] also with thees too thees was fascinated
+[01:03:24] with magnets and and said like ah some
+[01:03:26] kind of like interesting principle
+[01:03:28] involving water of course is going on
+[01:03:30] inside of a magnet and leads him to say
+[01:03:34] a very famous quote from thy everything
+[01:03:36] is full of
+[01:03:38] Gods Not not in the sense that there are
+[01:03:40] like little Greek gods inside the magnet
+[01:03:43] like doing stuff but that what we think
+[01:03:45] of as Gods this fundamental organizing
+[01:03:47] principle is something that's suffused
+[01:03:49] through everything and it's what makes
+[01:03:51] things move when you see something move
+[01:03:52] you're like where' that come from like
+[01:03:53] what made that happen some natural for
+[01:03:55] course something that has got to be part
+[01:03:58] of the fundamental organizing principle
+[01:04:00] all is full of gods and being of course
+[01:04:03] obviously full of
+[01:04:09] spirits that's why thanks I was trying
+[01:04:09] to be delicate about it but yeah that's
+[01:04:11] why you fart yeah so so I'm a little
+[01:04:15] that's actually not why I'm sorry just
+[01:04:16] that's actually not why you fart but
+[01:04:18] yeah right so so they didn't eat animals
+[01:04:21] because they might be reincarnated
+[01:04:22] people and then you used the second the
+[01:04:25] same breath to say that they believed in
+[01:04:27] gender equality and didn't eat beans are
+[01:04:29] those related oh yes well they believed
+[01:04:32] in Bean they believe they didn't eat
+[01:04:34] beans um hard to tell exactly why
+[01:04:36] because we just have a list of rules and
+[01:04:37] you're like where does that come from it
+[01:04:38] might just be inconsiderate to your
+[01:04:40] fellow cult members to eat beans it
+[01:04:42] might be because we think that beans are
+[01:04:44] like different than your ordinary
+[01:04:46] vegetable in that they contain a so or a
+[01:04:50] spirit an anex said that everything is
+[01:04:53] air and we might think of like air seems
+[01:04:56] like such a like an inferior principle
+[01:04:58] to even something like water like Thy
+[01:05:00] says after all water and moisture is
+[01:05:02] what gives life to everything why not
+[01:05:05] air right why not air be our principle
+[01:05:08] because it's it's breath right like it's
+[01:05:10] spiritus all through the Middle Ages
+[01:05:12] we're going to talk about the soul as
+[01:05:14] Spirit as breath and so that's yeah sure
+[01:05:18] why not with anemones as as well and we
+[01:05:20] can say the same thing about beans that
+[01:05:21] it's a sign that there's a soul in that
+[01:05:24] Bean
+[01:05:27] that it talks yeah maybe I don't know
+[01:05:29] I'm I'm trying my best to like think
+[01:05:31] like what would a Pythagorean say gender
+[01:05:33] equality is one that totally makes sense
+[01:05:35] because if you are not your body then
+[01:05:38] these presumably superficial bodily
+[01:05:41] distinctions between men and women are
+[01:05:43] not important if you're just a soul man
+[01:05:46] woman all the same kind of Soul not
+[01:05:49] everybody ends up agreeing with that but
+[01:05:51] usually it ends up not all the
+[01:05:53] pythagoreans seem to at least and gender
+[01:05:55] equality and this idea of the soul is
+[01:05:57] going to be something that's rattling
+[01:05:58] around the rest of our conversation
+[01:06:00] about Greek philosophy pagas and the
+[01:06:02] pagans are a huge influence on Plato
+[01:06:05] after Socrates dies he goes to Croton
+[01:06:07] and spends like quite a bit of time
+[01:06:09] studying with the pythagoreans and it's
+[01:06:11] it's a a big influence on his work we as
+[01:06:13] we go through it we'll point out like
+[01:06:14] there it is there's
+[01:06:21] pythagoreanism Everything is Everything
+[01:06:21] Is water Aaron air everything is
+[01:06:25] mathematical
+[01:06:27] ratios because that is the tippy top
+[01:06:30] Pinnacle that's as abstract as you get
+[01:06:33] man is mathematical
+[01:06:35] ratio and the story of how Pythagoras
+[01:06:39] discovers this and there's no telling
+[01:06:40] whether it's a true story or apocryphal
+[01:06:43] is that he was walking through um he was
+[01:06:46] walking through the village and he heard
+[01:06:47] blacksmiths banging on their anvils and
+[01:06:50] he noticed that there were like they
+[01:06:52] were playing like a little tune it was
+[01:06:53] like BK BK
+[01:07:02] and he was like that's cool and he goes
+[01:07:02] over and he looks at the anvils and he
+[01:07:05] realizes that this one that's like an
+[01:07:08] octave higher than this one is half as
+[01:07:12] big as this one and this one that's like
+[01:07:15] an
+[01:07:16] intermediary interval between this one
+[01:07:19] and this one it's an intermediary
+[01:07:21] mathematical like whole number like its
+[01:07:24] size is kind of
+[01:07:26] doing the same sort of thing as the
+[01:07:28] sound and suddenly he just there's kind
+[01:07:31] of he thinks to like and this is how
+[01:07:32] flutes work as well and he realizes that
+[01:07:36] mathematical ratio is first of all it's
+[01:07:39] how we understand the world around us
+[01:07:42] second of all it unites things like Des
+[01:07:44] like a kind of what we might think of as
+[01:07:46] a cold scientific description of like
+[01:07:48] how the world is that mathematics is
+[01:07:51] like the language of like the book of
+[01:07:53] nature this is this is what's going to
+[01:07:54] be said about it in ear modernity we'll
+[01:07:56] start thinking about math and we think
+[01:07:57] about it like that now right do we
+[01:08:01] all do physicist at least physicist seem
+[01:08:05] to think of like well what is the world
+[01:08:07] like or at least how is it describable
+[01:08:08] it's describable in terms of
+[01:08:09] mathematical ratios pagus got there
+[01:08:12] early 500s
+[01:08:14] BCE was talking about how everything was
+[01:08:16] made of mathematical ratios and not
+[01:08:20] just everything in the natural world
+[01:08:23] around us but
+[01:08:29] Beauty and ugliness can be described
+[01:08:29] this way as
+[01:08:35] well so suddenly we have this notion of
+[01:08:35] value we had something about Justice
+[01:08:37] before with anaximander this idea of
+[01:08:40] like katat Crown according to the debt
+[01:08:42] that which comes out of the Aaron's got
+[01:08:44] to go back someday um with Pythagoras we
+[01:08:47] have something more like
+[01:08:53] Beauty and also they start playing
+[01:08:53] around with this idea of
+[01:08:56] Harmony as more than just a metaphor for
+[01:08:59] how we get along with one another in a
+[01:09:06] community so Justice maybe even in a
+[01:09:06] stronger sense than the payment of debt
+[01:09:08] or in a slightly different sense than
+[01:09:09] the payment of debt Justice in the sense
+[01:09:11] of
+[01:09:13] Harmony is somehow describable by
+[01:09:15] mathematical ratio as well unspecified
+[01:09:18] exactly how we're going to flesh that
+[01:09:20] out but Beauty mathematics Justice all
+[01:09:25] part of the the same thing it's all
+[01:09:27] Harmony it's all math and Harmony is
+[01:09:29] nothing more than mathematical ratio
+[01:09:32] that's as abstract as it seems like
+[01:09:34] maybe it's as abstract as you could get
+[01:09:38] number number is pretty abstract
+[01:09:51] right quite a movement in less than 100
+[01:09:51] years
+[01:09:53] from cuz the gods were angry
+[01:09:57] to hey I think the world is describable
+[01:09:59] in mathematical
+[01:10:07] terms remarkable and done without any of
+[01:10:07] the tools like there were some
+[01:10:09] experimental things that went on here
+[01:10:11] the maybe in making some of his
+[01:10:12] predictions looked a little scientific
+[01:10:14] anaximander is credited as having made
+[01:10:16] the first scientific experiment famously
+[01:10:19] by um the late
+[01:10:22] uh scientific popularizer Carl San said
+[01:10:26] that like the very first scientific
+[01:10:27] experiment was an aximand figuring out
+[01:10:29] when the equinoxes were but something
+[01:10:33] else is going on as well and I'll kind
+[01:10:34] of draw our attention to it this is kind
+[01:10:36] of like philosophy emerging out of this
+[01:10:39] is that it's an
+[01:10:40] engagement with nothing but the tools
+[01:10:42] that we have in our minds with nothing
+[01:10:46] but mathematical
+[01:10:49] ratio rationality no accident that those
+[01:10:52] two words contain the same
+[01:10:55] Roots ratio and rationality is a Latin
+[01:11:00] root sometimes it uh in early Latin uses
+[01:11:03] of ratio and rationality what we're
+[01:11:05] talking about is math literal
+[01:11:07] mathematical ratio sometimes it takes on
+[01:11:09] the flavor of whether or not things can
+[01:11:12] talk to one another whether or not
+[01:11:13] they're speaking the same
+[01:11:15] language language ratio logos right is
+[01:11:20] language giving an account speaking
+[01:11:22] there's something about this idea of the
+[01:11:25] orderliness of
+[01:11:27] Concepts and the way that we communicate
+[01:11:29] ourselves through language not just to
+[01:11:31] ourselves but to others as
+[01:11:33] well in an orderly way so others can
+[01:11:36] understand
+[01:11:37] us and this is this New Path that's
+[01:11:39] coming out of methas and this is the
+[01:11:41] beginning of
+[01:11:42] philosophy so the story says right who
+[01:11:45] knows perhaps it started someplace else
+[01:11:46] perhaps it was laa in China perhaps it
+[01:11:48] was Pythagoras is and this is a fruitful
+[01:11:51] time all over the globe while Pythagoras
+[01:11:53] is working we got confucious doing his
+[01:11:54] thing in China we've got sadara GAA
+[01:11:57] finding Enlightenment becoming the
+[01:11:58] Buddha it's spooky there's like
+[01:12:00] something in the air you guys are
+[01:12:01] fidgeting which
+[01:12:03] means we're done is that wait wait it
+[01:12:06] was a question not a
+[01:12:09] statement any
+[01:12:11] questions yes can you go well yeah I'm
+[01:12:15] about to dismiss the whole class so yeah
+[01:12:16] totally and for future reference um you
+[01:12:19] don't ever have to ask if you need to
+[01:12:21] use the restroom that goes for you guys
+[01:12:22] at home as well just pause it and get up
+[01:12:25] and go all right talk to you guys later
+[01:12:27] have a good one uh keep your eyes peeled
+[01:12:29] for a new reading assignment although we
+[01:12:31] didn't get to xenophanes we're going to
+[01:12:33] start talking about him and heraclitus
+[01:12:35] at our next meeting
