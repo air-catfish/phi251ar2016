@@ -1,5 +1,5 @@
 ﻿{
-    "capturedAt":  "2026-12-05T12:58:52+03:00",
+    "capturedAt":  "2026-12-05T14:05:05+03:00",
     "os":  "Microsoft Windows 11 Pro",
     "osVersion":  "10.0.28000",
     "cpu":  "Intel(R) Core(TM) i3-10100F CPU @ 3.60GHz",
@@ -9,10 +9,14 @@
     "gpu":  "NVIDIA GeForce RTX 3060 Ti",
     "vramGb":  8,
     "gpuDriver":  "32.0.16.1088",
-    "diskFreeGb":  61,
+    "diskFreeGb":  50.4,
     "dotnet":  "10.0.403",
     "ollama":  "ollama version is 0.40.21",
     "ollamaModels":  [
+                         {
+                             "name":  "command-r7b:latest",
+                             "size":  "5.1 GB"
+                         },
                          {
                              "name":  "qwen3-embedding:0.6b",
                              "size":  "639 MB"
@@ -22,8 +26,16 @@
                              "size":  "5.2 GB"
                          },
                          {
+                             "name":  "llama3.1:8b",
+                             "size":  "4.9 GB"
+                         },
+                         {
                              "name":  "gemma3:4b",
                              "size":  "3.4 GB"
+                         },
+                         {
+                             "name":  "qwen3-8b-16k:latest",
+                             "size":  "5.2 GB"
                          }
                      ]
 }

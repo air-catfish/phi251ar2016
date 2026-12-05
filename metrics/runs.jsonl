@@ -2,3 +2,15 @@
 {"lecture":2,"slug":"02-xenophanes-heraclitus","model":"qwen3:8b","seconds":129.9,"exitCode":0,"noteChars":6093,"noteWords":808,"rawChars":667256,"cleanChars":60843,"savedPct":90.9,"processor":"100% GPU"}
 {"lecture":3,"slug":"03-eleatics-parmenides-zeno","model":"qwen3:8b","seconds":130.3,"exitCode":0,"noteChars":4054,"noteWords":519,"rawChars":596738,"cleanChars":59161,"savedPct":90.1,"processor":"100% GPU"}
 {"lecture":4,"slug":"04-pluralists-sophists","model":"qwen3:8b","seconds":119.8,"exitCode":0,"noteChars":4384,"noteWords":558,"rawChars":629739,"cleanChars":57101,"savedPct":90.9,"processor":"100% GPU"}
+{"lecture":1,"slug":"01-milesians-pythagoreans","model":"qwen3-8b-16k","seconds":138.4,"exitCode":0,"noteChars":4635,"noteWords":589,"rawChars":589451,"cleanChars":61609,"savedPct":89.5,"processor":"100% GPU"}
+{"lecture":2,"slug":"02-xenophanes-heraclitus","model":"qwen3-8b-16k","seconds":160.6,"exitCode":0,"noteChars":4288,"noteWords":545,"rawChars":667256,"cleanChars":60843,"savedPct":90.9,"processor":"100% GPU"}
+{"lecture":3,"slug":"03-eleatics-parmenides-zeno","model":"qwen3-8b-16k","seconds":138.8,"exitCode":0,"noteChars":5080,"noteWords":627,"rawChars":596738,"cleanChars":59161,"savedPct":90.1,"processor":"100% GPU"}
+{"lecture":4,"slug":"04-pluralists-sophists","model":"qwen3-8b-16k","seconds":138.1,"exitCode":0,"noteChars":4296,"noteWords":538,"rawChars":629739,"cleanChars":57101,"savedPct":90.9,"processor":"100% GPU"}
+{"lecture":2,"slug":"02-xenophanes-heraclitus","model":"llama3.1:8b","seconds":41.6,"exitCode":0,"noteChars":2852,"noteWords":409,"rawChars":667256,"cleanChars":60843,"savedPct":90.9,"processor":"100% GPU"}
+{"lecture":3,"slug":"03-eleatics-parmenides-zeno","model":"llama3.1:8b","seconds":33.8,"exitCode":0,"noteChars":2795,"noteWords":421,"rawChars":596738,"cleanChars":59161,"savedPct":90.1,"processor":"100% GPU"}
+{"lecture":4,"slug":"04-pluralists-sophists","model":"llama3.1:8b","seconds":47,"exitCode":0,"noteChars":3692,"noteWords":570,"rawChars":629739,"cleanChars":57101,"savedPct":90.9,"processor":"100% GPU"}
+{"lecture":1,"slug":"01-milesians-pythagoreans","model":"command-r7b","seconds":58.7,"exitCode":0,"noteChars":2825,"noteWords":412,"rawChars":589451,"cleanChars":61609,"savedPct":89.5,"processor":"100% GPU"}
+{"lecture":2,"slug":"02-xenophanes-heraclitus","model":"command-r7b","seconds":55.3,"exitCode":0,"noteChars":2518,"noteWords":337,"rawChars":667256,"cleanChars":60843,"savedPct":90.9,"processor":"100% GPU"}
+{"lecture":3,"slug":"03-eleatics-parmenides-zeno","model":"command-r7b","seconds":37.7,"exitCode":0,"noteChars":2666,"noteWords":386,"rawChars":596738,"cleanChars":59161,"savedPct":90.1,"processor":"100% GPU"}
+{"lecture":4,"slug":"04-pluralists-sophists","model":"command-r7b","seconds":52.2,"exitCode":0,"noteChars":3353,"noteWords":468,"rawChars":629739,"cleanChars":57101,"savedPct":90.9,"processor":"100% GPU"}
+{"lecture":1,"slug":"01-milesians-pythagoreans","model":"llama3.1:8b","seconds":54.4,"exitCode":0,"noteChars":2710,"noteWords":390,"rawChars":589451,"cleanChars":61609,"savedPct":89.5,"processor":"100% GPU"}
