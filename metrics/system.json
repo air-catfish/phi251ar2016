@@ -1,5 +1,5 @@
 ﻿{
-    "capturedAt":  "2026-12-05T14:05:05+03:00",
+    "capturedAt":  "2026-12-05T15:42:01+03:00",
     "os":  "Microsoft Windows 11 Pro",
     "osVersion":  "10.0.28000",
     "cpu":  "Intel(R) Core(TM) i3-10100F CPU @ 3.60GHz",
@@ -9,7 +9,7 @@
     "gpu":  "NVIDIA GeForce RTX 3060 Ti",
     "vramGb":  8,
     "gpuDriver":  "32.0.16.1088",
-    "diskFreeGb":  50.4,
+    "diskFreeGb":  48.1,
     "dotnet":  "10.0.403",
     "ollama":  "ollama version is 0.40.21",
     "ollamaModels":  [
