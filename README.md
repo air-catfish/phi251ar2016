@@ -151,7 +151,8 @@ those four runs. The 25-lecture roadmap uses `qwen3:8b` only.
 writing notes: "The excerpt delves", "This text provides", "The transcript
 highlights". Lecture 1 renamed Thales and Anaximander as "Thēs" and "Phes" and
 called the arche "ARK". Lecture 3 never mentions Zeno. Its notes, logs and GIFs
-are gone from the tree; commit `8a89370` keeps them.
+are gone from `notes/`, `logs/` and `gifs/`; the evaluation folder keeps the
+full texts, and commit `8a89370` keeps the originals.
 
 `llama3.1:8b` returned no note on its first lecture 1 attempt. The retry is the
 run in `metrics/runs.jsonl`.
