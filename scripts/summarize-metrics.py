@@ -22,6 +22,7 @@ def load_runs(root: Path) -> list[dict]:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parent.parent)
+    parser.add_argument("--json", action="store_true", help="write metrics/metrics.json instead of the tables")
     args = parser.parse_args()
     root = args.root
 
@@ -33,6 +34,27 @@ def main() -> None:
             stats[lecture["slug"]] = json.loads(path.read_text(encoding="utf-8-sig"))
 
     runs = load_runs(root)
+
+    if args.json:
+        system_path = root / "metrics" / "system.json"
+        combined = {
+            "system": json.loads(system_path.read_text(encoding="utf-8-sig")) if system_path.exists() else None,
+            "lectures": [
+                {
+                    "index": lecture["index"],
+                    "slug": lecture["slug"],
+                    "title": lecture["title"],
+                    "durationSeconds": lecture.get("durationSeconds"),
+                    "cleanup": stats.get(lecture["slug"]),
+                }
+                for lecture in lectures
+            ],
+            "runs": runs,
+        }
+        out = root / "metrics" / "metrics.json"
+        out.write_text(json.dumps(combined, indent=2, ensure_ascii=False), encoding="utf-8")
+        print(f"wrote {out}")
+        return
 
     print("### Cleanup\n")
     print("| # | Lecture | Raw chars | Clean chars | Saved | Tokens (est.) |")
@@ -65,4 +87,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
 

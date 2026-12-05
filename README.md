@@ -46,8 +46,9 @@ yt-dlp ──> .vtt ──> beesum-min cleanup ──> notes (markdown)
 | 5 | `rag/build_index.py` | 238 blocks embedded into ChromaDB |
 | 6 | `rag/ask.py` | retrieval plus `qwen3:8b` |
 
-Raw subtitles are not committed; `data/*.vtt` is in `.gitignore` because the
-cleaned transcripts in `data/*.timestamps.txt` are what the index needs.
+Raw subtitles (`data/*.vtt`, 0.6 MB per lecture) are committed next to the
+cleaned transcripts, so the whole pilot can be replayed offline. The index reads
+`data/*.timestamps.txt`; the VTT files are what `beesum-min` turns into them.
 
 ## Cleanup
 
