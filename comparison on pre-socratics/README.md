@@ -11,7 +11,10 @@ the main notes tree.
 | 3 | The Eleatic Monists: Parmenides and Zeno | `qwen3-8b-16k` | [03-eleatics-parmenides-zeno.md](03-eleatics-parmenides-zeno.md) |
 | 4 | The Pluralists and the Sophists | `qwen3:8b` | [04-pluralists-sophists.md](04-pluralists-sophists.md) |
 
-## Model ranking
+## Model ranking (first four lectures)
+
+Averages are over the first four lectures. The 25-lecture roadmap uses
+`qwen3:8b` only.
 
 | Rank | Model | Avg seconds | Avg words | Status | Why |
 | ---: | --- | ---: | ---: | --- | --- |
