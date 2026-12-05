@@ -1,4 +1,4 @@
-"""Ask an exam-style question set with the local RAG index and write rag/exam.md."""
+"""Ask an exam-style question set with the local RAG index and write rag/exam-raw.md."""
 
 from __future__ import annotations
 
@@ -116,10 +116,10 @@ def main() -> None:
         ]
         lines += [f"- {source}" for source in sources]
         lines.append("")
-        (root / "rag" / "exam.md").write_text("\n".join(lines), encoding="utf-8")
+        (root / "rag" / "exam-raw.md").write_text("\n".join(lines), encoding="utf-8")
         print(f"  {len(answer)} chars", flush=True)
 
-    print(f"wrote rag/exam.md with {len(QUESTIONS)} questions")
+    print(f"wrote rag/exam-raw.md with {len(QUESTIONS)} questions")
 
 
 if __name__ == "__main__":

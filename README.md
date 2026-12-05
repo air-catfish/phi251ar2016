@@ -212,7 +212,7 @@ python scripts/summarize-metrics.py --json
 # RAG index for all 25 lectures
 python rag/build_index.py --reset
 
-# 12-question RAG exam
+# regenerate raw RAG exam answers (not the graded page)
 python scripts/run-rag-exam.py
 ```
 

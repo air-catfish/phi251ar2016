@@ -25,6 +25,9 @@ and chat calls as `rag/ask.py`.
 11 of 12 answers were correct. Question 9 is the only refusal. The L24 block was
 retrieved, so this is a generation miss, not a retrieval gap.
 
+Raw answers can be regenerated with `python scripts/run-rag-exam.py`. It writes
+`rag/exam-raw.md`. The grades above are manual.
+
 ## 1. Short answer
 
 **Question:** What did Thales name as the arche, and what did Anaximander put in its place?
