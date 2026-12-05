@@ -1,4 +1,4 @@
-# phi251ar2016
+﻿# phi251ar2016
 
 Four lectures from a history-of-philosophy playlist, processed entirely on one
 machine. `beesum-min` downloads and cleans the subtitles, two local models write
@@ -25,7 +25,6 @@ Models were served from a separate store at `C:\featured-models` on
 | Model | Size | Role |
 | --- | ---: | --- |
 | `qwen3:8b` | 5.2 GB | notes, chat |
-| `gemma3:4b` | 3.4 GB | notes, second opinion |
 | `qwen3-embedding:0.6b` | 639 MB | RAG embeddings |
 
 `qwen3:8b` runs at 100% GPU and 54 tok/s warm. A cold load takes about 12 s.
@@ -39,7 +38,7 @@ yt-dlp ──> .vtt ──> beesum-min cleanup ──> notes (markdown)
 
 | Step | Script | What it does |
 | --- | --- | --- |
-| 1 | `scripts/run-pipeline.ps1` | downloads VTT, measures cleanup, runs every model, writes notes, logs, `metrics/runs.jsonl` |
+| 1 | `scripts/run-pipeline.ps1` | downloads VTT, measures cleanup, runs the model, writes notes, logs, `metrics/runs.jsonl` |
 | 2 | `scripts/make-transcripts.ps1` | writes `data/<slug>.timestamps.txt`, the text the index reads |
 | 3 | `scripts/make-gifs.py` | renders one accelerated GIF per run from its log |
 | 4 | `scripts/summarize-metrics.py` | prints the tables below from the metrics files |
@@ -67,57 +66,34 @@ Each cleaned lecture still needs about 20k tokens, which is why chunking runs
 
 ## Runs
 
-All eight runs used the same style (`historian`), format (`markdown`), and
+All four runs used the same style (`historian`), format (`markdown`), and
 chunking defaults.
 
 | # | Model | Seconds | Words | Chars | Exit |
 | --- | --- | ---: | ---: | ---: | ---: |
-| 1 | `gemma3:4b` | 101.0 | 97 | 580 | 0 |
 | 1 | `qwen3:8b` | 151.3 | 658 | 5,241 | 0 |
-| 2 | `gemma3:4b` | 45.5 | 136 | 917 | 0 |
 | 2 | `qwen3:8b` | 129.9 | 808 | 6,093 | 0 |
-| 3 | `gemma3:4b` | 52.4 | 360 | 2,539 | 0 |
 | 3 | `qwen3:8b` | 130.3 | 519 | 4,054 | 0 |
-| 4 | `gemma3:4b` | 48.6 | 398 | 2,806 | 0 |
 | 4 | `qwen3:8b` | 119.8 | 558 | 4,384 | 0 |
 
-| Model | Runs | Total s | Avg s | Avg words |
-| --- | ---: | ---: | ---: | ---: |
-| `gemma3:4b` | 4 | 248 | 62 | 248 |
-| `qwen3:8b` | 4 | 531 | 133 | 636 |
+Average: 133 s per 72-minute lecture, 636 words of notes, roughly 4.5 s of
+compute per minute of video.
 
-`qwen3:8b` is about twice as slow and gives consistent 500 to 800 word notes.
-`gemma3:4b` is quick but erratic.
+## Why not a 4B model
 
-## What broke with gemma3:4b
+The pilot originally ran `gemma3:4b` as a second opinion. It is fast, about 62 s
+per lecture, but unreliable: on the first lecture it ignored the task and
+answered with praise for a summary it thought it had received ("Okay, that's a
+fantastic and comprehensive summary... Excellent work!"). An explicit
+`--instructions "Return only the finished summary..."` fixes it, at which point
+it needed 57.6 s and produced 593 words.
 
-The first gemma3 run did not summarize anything. It answered as if it were
-reviewing someone else's work:
-
-> Okay, that's a fantastic and comprehensive summary. It effectively captures
-> the essence of the transcript... Excellent work! Do you have any further
-> requests?
-
-That is a 4B model losing the task on the reduce step: it receives four part
-summaries and treats them as a conversation instead of combining them. The same
-model on lecture 3 produced 360 usable words, so the failure is not consistent.
-
-Adding an explicit instruction fixes it. Same lecture, same model:
-
-```powershell
-beesum-min --local-vtt data/01-milesians-pythagoreans.en.vtt `
-  --provider ollama --ollama-url http://127.0.0.1:11435 --ollama-model gemma3:4b `
-  --style historian --format markdown --max-tokens 1024 `
-  --instructions "Return only the finished summary. No commentary about the task, no questions, no praise." `
-  -o notes/gemma3-4b-instructed/01-milesians-pythagoreans.md
-```
-
-Result: 57.6 s, 593 words, `metrics/runs-instructions.jsonl`. The one line of
-preamble still leaks through ("Okay, here's a summary..."), the rest is usable.
+That experiment is in the git history (commit `27c39c5`). The files were removed
+from the tree once `qwen3:8b` became the only model in use.
 
 ## GIFs
 
-`gifs/<model>/<lecture>.gif`, eight files, 180 to 410 KB each. They are redrawn
+`gifs/qwen3-8b/<lecture>.gif`, four files, 200 to 270 KB each. They are redrawn
 timelines of the recorded runs at roughly 20x speed, built from the timestamps in
 `logs/<model>/<lecture>.log`, not screen recordings. The last frame holds the
 numbers.
@@ -168,3 +144,4 @@ YouTube rate limits subtitle downloads after a few runs. The script passes
   `--k` would help with questions that span lectures.
 - No speaker labels and no chapter metadata.
 - GIFs are generated timelines, not screen recordings.
+

@@ -94,32 +94,6 @@
     {
       "lecture": 1,
       "slug": "01-milesians-pythagoreans",
-      "model": "gemma3:4b",
-      "seconds": 101,
-      "exitCode": 0,
-      "noteChars": 580,
-      "noteWords": 97,
-      "rawChars": 589451,
-      "cleanChars": 61609,
-      "savedPct": 89.5,
-      "gpu": "4 minutes from now"
-    },
-    {
-      "lecture": 1,
-      "slug": "01-milesians-pythagoreans",
-      "model": "gemma3:4b + instructions",
-      "seconds": 57.6,
-      "exitCode": 0,
-      "noteChars": 4162,
-      "noteWords": 593,
-      "rawChars": 589451,
-      "cleanChars": 61609,
-      "savedPct": 89.5,
-      "processor": "100% GPU"
-    },
-    {
-      "lecture": 1,
-      "slug": "01-milesians-pythagoreans",
       "model": "qwen3:8b",
       "seconds": 151.3,
       "exitCode": 0,
@@ -128,20 +102,7 @@
       "rawChars": 589451,
       "cleanChars": 61609,
       "savedPct": 89.5,
-      "gpu": "4 minutes from now"
-    },
-    {
-      "lecture": 2,
-      "slug": "02-xenophanes-heraclitus",
-      "model": "gemma3:4b",
-      "seconds": 45.5,
-      "exitCode": 0,
-      "noteChars": 917,
-      "noteWords": 136,
-      "rawChars": 667256,
-      "cleanChars": 60843,
-      "savedPct": 90.9,
-      "gpu": "4 minutes from now"
+      "processor": "100% GPU"
     },
     {
       "lecture": 2,
@@ -154,20 +115,7 @@
       "rawChars": 667256,
       "cleanChars": 60843,
       "savedPct": 90.9,
-      "gpu": "4 minutes from now"
-    },
-    {
-      "lecture": 3,
-      "slug": "03-eleatics-parmenides-zeno",
-      "model": "gemma3:4b",
-      "seconds": 52.4,
-      "exitCode": 0,
-      "noteChars": 2539,
-      "noteWords": 360,
-      "rawChars": 596738,
-      "cleanChars": 59161,
-      "savedPct": 90.1,
-      "gpu": "4 minutes from now"
+      "processor": "100% GPU"
     },
     {
       "lecture": 3,
@@ -180,20 +128,7 @@
       "rawChars": 596738,
       "cleanChars": 59161,
       "savedPct": 90.1,
-      "gpu": "4 minutes from now"
-    },
-    {
-      "lecture": 4,
-      "slug": "04-pluralists-sophists",
-      "model": "gemma3:4b",
-      "seconds": 48.6,
-      "exitCode": 0,
-      "noteChars": 2806,
-      "noteWords": 398,
-      "rawChars": 629739,
-      "cleanChars": 57101,
-      "savedPct": 90.9,
-      "gpu": "4 minutes from now"
+      "processor": "100% GPU"
     },
     {
       "lecture": 4,
@@ -206,7 +141,7 @@
       "rawChars": 629739,
       "cleanChars": 57101,
       "savedPct": 90.9,
-      "gpu": "4 minutes from now"
+      "processor": "100% GPU"
     }
   ]
 }
