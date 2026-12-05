@@ -172,11 +172,10 @@ model GIFs in `gifs/qwen3-8b-16k/` and `gifs/llama3.1-8b/`.
 
 ## RAG
 
-The current ChromaDB index covers the first four lectures: 238 blocks in
-`rag/chroma`.
+The ChromaDB index covers all 25 lectures: 1,549 blocks in `rag/chroma`.
 
 ```powershell
-python rag/build_index.py --reset     # 238 blocks -> rag/chroma
+python rag/build_index.py --reset     # 1,549 blocks -> rag/chroma
 python rag/ask.py "How does Heraclitus' flux differ from Parmenides' being?"
 python rag/ask.py                     # interactive loop
 ```
@@ -184,6 +183,9 @@ python rag/ask.py                     # interactive loop
 Answers take 14 to 19 seconds and cite `[L02 00:40:37-00:41:48]`. A few real
 ones are in [rag/demo.md](rag/demo.md). Retrieval is cosine similarity over 1000
 character blocks, six blocks per question.
+
+A 12-question exam is in [rag/exam.md](rag/exam.md). 11 of 12 answers were
+correct. Question 9 refused to answer even though the L24 block was retrieved.
 
 If the index or the model is not up: start Ollama with
 `OLLAMA_MODELS=C:\featured-models` and `OLLAMA_HOST=127.0.0.1:11435`, then
@@ -207,22 +209,14 @@ python scripts/make-gifs.py
 python scripts/make-pages.py
 python scripts/summarize-metrics.py --json
 
-# first-four RAG index
+# RAG index for all 25 lectures
 python rag/build_index.py --reset
+
+# 12-question RAG exam
+python scripts/run-rag-exam.py
 ```
 
 The first four baseline runs were made once with `scripts/run-pipeline.ps1` and
 are committed. The VTTs are committed too. If a VTT is missing, the pipeline
 script can fetch it with `--cookies-from-browser firefox`. YouTube rate limits
 subtitle downloads after a few runs.
-
-## Not done
-
-- The RAG index still covers the first four lectures. The 25 timestamped
-  transcripts are in `data/`, but the index has not been rebuilt.
-- No reranker. Retrieval is plain cosine over blocks; a cross-encoder or a wider
-  `--k` would help with questions that span lectures.
-- No speaker labels and no chapter metadata.
-- GIFs are generated timelines, not screen recordings.
-- One run per lecture for the 25-lecture roadmap. The first four also have the
-  three-model comparison.
