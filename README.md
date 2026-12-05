@@ -1,4 +1,4 @@
-﻿# phi251ar2016
+# phi251ar2016
 
 Four lectures from a history-of-philosophy playlist, processed entirely on one
 machine. `beesum-min` downloads and cleans the subtitles, two local models write
@@ -95,8 +95,21 @@ from the tree once `qwen3:8b` became the only model in use.
 
 `gifs/qwen3-8b/<lecture>.gif`, four files, 200 to 270 KB each. They are redrawn
 timelines of the recorded runs at roughly 20x speed, built from the timestamps in
-`logs/<model>/<lecture>.log`, not screen recordings. The last frame holds the
+`logs/qwen3-8b/<lecture>.log`, not screen recordings. The last frame holds the
 numbers.
+
+Lecture 1, Milesians and Pythagoreans:
+
+<p align="center">
+  <img src="gifs/qwen3-8b/01-milesians-pythagoreans.gif" alt="Lecture 1 summarization, accelerated" width="760">
+</p>
+
+| | |
+| --- | --- |
+| ![lecture 2](gifs/qwen3-8b/02-xenophanes-heraclitus.gif) | ![lecture 3](gifs/qwen3-8b/03-eleatics-parmenides-zeno.gif) |
+| Xenophanes and Heraclitus | Parmenides and Zeno |
+| ![lecture 4](gifs/qwen3-8b/04-pluralists-sophists.gif) | |
+| The Pluralists and the Sophists | |
 
 ## RAG
 
